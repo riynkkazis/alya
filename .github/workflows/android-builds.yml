@@ -7,9 +7,9 @@ on:
         description: Release channel
         type: choice
         required: true
-        default: stable
+        default: release
         options:
-          - stable
+          - release
           - beta
           - alpha
       flavor:
