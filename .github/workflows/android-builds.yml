@@ -71,7 +71,16 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Generate CI debug keystore
+      # Reuse one signing key across clean GitHub-hosted runners.
+      # The cache is a continuity workaround; a permanent GitHub Actions secret
+      # is still required for guaranteed long-term signing-key retention.
+      - name: Restore Alya signing keystore
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: alya-android-signing-keystore-v1
+
+      - name: Generate or validate CI signing keystore
         shell: bash
         run: |
           mkdir -p "$HOME/.android"
@@ -84,8 +93,10 @@ jobs:
               -keyalg RSA \
               -keysize 2048 \
               -validity 10000 \
-              -dname "CN=Android Debug,O=Android,C=US"
+              -dname "CN=Alya Android Signing,O=Riyank Azis,C=ID"
           fi
+          keytool -list -keystore "$HOME/.android/debug.keystore" \
+            -storepass android -alias androiddebugkey >/dev/null
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
