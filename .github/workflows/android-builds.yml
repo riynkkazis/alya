@@ -1,0 +1,84 @@
+name: Alya Android Builds
+
+on:
+  push:
+    branches:
+      - main
+      - beta
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Release channel
+        type: choice
+        required: true
+        default: stable
+        options:
+          - stable
+          - beta
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alya-android-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: ${{ matrix.label }} / ${{ matrix.build_type }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - flavor: foss
+            label: FOSS
+            build_type: debug
+            task: assembleFossDebug
+          - flavor: foss
+            label: FOSS
+            build_type: release
+            task: assembleFossRelease
+          - flavor: gms
+            label: GMS
+            build_type: debug
+            task: assembleGmsDebug
+          - flavor: gms
+            label: GMS
+            build_type: release
+            task: assembleGmsRelease
+          - flavor: izzy
+            label: IzzyOnDroid
+            build_type: debug
+            task: assembleIzzyDebug
+          - flavor: izzy
+            label: IzzyOnDroid
+            build_type: release
+            task: assembleIzzyRelease
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build APK
+        run: ./gradlew --no-daemon :app:${{ matrix.task }}
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Alya-${{ github.event.inputs.channel || (github.ref_name == 'beta' && 'beta' || 'stable') }}-${{ matrix.label }}-${{ matrix.build_type }}
+          path: app/build/outputs/apk/${{ matrix.flavor }}/${{ matrix.build_type }}/*.apk
+          if-no-files-found: error
+          retention-days: 30
