@@ -23,7 +23,7 @@ to a television. Or get it from
 [![Release](https://img.shields.io/github/v/release/riynkkazis/alya?color=FFA726&label=release)](https://github.com/riynkkazis/alya/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/riynkkazis/alya/total?color=FFA726&label=downloads)](https://github.com/riynkkazis/alya/releases)
 [![Website](https://img.shields.io/badge/website-alya-FFA726)](https://riynkkazis.github.io/alya/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-FFA726?logo=whatsapp&logoColor=1A0E00)](https://whatsapp.com/channel/0029VbDTBZy8F2pEkp0ERZ2Y)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-FFA726?logo=whatsapp&logoColor=1A0E00)](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
 [![Discussions](https://img.shields.io/badge/discussions-ask%20anything-FFA726?logo=github&logoColor=1A0E00)](https://github.com/riynkkazis/alya/discussions)
 [![License](https://img.shields.io/badge/license-GPL--3.0-FFA726.svg)](LICENSE)
 [![Translation status](https://hosted.weblate.org/widget/alya/svg-badge.svg)](https://hosted.weblate.org/engage/alya/)
@@ -261,7 +261,7 @@ Their contributions inspire us to build with the same spirit of collaboration, i
 
 ## Community
 
-**[Join the Alya channel on WhatsApp](https://whatsapp.com/channel/0029VbDTBZy8F2pEkp0ERZ2Y)**.
+**[Join the Alya channel on WhatsApp](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)**.
 Every release is announced there first, with the download link. It is one-way,
 so there is no group chat to mute, and nobody's phone number is shown to anyone.
 
