@@ -10,21 +10,21 @@
 
 **Download it now:** one click, straight from the newest release.
 
-<a href="https://github.com/rajendra7169/alya/releases/latest"><img src="docs/assets/buttons/get-android.png" width="130" alt="Download for Android" /></a> <a href="https://github.com/rajendra7169/alya-ios/releases/latest"><img src="docs/assets/buttons/get-iphone.png" width="130" alt="Download for iPhone" /></a> <a href="https://github.com/rajendra7169/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-windows.png" width="130" alt="Download for Windows" /></a> <a href="https://github.com/rajendra7169/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-linux.png" width="130" alt="Download for Linux" /></a>
+<a href="https://github.com/riynkkazis/alya/releases/latest"><img src="docs/assets/buttons/get-android.png" width="130" alt="Download for Android" /></a> <a href="https://github.com/riynkkazis/alya-ios/releases/latest"><img src="docs/assets/buttons/get-iphone.png" width="130" alt="Download for iPhone" /></a> <a href="https://github.com/riynkkazis/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-windows.png" width="130" alt="Download for Windows" /></a> <a href="https://github.com/riynkkazis/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-linux.png" width="130" alt="Download for Linux" /></a>
 
 On a phone without Google services (de-Googled, LineageOS, a Huawei), take the
-[latest release](https://github.com/rajendra7169/alya/releases/latest) and take
+[latest release](https://github.com/riynkkazis/alya/releases/latest) and take
 `Alya.apk` instead of `Alya-gms.apk`. It is the same app without casting
 to a television. Or get it from
 [F-Droid](https://f-droid.org/packages/app.riynkk.alya/).
 
 **Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and downloads for every platform
 
-[![Release](https://img.shields.io/github/v/release/rajendra7169/alya?color=FFA726&label=release)](https://github.com/rajendra7169/alya/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/rajendra7169/alya/total?color=FFA726&label=downloads)](https://github.com/rajendra7169/alya/releases)
+[![Release](https://img.shields.io/github/v/release/riynkkazis/alya?color=FFA726&label=release)](https://github.com/riynkkazis/alya/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/riynkkazis/alya/total?color=FFA726&label=downloads)](https://github.com/riynkkazis/alya/releases)
 [![Website](https://img.shields.io/badge/website-alya-FFA726)](https://riynkkazis.github.io/alya/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-FFA726?logo=whatsapp&logoColor=1A0E00)](https://whatsapp.com/channel/0029VbDTBZy8F2pEkp0ERZ2Y)
-[![Discussions](https://img.shields.io/badge/discussions-ask%20anything-FFA726?logo=github&logoColor=1A0E00)](https://github.com/rajendra7169/alya/discussions)
+[![Discussions](https://img.shields.io/badge/discussions-ask%20anything-FFA726?logo=github&logoColor=1A0E00)](https://github.com/riynkkazis/alya/discussions)
 [![License](https://img.shields.io/badge/license-GPL--3.0-FFA726.svg)](LICENSE)
 [![Translation status](https://hosted.weblate.org/widget/alya/svg-badge.svg)](https://hosted.weblate.org/engage/alya/)
 ![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-FFA726)
@@ -77,9 +77,9 @@ familiar, and if you used InnerTune or Metrolist, Alya grew from them (see
 The same player, built natively for each platform. The buttons at the top of
 this page download any of them. These are the repos:
 
-**Android:** [rajendra7169/alya](https://github.com/rajendra7169/alya) *(you are here)*<br>
-**Windows & Linux:** [rajendra7169/alya-desktop](https://github.com/rajendra7169/alya-desktop)<br>
-**iPhone:** [rajendra7169/alya-ios](https://github.com/rajendra7169/alya-ios) · ▶ [How to install it (video)](https://youtu.be/H0TF7mbJVbM)
+**Android:** [riynkkazis/alya](https://github.com/riynkkazis/alya) *(you are here)*<br>
+**Windows & Linux:** [riynkkazis/alya-desktop](https://github.com/riynkkazis/alya-desktop)<br>
+**iPhone:** [riynkkazis/alya-ios](https://github.com/riynkkazis/alya-ios) · ▶ [How to install it (video)](https://youtu.be/H0TF7mbJVbM)
 
 ### 📺 Videos
 
@@ -161,15 +161,15 @@ Screenshots, install guides and everything else: **[alya website](https://riynkk
 
 ## Roadmap
 
-What is planned, what has been asked for, and what is deliberately not being done: **[ROADMAP.md](ROADMAP.md)**. Vote on what comes next in [Ideas](https://github.com/rajendra7169/alya/discussions/categories/ideas), or pick one in the [poll](https://github.com/rajendra7169/alya/discussions/17).
+What is planned, what has been asked for, and what is deliberately not being done: **[ROADMAP.md](ROADMAP.md)**. Vote on what comes next in [Ideas](https://github.com/riynkkazis/alya/discussions/categories/ideas), or pick one in the [poll](https://github.com/riynkkazis/alya/discussions/17).
 
 ---
 
 ## Install
 
-Open the **[latest release](https://github.com/rajendra7169/alya/releases/latest)** and take `Alya-gms.apk`, the everyday build, with casting to a television included.
+Open the **[latest release](https://github.com/riynkkazis/alya/releases/latest)** and take `Alya-gms.apk`, the everyday build, with casting to a television included.
 On a phone with no Google services, take `Alya.apk` from that same release instead.
-Every build lives on the **[Releases](https://github.com/rajendra7169/alya/releases/latest)** page.
+Every build lives on the **[Releases](https://github.com/riynkkazis/alya/releases/latest)** page.
 
 Requires **Android 8.0 (API 26)** or newer. New install? Just open the APK, nothing else to do.
 It runs on ARM phones and tablets, and on Intel and AMD devices too, such as Waydroid and Android emulators.
@@ -179,9 +179,9 @@ It runs on ARM phones and tablets, and on Intel and AMD devices too, such as Way
 [Obtainium](https://github.com/ImranR98/Obtainium) watches this repository and
 installs each new release for you.
 
-<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.riynkk.alya%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frajendra7169%2Falya%22%2C%22author%22%3A%22rajendra7169%22%2C%22name%22%3A%22Alya%22%7D"><img src="docs/assets/buttons/store-obtainium.png" width="130" alt="Get it on Obtainium" /></a>
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.riynkk.alya%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Friynkkazis%2Falya%22%2C%22author%22%3A%22riynkkazis%22%2C%22name%22%3A%22Alya%22%7D"><img src="docs/assets/buttons/store-obtainium.png" width="130" alt="Get it on Obtainium" /></a>
 
-Tap that on your phone, or add `https://github.com/rajendra7169/alya` in
+Tap that on your phone, or add `https://github.com/riynkkazis/alya` in
 Obtainium by hand. Alya updates itself too; this is for people who prefer
 one app managing everything they sideload.
 
@@ -273,14 +273,14 @@ so there is no group chat to mute, and nobody's phone number is shown to anyone.
 
 </div>
 
-**[Discussions](https://github.com/rajendra7169/alya/discussions)**: ask how
+**[Discussions](https://github.com/riynkkazis/alya/discussions)**: ask how
 something works, or say what you would like built next. Local music support, the
 tag editor and folder browsing were all added because someone asked for them.
 Every planned idea has its own post in
-[Ideas](https://github.com/rajendra7169/alya/discussions/categories/ideas): upvote the
+[Ideas](https://github.com/riynkkazis/alya/discussions/categories/ideas): upvote the
 ones you want most.
 
-**[Issues](https://github.com/rajendra7169/alya/issues)**: for bugs, feature ideas
+**[Issues](https://github.com/riynkkazis/alya/issues)**: for bugs, feature ideas
 and UI/UX suggestions, each with a short form. Or use **Settings → Report a problem**
 inside the app: it fills in your app version and phone for you, which is usually the
 difference between a bug that gets fixed and one that cannot be reproduced.
@@ -306,8 +306,8 @@ GitHub account needed. Your fix comes to the app in the next release.
 
 Everyone who helped make Alya better. Thank you!
 
-<a href="https://github.com/rajendra7169/alya/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=rajendra7169/alya" alt="People who have contributed code to Alya" />
+<a href="https://github.com/riynkkazis/alya/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=riynkkazis/alya" alt="People who have contributed code to Alya" />
 </a>
 
 **Translators**
@@ -317,7 +317,7 @@ Everyone who helped make Alya better. Thank you!
 | French | Mickaël Binos |
 
 **Want to help?** Fix a bug or add something with a
-[pull request](https://github.com/rajendra7169/alya/pulls), or
+[pull request](https://github.com/riynkkazis/alya/pulls), or
 [translate Alya on Weblate](https://hosted.weblate.org/engage/alya/) without any
 coding. Every merged pull request puts you in the picture above, and every translator
 gets a line in this table.
