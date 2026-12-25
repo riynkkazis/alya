@@ -49,7 +49,7 @@ import java.util.Locale
  * sends it. Links, tokens and email addresses are cut out of the log as it is kept.
  */
 object BugReport {
-    private const val ISSUES = "https://github.com/rajendra7169/alya/issues/new"
+    private const val ISSUES = "https://github.com/riynkkazis/alya/issues/new"
     private const val EMAIL = "riynkkazis@gmail.com"
 
     /** The longest report: fits a WhatsApp message (65,536) and any clipboard with room to spare. */
