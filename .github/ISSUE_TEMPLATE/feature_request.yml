@@ -8,7 +8,7 @@ body:
       value: |
         Good ideas often come from people who use the app every day, so thank you.
 
-        Before writing, have a quick look at the [roadmap ideas](https://github.com/rajendra7169/alya/discussions/categories/ideas). If yours is already there, an upvote on it counts for more than a new request, because the most wanted ideas get built first.
+        Before writing, have a quick look at the [roadmap ideas](https://github.com/riynkkazis/alya/discussions/categories/ideas). If yours is already there, an upvote on it counts for more than a new request, because the most wanted ideas get built first.
 
   - type: textarea
     id: idea
