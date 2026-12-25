@@ -105,13 +105,9 @@ jobs:
           echo "code=$VERSION_CODE" >> "$GITHUB_OUTPUT"
 
   build:
-    name: ${{ needs.prepare.outputs.channel }} / ${{ matrix.flavor }} / ${{ needs.prepare.outputs.version_name }} (${{ needs.prepare.outputs.build_type }})
+    name: ${{ needs.prepare.outputs.channel }} APKs (${{ needs.prepare.outputs.version_name }})
     needs: prepare
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        flavor: ${{ fromJSON(needs.prepare.outputs.flavors) }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -160,19 +156,22 @@ jobs:
         env:
           VERSION_NAME: ${{ needs.prepare.outputs.version_name }}
           VERSION_CODE: ${{ needs.prepare.outputs.version_code }}
-          FLAVOR: ${{ matrix.flavor }}
+          FLAVORS_JSON: ${{ needs.prepare.outputs.flavors }}
           BUILD_TYPE: ${{ needs.prepare.outputs.build_type }}
         shell: bash
         run: |
-          TASK="assemble${FLAVOR^}${BUILD_TYPE^}"
-          ./gradlew --no-daemon --no-configuration-cache ":app:$TASK" \
-            -PalyaVersionName="$VERSION_NAME" \
-            -PalyaVersionCode="$VERSION_CODE"
+          while IFS= read -r FLAVOR; do
+            echo "===== Building $FLAVOR / $BUILD_TYPE ====="
+            TASK="assemble${FLAVOR^}${BUILD_TYPE^}"
+            ./gradlew --no-daemon --no-configuration-cache ":app:$TASK" \
+              -PalyaVersionName="$VERSION_NAME" \
+              -PalyaVersionCode="$VERSION_CODE"
+          done < <(printf '%s' "$FLAVORS_JSON" | jq -r '.[]')
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Alya-${{ needs.prepare.outputs.channel }}-${{ matrix.flavor }}-${{ needs.prepare.outputs.version_name }}-${{ needs.prepare.outputs.version_code }}
-          path: app/build/outputs/apk/${{ matrix.flavor }}/${{ needs.prepare.outputs.build_type }}/*.apk
+          name: Alya-${{ needs.prepare.outputs.channel }}-${{ needs.prepare.outputs.version_name }}-${{ needs.prepare.outputs.version_code }}
+          path: app/build/outputs/apk/*/${{ needs.prepare.outputs.build_type }}/*.apk
           if-no-files-found: error
           retention-days: 30
