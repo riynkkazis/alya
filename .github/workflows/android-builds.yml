@@ -1,10 +1,6 @@
-name: Alya Android Builds
+name: Alya Android Build
 
 on:
-  push:
-    branches:
-      - main
-      - beta
   workflow_dispatch:
     inputs:
       channel:
@@ -15,48 +11,57 @@ on:
         options:
           - stable
           - beta
+          - alpha
+      flavor:
+        description: Distribution variant
+        type: choice
+        required: true
+        default: foss
+        options:
+          - foss
+          - gms
+          - izzy
+      version_name:
+        description: Version name (e.g. 9.21.1)
+        type: string
+        required: true
+        default: "9.21.0"
+      version_code:
+        description: Version code (integer)
+        type: string
+        required: true
+        default: "166"
+      build_type:
+        description: Build type
+        type: choice
+        required: true
+        default: release
+        options:
+          - release
+          - debug
 
 permissions:
   contents: read
 
 concurrency:
-  group: alya-android-${{ github.ref }}-${{ github.event_name }}
-  cancel-in-progress: true
+  group: alya-manual-build
+  cancel-in-progress: false
 
 jobs:
   build:
-    name: ${{ matrix.label }} / ${{ matrix.build_type }}
+    name: ${{ inputs.channel }} / ${{ inputs.flavor }} / ${{ inputs.version_name }} (${{ inputs.build_type }})
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - flavor: foss
-            label: FOSS
-            build_type: debug
-            task: assembleFossDebug
-          - flavor: foss
-            label: FOSS
-            build_type: release
-            task: assembleFossRelease
-          - flavor: gms
-            label: GMS
-            build_type: debug
-            task: assembleGmsDebug
-          - flavor: gms
-            label: GMS
-            build_type: release
-            task: assembleGmsRelease
-          - flavor: izzy
-            label: IzzyOnDroid
-            build_type: debug
-            task: assembleIzzyDebug
-          - flavor: izzy
-            label: IzzyOnDroid
-            build_type: release
-            task: assembleIzzyRelease
-
     steps:
+      - name: Validate version code
+        shell: bash
+        env:
+          VERSION_CODE: ${{ inputs.version_code }}
+        run: |
+          if ! [[ "$VERSION_CODE" =~ ^[1-9][0-9]*$ ]]; then
+            echo "Version Code must be a positive integer."
+            exit 1
+          fi
+
       - name: Checkout
         uses: actions/checkout@v4
 
@@ -75,13 +80,21 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build APK
-        run: ./gradlew --no-daemon :app:${{ matrix.task }}
+      - name: Build selected APK
+        env:
+          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ inputs.version_code }}
+          FLAVOR: ${{ inputs.flavor }}
+          BUILD_TYPE: ${{ inputs.build_type }}
+        run: |
+          ./gradlew --no-daemon ":app:assemble${FLAVOR^}${BUILD_TYPE^}" \
+            -PalyaVersionName="$VERSION_NAME" \
+            -PalyaVersionCode="$VERSION_CODE"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Alya-${{ github.event.inputs.channel || (github.ref_name == 'beta' && 'beta' || 'stable') }}-${{ matrix.label }}-${{ matrix.build_type }}
-          path: app/build/outputs/apk/${{ matrix.flavor }}/${{ matrix.build_type }}/*.apk
+          name: Alya-${{ inputs.channel }}-${{ inputs.flavor }}-${{ inputs.version_name }}-${{ inputs.version_code }}-${{ inputs.build_type }}
+          path: app/build/outputs/apk/${{ inputs.flavor }}/${{ inputs.build_type }}/*.apk
           if-no-files-found: error
           retention-days: 30
