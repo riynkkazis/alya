@@ -27,30 +27,30 @@ jobs:
           mkdir -p collected
 
           while read -r repo default_branch; do
-            echo "::group::\${repo} (default branch: \${default_branch})"
+            echo "::group::${repo} (default branch: ${default_branch})"
             mirror="$(mktemp -d)"
-            git clone --quiet --mirror "https://github.com/riynkkazis/\${repo}.git" "\${mirror}/repo.git"
+            git clone --quiet --mirror "https://github.com/riynkkazis/${repo}.git" "${mirror}/repo.git"
 
             {
-              printf 'refs/heads/%s\n' "\${default_branch}"
-              git --git-dir="\${mirror}/repo.git" for-each-ref --format='%(refname)' refs/tags
+              printf 'refs/heads/%s\n' "${default_branch}"
+              git --git-dir="${mirror}/repo.git" for-each-ref --format='%(refname)' refs/tags
             } | sort -u | while IFS= read -r ref; do
-              [ -n "\${ref}" ] || continue
-              if [[ "\${ref}" == refs/tags/* ]]; then
-                ref_label="\${ref#refs/tags/}"
+              [ -n "${ref}" ] || continue
+              if [[ "${ref}" == refs/tags/* ]]; then
+                ref_label="${ref#refs/tags/}"
               else
-                ref_label="branch/\${default_branch}"
+                ref_label="branch/${default_branch}"
               fi
 
               checkout_dir="$(mktemp -d)"
-              echo "Collecting \${repo}@\${ref}"
-              git --git-dir="\${mirror}/repo.git" archive --format=tar "\${ref}" | tar -xf - -C "\${checkout_dir}"
+              echo "Collecting ${repo}@${ref}"
+              git --git-dir="${mirror}/repo.git" archive --format=tar "${ref}" | tar -xf - -C "${checkout_dir}"
               python .github/scripts/collect_visual_assets.py \
-                "\${checkout_dir}" "\${repo}" "\${ref_label}" "\${GITHUB_WORKSPACE}/collected"
-              rm -rf "\${checkout_dir}"
+                "${checkout_dir}" "${repo}" "${ref_label}" "${GITHUB_WORKSPACE}/collected"
+              rm -rf "${checkout_dir}"
             done
 
-            rm -rf "\${mirror}"
+            rm -rf "${mirror}"
             echo "::endgroup::"
           done <<'REPOSITORIES'
           alya main
@@ -69,8 +69,8 @@ jobs:
           echo "Total assets: $(($(wc -l < collected/asset-manifest.csv) - 1))"
 
           cd collected
-          zip -qr "\${GITHUB_WORKSPACE}/alya-visual-assets-all-repositories-and-tags.zip" .
-          cd "\${GITHUB_WORKSPACE}"
+          zip -qr "${GITHUB_WORKSPACE}/alya-visual-assets-all-repositories-and-tags.zip" .
+          cd "${GITHUB_WORKSPACE}"
           ls -lh alya-visual-assets-all-repositories-and-tags.zip
 
       - name: Upload the ZIP archive
