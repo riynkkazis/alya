@@ -107,7 +107,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="https" />
-                <data android:host="rajendra7169.github.io" />
+                <data android:host="riynkkazis.github.io" />
                 <data android:pathPrefix="/alya/listen" />
             </intent-filter>
 
@@ -121,7 +121,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="https" />
-                <data android:host="rajendra7169.github.io" />
+                <data android:host="riynkkazis.github.io" />
                 <data android:pathPrefix="/alya/playlist" />
             </intent-filter>
 
