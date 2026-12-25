@@ -18,7 +18,7 @@ On a phone without Google services (de-Googled, LineageOS, a Huawei), take the
 to a television. Or get it from
 [F-Droid](https://f-droid.org/packages/app.riynkk.alya/).
 
-**Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and downloads for every platform
+**Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and downloads for every platform · [Instagram](https://www.instagram.com/riynkk_/) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
 
 [![Release](https://img.shields.io/github/v/release/riynkkazis/alya?color=FFA726&label=release)](https://github.com/riynkkazis/alya/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/riynkkazis/alya/total?color=FFA726&label=downloads)](https://github.com/riynkkazis/alya/releases)
