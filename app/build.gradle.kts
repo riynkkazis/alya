@@ -108,8 +108,8 @@ android {
         applicationId = applicationIdOverride ?: baseApplicationId
         minSdk = 26
         targetSdk = 36
-        versionCode = 166
-        versionName = "9.21.0"
+        versionCode = providers.gradleProperty("alyaVersionCode").orNull?.toInt() ?: 166
+        versionName = providers.gradleProperty("alyaVersionName").orNull ?: "9.21.0"
         resValue("string", "app_name", appNameOverride ?: "Alya")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
