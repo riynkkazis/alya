@@ -70,14 +70,14 @@ import app.riynkk.alya.ui.component.IconButton
 import app.riynkk.alya.ui.utils.backToMain
 import java.util.Locale
 
-private const val WEBSITE_URL = "https://www.rajendrapandey.info.np/"
-private const val GITHUB_URL = "https://github.com/rajendra7169"
+private const val WEBSITE_URL = "https://riynkkazis.github.io/alya/"
+private const val GITHUB_URL = "https://github.com/riynkkazis"
 // The project, not the profile. The social row above is about who made it;
 // this is about the thing itself.
-private const val PROJECT_URL = "https://github.com/rajendra7169/alya"
-private const val LICENSE_URL = "https://github.com/rajendra7169/alya/blob/main/LICENSE"
-private const val INSTAGRAM_URL = "https://www.instagram.com/raja.indra7169"
-private const val GITHUB_AVATAR = "https://github.com/rajendra7169.png"
+private const val PROJECT_URL = "https://github.com/riynkkazis/alya"
+private const val LICENSE_URL = "https://github.com/riynkkazis/alya/blob/main/LICENSE"
+private const val INSTAGRAM_URL = "https://www.instagram.com/riynkk_/"
+private const val GITHUB_AVATAR = "https://github.com/riynkkazis.png"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
