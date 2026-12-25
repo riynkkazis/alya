@@ -18,11 +18,11 @@ On a phone without Google services (de-Googled, LineageOS, a Huawei), take the
 to a television. Or get it from
 [F-Droid](https://f-droid.org/packages/app.riynkk.alya/).
 
-**Official website: [rajendra7169.github.io/alya](https://rajendra7169.github.io/alya/)** · screenshots, features and downloads for every platform
+**Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and downloads for every platform
 
 [![Release](https://img.shields.io/github/v/release/rajendra7169/alya?color=FFA726&label=release)](https://github.com/rajendra7169/alya/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/rajendra7169/alya/total?color=FFA726&label=downloads)](https://github.com/rajendra7169/alya/releases)
-[![Website](https://img.shields.io/badge/website-alya-FFA726)](https://rajendra7169.github.io/alya/)
+[![Website](https://img.shields.io/badge/website-alya-FFA726)](https://riynkkazis.github.io/alya/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-FFA726?logo=whatsapp&logoColor=1A0E00)](https://whatsapp.com/channel/0029VbDTBZy8F2pEkp0ERZ2Y)
 [![Discussions](https://img.shields.io/badge/discussions-ask%20anything-FFA726?logo=github&logoColor=1A0E00)](https://github.com/rajendra7169/alya/discussions)
 [![License](https://img.shields.io/badge/license-GPL--3.0-FFA726.svg)](LICENSE)
@@ -89,7 +89,7 @@ this page download any of them. These are the repos:
 <td align="center" width="250"><a href="https://youtu.be/H0TF7mbJVbM"><img src="https://img.youtube.com/vi/H0TF7mbJVbM/maxresdefault.jpg" width="230" alt="How to install on iPhone" /></a><br /><sub><b>How to install on iPhone</b></sub></td>
 </tr></table>
 
-Screenshots, install guides and everything else: **[alya website](https://rajendra7169.github.io/alya/)**
+Screenshots, install guides and everything else: **[alya website](https://riynkkazis.github.io/alya/)**
 
 ---
 
