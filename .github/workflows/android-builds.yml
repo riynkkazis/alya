@@ -1,67 +1,118 @@
 name: Alya Android Build
 
 on:
+  push:
+    branches:
+      - main
+      - beta
   workflow_dispatch:
     inputs:
       channel:
-        description: Release channel
+        description: Build channel
         type: choice
         required: true
         default: stable
         options:
           - stable
           - beta
-          - alpha
-      flavor:
-        description: Distribution variant
-        type: choice
-        required: true
-        default: foss
-        options:
-          - foss
-          - gms
-          - izzy
+          - debug
       version_name:
-        description: Version name (e.g. 9.21.1)
+        description: Version name (Beta suffix is added automatically)
         type: string
-        required: true
+        required: false
         default: "9.21.0"
       version_code:
-        description: Version code (integer)
+        description: Version code
         type: string
-        required: true
+        required: false
         default: "166"
-      build_type:
-        description: APK build type
-        type: choice
-        required: true
-        default: release
-        options:
-          - release
-          - debug
 
 permissions:
   contents: read
 
 concurrency:
-  group: alya-manual-build
+  group: alya-android-${{ github.ref }}-${{ github.event_name == 'workflow_dispatch' && inputs.channel || 'push' }}
   cancel-in-progress: false
 
 jobs:
-  build:
-    name: ${{ inputs.channel }} / ${{ inputs.flavor }} / ${{ inputs.version_name }} (${{ inputs.build_type }})
+  prepare:
+    name: Select build channel
     runs-on: ubuntu-latest
+    outputs:
+      channel: ${{ steps.channel.outputs.value }}
+      build_type: ${{ steps.channel.outputs.build_type }}
+      flavors: ${{ steps.channel.outputs.flavors }}
+      version_name: ${{ steps.version.outputs.name }}
+      version_code: ${{ steps.version.outputs.code }}
     steps:
-      - name: Validate version code
+      - name: Resolve channel
+        id: channel
         shell: bash
         env:
-          VERSION_CODE: ${{ inputs.version_code }}
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+          INPUT_CHANNEL: ${{ inputs.channel }}
         run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            CHANNEL="$INPUT_CHANNEL"
+          elif [ "$REF_NAME" = "beta" ]; then
+            CHANNEL="beta"
+          else
+            CHANNEL="stable"
+          fi
+
+          case "$CHANNEL" in
+            stable)
+              echo 'flavors=["foss","gms","izzy"]' >> "$GITHUB_OUTPUT"
+              echo "build_type=release" >> "$GITHUB_OUTPUT"
+              ;;
+            beta)
+              echo 'flavors=["foss","gms"]' >> "$GITHUB_OUTPUT"
+              echo "build_type=release" >> "$GITHUB_OUTPUT"
+              ;;
+            debug)
+              echo 'flavors=["foss","gms","izzy"]' >> "$GITHUB_OUTPUT"
+              echo "build_type=debug" >> "$GITHUB_OUTPUT"
+              ;;
+            *)
+              echo "Unsupported channel: $CHANNEL"
+              exit 1
+              ;;
+          esac
+          echo "value=$CHANNEL" >> "$GITHUB_OUTPUT"
+
+      - name: Resolve version
+        id: version
+        shell: bash
+        env:
+          INPUT_VERSION_NAME: ${{ inputs.version_name }}
+          INPUT_VERSION_CODE: ${{ inputs.version_code }}
+          CHANNEL: ${{ steps.channel.outputs.value }}
+        run: |
+          VERSION_NAME="${INPUT_VERSION_NAME:-9.21.0}"
+          VERSION_CODE="${INPUT_VERSION_CODE:-166}"
+
           if ! [[ "$VERSION_CODE" =~ ^[1-9][0-9]*$ ]]; then
             echo "Version Code must be a positive integer."
             exit 1
           fi
 
+          if [ "$CHANNEL" = "beta" ] && [[ "$VERSION_NAME" != *-beta ]]; then
+            VERSION_NAME="${VERSION_NAME}-beta"
+          fi
+
+          echo "name=$VERSION_NAME" >> "$GITHUB_OUTPUT"
+          echo "code=$VERSION_CODE" >> "$GITHUB_OUTPUT"
+
+  build:
+    name: ${{ needs.prepare.outputs.channel }} / ${{ matrix.flavor }} / ${{ needs.prepare.outputs.version_name }} (${{ needs.prepare.outputs.build_type }})
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        flavor: ${{ fromJSON(needs.prepare.outputs.flavors) }}
+    steps:
       - name: Checkout
         uses: actions/checkout@v4
 
@@ -69,11 +120,9 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: "21"
 
-      # Reuse one signing key across clean GitHub-hosted runners.
-      # The cache is a continuity workaround; a permanent GitHub Actions secret
-      # is still required for guaranteed long-term signing-key retention.
+      # Keep one CI signing certificate across builds so installed APKs can update.
       - name: Restore Alya signing keystore
         uses: actions/cache@v4
         with:
@@ -107,19 +156,23 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build selected APK
+      - name: Build APK
         env:
-          VERSION_NAME: ${{ inputs.version_name }}
-          VERSION_CODE: ${{ inputs.version_code }}
-          FLAVOR: ${{ inputs.flavor }}
-          BUILD_TYPE: ${{ inputs.build_type }}
+          VERSION_NAME: ${{ needs.prepare.outputs.version_name }}
+          VERSION_CODE: ${{ needs.prepare.outputs.version_code }}
+          FLAVOR: ${{ matrix.flavor }}
+          BUILD_TYPE: ${{ needs.prepare.outputs.build_type }}
+        shell: bash
         run: |
-          ./gradlew --no-daemon --no-configuration-cache ":app:assemble${FLAVOR^}${BUILD_TYPE^}" -PalyaVersionName="$VERSION_NAME" -PalyaVersionCode="$VERSION_CODE"
+          TASK="assemble${FLAVOR^}${BUILD_TYPE^}"
+          ./gradlew --no-daemon --no-configuration-cache ":app:$TASK" \
+            -PalyaVersionName="$VERSION_NAME" \
+            -PalyaVersionCode="$VERSION_CODE"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Alya-${{ inputs.channel }}-${{ inputs.flavor }}-${{ inputs.version_name }}-${{ inputs.version_code }}-${{ inputs.build_type }}
-          path: app/build/outputs/apk/${{ inputs.flavor }}/${{ inputs.build_type }}/*.apk
+          name: Alya-${{ needs.prepare.outputs.channel }}-${{ matrix.flavor }}-${{ needs.prepare.outputs.version_name }}-${{ needs.prepare.outputs.version_code }}
+          path: app/build/outputs/apk/${{ matrix.flavor }}/${{ needs.prepare.outputs.build_type }}/*.apk
           if-no-files-found: error
           retention-days: 30
