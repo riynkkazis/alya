@@ -87,9 +87,7 @@ jobs:
           FLAVOR: ${{ inputs.flavor }}
           BUILD_TYPE: ${{ inputs.build_type }}
         run: |
-          ./gradlew --no-daemon ":app:assemble${FLAVOR^}${BUILD_TYPE^}" \\
-            -PalyaVersionName="$VERSION_NAME" \\
-            -PalyaVersionCode="$VERSION_CODE"
+          ./gradlew --no-daemon ":app:assemble${FLAVOR^}${BUILD_TYPE^}" -PalyaVersionName="$VERSION_NAME" -PalyaVersionCode="$VERSION_CODE"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
