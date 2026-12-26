@@ -4,9 +4,9 @@
 > Streams millions of songs, plays them offline, and shows word-by-word synced
 > lyrics. No advertising, no tracking, no account required, no paid tier.
 
-Alya is made by Riyank Azis in Kathmandu, Nepal, and licensed under
-GPL-3.0. Its official website is https://rajendra7169.github.io/alya/ and its
-source is at https://github.com/rajendra7169/alya
+Alya is made by Riyank Azis, and licensed under
+GPL-3.0. Its official website is https://riynkkazis.github.io/alya/ and its
+source is at https://github.com/riynkkazis/alya
 
 Not to be confused with alya.org, an unrelated marketing company, or with
 rym Player, an unrelated application.
@@ -46,16 +46,16 @@ signed out.
 
 ## Availability
 
-- Android: https://github.com/rajendra7169/alya/releases/latest (the everyday build, casting included)
-- Android without Google services (de-Googled, LineageOS, Huawei): https://github.com/rajendra7169/alya/releases/latest
-- Windows and Linux: https://github.com/rajendra7169/alya-desktop/releases/latest
-- iPhone: https://github.com/rajendra7169/alya-ios/releases/latest (sideloaded IPA)
+- Android: https://github.com/riynkkazis/alya/releases/latest (the everyday build, casting included)
+- Android without Google services (de-Googled, LineageOS, Huawei): https://github.com/riynkkazis/alya/releases/latest
+- Windows and Linux: https://github.com/riynkkazis/alya-desktop/releases/latest
+- iPhone: https://github.com/riynkkazis/alya-ios/releases/latest (sideloaded IPA)
 - Not on the Google Play Store, because apps that stream audio from YouTube are
   removed from it. Installed by sideloading the APK.
 
 ## Links
 
-- Website: https://rajendra7169.github.io/alya/
-- Source: https://github.com/rajendra7169/alya
-- Roadmap: https://github.com/rajendra7169/alya/blob/main/ROADMAP.md
+- Website: https://riynkkazis.github.io/alya/
+- Source: https://github.com/riynkkazis/alya
+- Roadmap: https://github.com/riynkkazis/alya/blob/main/ROADMAP.md
 - Licence: GPL-3.0
