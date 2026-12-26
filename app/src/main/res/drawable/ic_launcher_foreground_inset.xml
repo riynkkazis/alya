@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon foreground: AL monogram centered inside the 108dp canvas
+     within the 66dp safe zone so it never clips on circular or squircle masks. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M59.54,46.14L59.37,46.72L59.21,46.8L58.14,49.18L56.83,51.56L56.83,51.88L56.58,52.05L56.17,52.95L56.01,54.43L56.5,55.74L56.75,55.99L56.83,56.56L57.73,58.37L57.82,58.86L58.14,59.27L58.47,60.34L59.05,61.32L59.05,61.65L59.37,62.06L59.95,63.78L60.19,63.95L60.77,65.26L60.77,65.59L61.34,66.57L61.43,67.06L62.98,70.43L63.07,70.92L63.39,71.33L63.39,71.66L64.46,72.97L65.86,73.46L76.93,73.46L77.75,72.97L77.92,72.4L77.92,67.47L77.75,66.9L77.34,66.49L76.77,66.33L69.96,66.33L69.22,66.08L68.56,65.59L67.66,63.62L67.58,63.13L67.33,62.88L66.27,59.93L66.02,59.76L65.94,59.19L65.12,57.55L64.63,55.99L63.31,53.2L63.07,52.21L62.49,51.15L62.33,50.41L62.0,49.92L60.36,45.89L60.03,45.65Z M54.04,31.54L47.64,31.37L46.82,31.78L46.0,32.85L30.25,71.74L30.0,72.97L30.33,73.38L35.91,73.55L37.38,72.97L38.37,71.0L40.99,63.86L41.65,63.13L55.85,63.04L56.26,62.8L56.26,61.98L54.45,57.38L53.55,56.48L44.36,56.23L44.69,54.76L50.18,41.46L50.68,41.63L53.88,48.93L54.21,48.93L58.31,41.71L58.31,39.99L55.44,33.26L54.62,31.95Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="31.37"
+                android:endX="54"
+                android:endY="73.63">
+                <item
+                    android:offset="0"
+                    android:color="#8A3139" />
+                <item
+                    android:offset="1"
+                    android:color="#601A22" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

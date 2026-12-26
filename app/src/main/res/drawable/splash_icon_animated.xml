@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Minimalist Draw-to-Fill launch icon for AL (~700 ms):
+     a crisp rose-maroon outline traces A and L simultaneously, then fills smoothly
+     into the final burgundy gradient with a subtle scale settle (no bounce). -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="288dp" android:height="288dp"
+            android:viewportWidth="1024" android:viewportHeight="1024">
+            <group android:scaleX="0.64" android:scaleY="0.64" android:pivotX="512" android:pivotY="512">
+                <group android:name="logoRoot" android:pivotX="512" android:pivotY="492"
+                    android:scaleX="0.93" android:scaleY="0.93" android:translateY="35">
+                    <!-- Solid gradient fill (fades in smoothly after outline draws) -->
+                    <path android:name="fillA"
+                        android:fillAlpha="0"
+                        android:pathData="M512.0 199.0 L499.0 196.0 L426.0 196.0 L410.0 202.0 L401.0 213.0 L380.0 263.0 L377.0 274.0 L370.0 287.0 L367.0 300.0 L359.0 315.0 L357.0 324.0 L349.0 340.0 L349.0 344.0 L344.0 352.0 L312.0 435.0 L296.0 471.0 L274.0 529.0 L269.0 538.0 L260.0 564.0 L246.0 595.0 L229.0 641.0 L219.0 662.0 L219.0 666.0 L213.0 677.0 L200.0 714.0 L195.0 722.0 L174.0 775.0 L174.0 782.0 L177.0 786.0 L181.0 788.0 L263.0 788.0 L270.0 786.0 L276.0 781.0 L284.0 767.0 L285.0 760.0 L289.0 754.0 L290.0 748.0 L321.0 674.0 L330.0 649.0 L338.0 642.0 L536.0 641.0 L542.0 637.0 L542.0 628.0 L513.0 557.0 L506.0 551.0 L497.0 549.0 L378.0 549.0 L373.0 544.0 L383.0 516.0 L388.0 508.0 L388.0 504.0 L422.0 425.0 L425.0 414.0 L432.0 400.0 L435.0 389.0 L440.0 381.0 L456.0 339.0 L462.0 335.0 L466.0 341.0 L504.0 434.0 L510.0 442.0 L515.0 441.0 L524.0 427.0 L534.0 406.0 L569.0 345.0 L572.0 337.0 L572.0 320.0 L554.0 281.0 L554.0 277.0 L525.0 211.0 Z">
+                        <aapt:attr name="android:fillColor">
+                            <gradient android:type="linear"
+                                android:startX="512" android:startY="196"
+                                android:endX="512" android:endY="789"
+                                android:startColor="#FF893038"
+                                android:endColor="#FF5F1B22"/>
+                        </aapt:attr>
+                    </path>
+                    <path android:name="fillL"
+                        android:fillAlpha="0"
+                        android:pathData="M595.0 398.0 L590.0 404.0 L541.0 505.0 L541.0 523.0 L637.0 744.0 L648.0 766.0 L661.0 781.0 L679.0 788.0 L833.0 788.0 L839.0 786.0 L845.0 781.0 L847.0 774.0 L848.0 713.0 L845.0 697.0 L840.0 692.0 L830.0 689.0 L735.0 689.0 L723.0 684.0 L717.0 679.0 L702.0 648.0 L604.0 407.0 L600.0 400.0 Z">
+                        <aapt:attr name="android:fillColor">
+                            <gradient android:type="linear"
+                                android:startX="512" android:startY="196"
+                                android:endX="512" android:endY="789"
+                                android:startColor="#FF893038"
+                                android:endColor="#FF5F1B22"/>
+                        </aapt:attr>
+                    </path>
+                    <!-- Crisp tracing outline (draws first, then fades out) -->
+                    <path android:name="strokeA"
+                        android:fillColor="#00000000"
+                        android:strokeColor="#FFB85E67"
+                        android:strokeWidth="12"
+                        android:strokeLineCap="round"
+                        android:strokeLineJoin="round"
+                        android:strokeAlpha="1"
+                        android:trimPathEnd="0"
+                        android:pathData="M512.0 199.0 L499.0 196.0 L426.0 196.0 L410.0 202.0 L401.0 213.0 L380.0 263.0 L377.0 274.0 L370.0 287.0 L367.0 300.0 L359.0 315.0 L357.0 324.0 L349.0 340.0 L349.0 344.0 L344.0 352.0 L312.0 435.0 L296.0 471.0 L274.0 529.0 L269.0 538.0 L260.0 564.0 L246.0 595.0 L229.0 641.0 L219.0 662.0 L219.0 666.0 L213.0 677.0 L200.0 714.0 L195.0 722.0 L174.0 775.0 L174.0 782.0 L177.0 786.0 L181.0 788.0 L263.0 788.0 L270.0 786.0 L276.0 781.0 L284.0 767.0 L285.0 760.0 L289.0 754.0 L290.0 748.0 L321.0 674.0 L330.0 649.0 L338.0 642.0 L536.0 641.0 L542.0 637.0 L542.0 628.0 L513.0 557.0 L506.0 551.0 L497.0 549.0 L378.0 549.0 L373.0 544.0 L383.0 516.0 L388.0 508.0 L388.0 504.0 L422.0 425.0 L425.0 414.0 L432.0 400.0 L435.0 389.0 L440.0 381.0 L456.0 339.0 L462.0 335.0 L466.0 341.0 L504.0 434.0 L510.0 442.0 L515.0 441.0 L524.0 427.0 L534.0 406.0 L569.0 345.0 L572.0 337.0 L572.0 320.0 L554.0 281.0 L554.0 277.0 L525.0 211.0 Z"/>
+                    <path android:name="strokeL"
+                        android:fillColor="#00000000"
+                        android:strokeColor="#FFB85E67"
+                        android:strokeWidth="12"
+                        android:strokeLineCap="round"
+                        android:strokeLineJoin="round"
+                        android:strokeAlpha="1"
+                        android:trimPathEnd="0"
+                        android:pathData="M595.0 398.0 L590.0 404.0 L541.0 505.0 L541.0 523.0 L637.0 744.0 L648.0 766.0 L661.0 781.0 L679.0 788.0 L833.0 788.0 L839.0 786.0 L845.0 781.0 L847.0 774.0 L848.0 713.0 L845.0 697.0 L840.0 692.0 L830.0 689.0 L735.0 689.0 L723.0 684.0 L717.0 679.0 L702.0 648.0 L604.0 407.0 L600.0 400.0 Z"/>
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <target android:name="logoRoot">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX"
+                    android:valueFrom="0.93" android:valueTo="1"
+                    android:startOffset="0" android:duration="650"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+                <objectAnimator android:propertyName="scaleY"
+                    android:valueFrom="0.93" android:valueTo="1"
+                    android:startOffset="0" android:duration="650"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+            </set>
+        </aapt:attr>
+    </target>
+
+    <target android:name="strokeA">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="trimPathEnd"
+                    android:valueFrom="0" android:valueTo="1"
+                    android:startOffset="0" android:duration="420"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+                <objectAnimator android:propertyName="strokeAlpha"
+                    android:valueFrom="1" android:valueTo="0"
+                    android:startOffset="340" android:duration="280"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+            </set>
+        </aapt:attr>
+    </target>
+
+    <target android:name="strokeL">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="trimPathEnd"
+                    android:valueFrom="0" android:valueTo="1"
+                    android:startOffset="70" android:duration="400"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+                <objectAnimator android:propertyName="strokeAlpha"
+                    android:valueFrom="1" android:valueTo="0"
+                    android:startOffset="370" android:duration="280"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+            </set>
+        </aapt:attr>
+    </target>
+
+    <target android:name="fillA">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha"
+                android:valueFrom="0" android:valueTo="1"
+                android:startOffset="260" android:duration="320"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/fast_out_slow_in"/>
+        </aapt:attr>
+    </target>
+
+    <target android:name="fillL">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha"
+                android:valueFrom="0" android:valueTo="1"
+                android:startOffset="310" android:duration="320"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/fast_out_slow_in"/>
+        </aapt:attr>
+    </target>
+</animated-vector>
