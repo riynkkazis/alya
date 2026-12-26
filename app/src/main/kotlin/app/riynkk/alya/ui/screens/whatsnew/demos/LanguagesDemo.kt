@@ -37,8 +37,8 @@ private class Sample(
 )
 
 /**
- * App language: the list of languages in their own names, a finger picks Tamil, then Persian,
- * then Malayalam, and the little Home beside it switches to each, with the app's real words.
+ * App language: the list of languages in their own names, a finger picks Indonesian, then Malay,
+ * then Filipino, and the little Home beside it switches to each, with the app's real words.
  */
 @Composable
 internal fun LanguagesDemo(
