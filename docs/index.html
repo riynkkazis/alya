@@ -2380,11 +2380,11 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hove
 
   Promise.all([
     ...REPOS.map(r =>
-      fetch('https://api.github.com/repos/rajendra7169/' + r + '/releases')
+      fetch('https://api.github.com/repos/riynkkazis/' + r + '/releases')
         .then(res => res.ok ? res.json() : [])
         .catch(() => [])
     ),
-    fetch('https://api.github.com/repos/rajendra7169/alya')
+    fetch('https://api.github.com/repos/riynkkazis/alya')
       .then(res => res.ok ? res.json() : null)
       .catch(() => null),
   ]).then(all => {
