@@ -38,12 +38,12 @@ internal class SampleSong(
  */
 internal val SAMPLE_SONGS =
     listOf(
-        SampleSong("Lantern Season", "Mira Vale"),
-        SampleSong("Paper Skylines", "The Low Tides"),
-        SampleSong("Monsoon Postcards", "Aarav Sen"),
-        SampleSong("Neon Riverside", "Kite & Co"),
-        SampleSong("Late Bus Home", "Juniper Ave"),
-        SampleSong("Echo Valley", "Sherpa Sound"),
+        SampleSong("Ruang Rindu", "Naya Kirana"),
+        SampleSong("Cerita di Beranda", "Kelana Pagi"),
+        SampleSong("Senja di Ujung Kota", "Nara Putri"),
+        SampleSong("Lampu Kota", "Senandika"),
+        SampleSong("Pulang Menjelang Pagi", "Arunika"),
+        SampleSong("Langit Setelah Hujan", "Raka Pratama"),
     )
 
 private fun DrawScope.layout(

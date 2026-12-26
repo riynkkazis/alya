@@ -22,7 +22,7 @@ import app.riynkk.alya.R
 import java.util.Locale
 
 /** A few of the new languages, in different scripts. */
-private val TAGS = listOf("sv", "ta", "fa", "ml", "fi", "pa")
+private val TAGS = listOf("id", "ms", "fil", "th", "sv", "fi")
 
 /** The ones the finger picks, as places in [TAGS]. */
 private val PICKS = listOf(1, 2, 3)
