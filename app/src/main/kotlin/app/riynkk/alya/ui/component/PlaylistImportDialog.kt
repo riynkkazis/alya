@@ -777,7 +777,7 @@ private fun FillingFlame(
             Icon(
                 painter = painterResource(R.drawable.check),
                 contentDescription = null,
-                tint = Color(0xFF2A1700),
+                tint = Color.White,
                 modifier = Modifier.size(if (compact) 14.dp else 17.dp),
             )
         }
@@ -785,9 +785,9 @@ private fun FillingFlame(
 }
 
 /**
- * The songs as they are looked for: a spinner while each is searched, then its cover with an
- * amber tick when it is found here, or a grey cross when it is not. The newest stay in view and
- * the older ones slide up and fade out at the top.
+ * The songs as they are looked for: a spinner while each is searched, then its cover with a
+ * white tick on the Alya brand-coloured badge when it is found here, or a grey cross when it is
+ * not. The newest stay in view and the older ones slide up and fade out at the top.
  */
 @Composable
 private fun SongList(
@@ -909,7 +909,7 @@ private fun SongRow(
                         Icon(
                             painter = painterResource(R.drawable.check),
                             contentDescription = null,
-                            tint = Color(0xFF2A1700),
+                            tint = Color.White,
                             modifier = Modifier.size(15.dp),
                         )
                     }
