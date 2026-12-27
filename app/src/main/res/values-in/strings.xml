@@ -103,24 +103,31 @@
     <string name="artist_name">Nama artis</string>
     <string name="error_artist_name_empty">Nama artis tidak boleh kosong.</string>
     <plurals name="n_song">
+        <item quantity="one">%d lagu</item>
         <item quantity="other">%d lagu</item>
     </plurals>
     <plurals name="n_artist">
+        <item quantity="one">%d artis</item>
         <item quantity="other">%d artis</item>
     </plurals>
     <plurals name="n_album">
+        <item quantity="one">%d album</item>
         <item quantity="other">%d album</item>
     </plurals>
     <plurals name="n_playlist">
+        <item quantity="one">%d playlist</item>
         <item quantity="other">%d playlist</item>
     </plurals>
     <plurals name="n_week">
+        <item quantity="one">%d minggu</item>
         <item quantity="other">%d minggu</item>
     </plurals>
     <plurals name="n_month">
+        <item quantity="one">%d bulan</item>
         <item quantity="other">%d bulan</item>
     </plurals>
     <plurals name="n_year">
+        <item quantity="one">%d tahun</item>
         <item quantity="other">%d tahun</item>
     </plurals>
     <string name="playlist_imported">Playlist diimpor</string>
