@@ -86,8 +86,6 @@ import app.riynkk.alya.ui.screens.settings.MockPhoneWidth
 import app.riynkk.alya.ui.screens.settings.MockPhoneHeight
 import app.riynkk.alya.ui.screens.settings.ThemePhonePreview
 import app.riynkk.alya.ui.theme.AlyaTheme
-import app.riynkk.alya.ui.theme.rymGradientEnd
-import app.riynkk.alya.ui.theme.rymThemeColor
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
 import kotlinx.coroutines.launch
@@ -140,7 +138,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                         .clip(CircleShape)
                         .background(
                             if (active) {
-                                Brush.horizontalGradient(listOf(rymThemeColor, rymGradientEnd))
+                                Brush.horizontalGradient(listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary))
                             } else {
                                 Brush.horizontalGradient(
                                     listOf(Color.White.copy(alpha = 0.22f), Color.White.copy(alpha = 0.22f)),
@@ -162,8 +160,8 @@ fun OnboardingScreen(onFinish: () -> Unit) {
             },
             shape = CircleShape,
             colors = ButtonDefaults.buttonColors(
-                containerColor = rymThemeColor,
-                contentColor = Color.Black,
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
             ),
             modifier = modifier.height(54.dp),
         ) {
@@ -183,7 +181,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                 Brush.verticalGradient(
                     listOf(
                         Color.Black,
-                        lerp(Color.Black, rymThemeColor, 0.14f),
+                        lerp(Color.Black, MaterialTheme.colorScheme.primary, 0.14f),
                         Color.Black,
                     ),
                 ),
@@ -370,9 +368,8 @@ private fun OnboardWords(page: OnboardPage) {
  */
 @Composable
 private fun OnboardInterior(screen: OnboardScreen) {
-    // A fresh install opens in rym amber on pure black, so that's what the
-    // phones show; a different tint per page made them look like another app.
-    val accent = rymThemeColor
+    // Keep every onboarding phone mock aligned with the active Alya theme.
+    val accent = MaterialTheme.colorScheme.primary
     val pureBlack = true
     when (screen) {
         OnboardScreen.HOME ->
