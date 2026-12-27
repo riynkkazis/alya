@@ -1825,4 +1825,5 @@
         <item quantity="one">Laddar ned %1$d låt</item>
         <item quantity="other">Laddar ned %1$d låtar</item>
     </plurals>
+
 </resources>
