@@ -141,7 +141,11 @@ fun OnlinePlaylistScreen(
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
 
     val playlist by viewModel.playlist.collectAsStateWithLifecycle()
+    val playlistPlaybackKey = playlist?.id?.let { "youtube-playlist:$it" }
+    val currentQueueKey by playerConnection.currentQueueKey.collectAsStateWithLifecycle()
     val songs by viewModel.playlistSongs.collectAsStateWithLifecycle()
+    val currentSongBelongsToQueue = songs.any { it.id == mediaMetadata?.id }
+    val isCurrentPlaylistPlaying = isPlaying && currentQueueKey == playlistPlaybackKey
     val dbPlaylist by viewModel.dbPlaylist.collectAsStateWithLifecycle()
     val isLoading by viewModel.isLoading.collectAsStateWithLifecycle()
     val isLoadingMore by viewModel.isLoadingMore.collectAsStateWithLifecycle()
@@ -725,17 +729,20 @@ private fun OnlinePlaylistHeader(
                 }
             },
             onPlay = {
-                if (!isListenTogetherGuest && songs.isNotEmpty()) {
-                    playerConnection.playQueue(
+                if (!isListenTogetherGuest && songs.isNotEmpty() && playlist != null) {
+                    playerConnection.playOrToggleQueue(
                         YouTubePlaylistQueue(
                             playlistId = playlist.id,
                             playlistTitle = playlist.title,
                             initialSongs = songs,
                             initialContinuation = continuation,
                         ),
+                        currentSongBelongsToQueue = currentSongBelongsToQueue,
+                        isCurrentlyPlaying = isPlaying,
                     )
                 }
             },
+            isPlaying = isCurrentPlaylistPlaying,
             onShuffle =
                 if (songs.isEmpty()) {
                     null
@@ -744,10 +751,10 @@ private fun OnlinePlaylistHeader(
                         if (!isListenTogetherGuest) {
                             val endpoint = playlist.shuffleEndpoint
                             if (endpoint != null) {
-                                playerConnection.playQueue(YouTubeQueue(endpoint))
+                                playerConnection.playQueue(YouTubeQueue(endpoint, playbackKey = playlistPlaybackKey))
                             } else {
                                 playerConnection.playQueue(
-                                    ListQueue(title = playlist.title, items = songs.shuffled().map { it.toMediaItem() }),
+                                    ListQueue(title = playlist.title, items = songs.shuffled().map { it.toMediaItem() }, playbackKey = playlistPlaybackKey),
                                 )
                             }
                         }

@@ -419,7 +419,12 @@ class MusicService :
 
     private lateinit var audioQuality: app.riynkk.alya.constants.AudioQuality
 
+    val currentQueueKey = MutableStateFlow<String?>(null)
     private var currentQueue: Queue = EmptyQueue
+        set(value) {
+            field = value
+            currentQueueKey.value = value.playbackKey
+        }
     var queueTitle: String? = null
         set(value) {
             field = value

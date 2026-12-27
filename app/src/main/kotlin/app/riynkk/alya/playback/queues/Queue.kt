@@ -13,6 +13,7 @@ import app.riynkk.alya.utils.BlockedArtists
 
 interface Queue {
     val preloadItem: MediaMetadata?
+    val playbackKey: String? get() = null
 
     suspend fun getInitialStatus(): Status
 

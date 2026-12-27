@@ -9,6 +9,7 @@ package app.riynkk.alya.lyrics
 object LyricsProviderRegistry {
     private val providerMap = mapOf(
         "BetterLyrics" to BetterLyricsProvider,
+        "LrcRed" to LrcRedLyricsProvider,
         "Paxsenix" to PaxsenixLyricsProvider,
         "LrcLib" to LrcLibLyricsProvider,
         "KuGou" to KuGouLyricsProvider,
@@ -28,24 +29,23 @@ object LyricsProviderRegistry {
         if (orderString.isBlank()) {
             return getDefaultProviderOrder()
         }
-        return orderString.split(",").map { it.trim() }.filter { it in providerNames }
+        val primaryOrder = listOf("LrcRed", "Paxsenix", "BetterLyrics")
+        val savedOrder = orderString.split(",").map { it.trim() }.filter { it in providerNames }.distinct()
+        return primaryOrder +
+            savedOrder.filterNot { it in primaryOrder } +
+            providerNames.filterNot { it in primaryOrder || it in savedOrder }
     }
 
     fun serializeProviderOrder(providers: List<String>): String {
         return providers.filter { it in providerNames }.joinToString(",")
     }
 
-    // Ordered by real-world match quality on this catalog:
-    // - Paxsenix (Apple Music): scores candidates by duration AND title before
-    //   accepting — the most reliable synced source in practice
-    // - LrcLib: strict duration match, often timed to the exact video edit
-    // - BetterLyrics aggregator (Musixmatch et al., exact video id)
-    // - YouTube sources: exact video, subtitles synced / lyrics plain
-    // - KuGou (title-verified) and LyricsPlus last
+    // LrcRed is tried first; Paxsenix and BetterLyrics are trusted fallbacks.
     fun getDefaultProviderOrder(): List<String> = listOf(
+        "LrcRed",
         "Paxsenix",
-        "LrcLib",
         "BetterLyrics",
+        "LrcLib",
         "YouTubeSubtitle",
         "YouTube",
         "KuGou",

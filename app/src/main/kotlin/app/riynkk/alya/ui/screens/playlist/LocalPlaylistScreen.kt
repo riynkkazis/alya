@@ -141,6 +141,7 @@ import app.riynkk.alya.ui.component.DraggableScrollbar
 import app.riynkk.alya.ui.component.EmptyPlaceholder
 import app.riynkk.alya.ui.component.ExpandableText
 import app.riynkk.alya.ui.component.IconButton
+import app.riynkk.alya.ui.component.PlaylistPlayButton
 import app.riynkk.alya.ui.component.LocalMenuState
 import app.riynkk.alya.ui.component.OverlayEditButton
 import app.riynkk.alya.ui.component.SongListItem
@@ -184,6 +185,7 @@ fun LocalPlaylistScreen(
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
 
     val playlist by viewModel.playlist.collectAsStateWithLifecycle()
+    val playlistPlaybackKey = "local-playlist:${playlist?.playlist?.id.orEmpty()}"
     val songs by viewModel.playlistSongs.collectAsStateWithLifecycle()
     val onlinePlaylist by viewModel.onlinePlaylist.collectAsStateWithLifecycle()
     val mutableSongs = remember { mutableStateListOf<PlaylistSong>() }
@@ -745,13 +747,14 @@ fun LocalPlaylistScreen(
                                             if (inSelectMode) {
                                                 onCheckedChange(!selection.contains(song.map.id))
                                             } else if (song.song.id == mediaMetadata?.id) {
-                                                playerConnection.togglePlayPause()
+                                                if (isPlaying) playerConnection.pause() else playerConnection.play()
                                             } else {
                                                 playerConnection.playQueue(
                                                     ListQueue(
                                                         title = playlist!!.playlist.name,
                                                         items = songs.map { it.song.toMediaItem() },
                                                         startIndex = songs.indexOfFirst { it.map.id == song.map.id },
+                                                        playbackKey = playlistPlaybackKey,
                                                     ),
                                                 )
                                             }
@@ -958,6 +961,12 @@ fun LocalPlaylistHeader(
 ) {
     val navController = LocalNavController.current
     val playerConnection = LocalPlayerConnection.current ?: return
+    val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
+    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val playlistPlaybackKey = "local-playlist:${playlist.playlist.id}"
+    val currentSongBelongsToQueue = songs.any { it.song.song.id == mediaMetadata?.id }
+    val currentQueueKey by playerConnection.currentQueueKey.collectAsStateWithLifecycle()
+    val isCurrentPlaylistPlaying = isPlaying && currentQueueKey == playlistPlaybackKey
     val context = LocalContext.current
     val database = LocalDatabase.current
     val menuState = LocalMenuState.current
@@ -1415,6 +1424,7 @@ fun LocalPlaylistHeader(
                         ListQueue(
                             title = playlist.playlist.name,
                             items = songs.shuffled().map { it.song.toMediaItem() },
+                            playbackKey = playlistPlaybackKey,
                         ),
                     )
                 },
@@ -1434,32 +1444,20 @@ fun LocalPlaylistHeader(
                 }
             }
 
-            // Play Button - Larger primary circular button
-            Surface(
+            PlaylistPlayButton(
+                isPlaying = isCurrentPlaylistPlaying,
                 onClick = {
-                    playerConnection.playQueue(
+                    playerConnection.playOrToggleQueue(
                         ListQueue(
                             title = playlist.playlist.name,
                             items = songs.map { it.song.toMediaItem() },
+                            playbackKey = playlistPlaybackKey,
                         ),
+                        currentSongBelongsToQueue = currentSongBelongsToQueue,
+                        isCurrentlyPlaying = isPlaying,
                     )
                 },
-                color = MaterialTheme.colorScheme.primary,
-                shape = CircleShape,
-                modifier = Modifier.size(72.dp),
-            ) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier.fillMaxSize(),
-                ) {
-                    Icon(
-                        painter = painterResource(R.drawable.play),
-                        contentDescription = stringResource(R.string.play),
-                        tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(32.dp),
-                    )
-                }
-            }
+            )
 
             // Menu Button - Smaller secondary button
             Surface(
