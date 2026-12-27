@@ -14,7 +14,7 @@
     <string name="already_in_playlist">Já está na playlist:</string>
     <plurals name="n_time">
         <item quantity="one">%d vez</item>
-        <item quantity="many">%d de vezes</item>
+        <item quantity="many">%d vezes</item>
         <item quantity="other">%d vezes</item>
     </plurals>
     <string name="similar_content">Conteúdo similar</string>
@@ -45,8 +45,8 @@
     <string name="top_length">Tamanho da playlist \"Mais Tocadas\"</string>
     <string name="history_duration">Duração do histórico</string>
     <plurals name="seconds">
-        <item quantity="one">%d segundo</item>
-        <item quantity="many">%d de segundos</item>
+        <item quantity="one">1 segundo</item>
+        <item quantity="many">%d segundos</item>
         <item quantity="other">%d segundos</item>
     </plurals>
     <string name="local_history">Local</string>
@@ -266,7 +266,7 @@
     <string name="wrapped_playlist_saved">Playlist salva</string>
     <plurals name="profiles_count">
         <item quantity="one">%d perfil</item>
-        <item quantity="many">%d de perfis</item>
+        <item quantity="many">%d perfis</item>
         <item quantity="other">%d perfis</item>
     </plurals>
     <string name="equalizer_header">Equalizador</string>
@@ -725,7 +725,7 @@
     <string name="alarm_no_playlists">Nenhuma playlist encontrada</string>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d música</item>
-        <item quantity="many">%d de músicas</item>
+        <item quantity="many">%d músicas</item>
         <item quantity="other">%d músicas</item>
     </plurals>
     <string name="alarm_selected">Selecionado</string>
@@ -1306,7 +1306,7 @@
     <string name="video_on_mobile_switch_desc">No player Video Art. Vídeos gastam muito mais dados que a capa</string>
     <string name="local_music_reason">Motivo: %1$s</string>
     <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d música, compartilhada com você.</item>
+        <item quantity="one">%1$s, uma música, compartilhada com você.</item>
         <item quantity="many">%1$s, %2$d músicas, compartilhadas com você.</item>
         <item quantity="other">%1$s, %2$d músicas, compartilhadas com você.</item>
     </plurals>
