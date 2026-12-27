@@ -59,5 +59,5 @@ Alya est distribué sous licence GNU General Public License v3.0. Son cœur de s
 
 Alya n'est ni affilié à YouTube, à Google LLC ou à l'une de leurs sociétés affiliées, ni financé, autorisé ou approuvé par eux.
 
-Code source, versions et suivi des problèmes : https://github.com/rajendra7169/alya
-Site web : https://rajendra7169.github.io/alya/
+Code source, versions et suivi des problèmes : https://github.com/riynkkazis/alya
+Site web : https://riynkkazis.github.io/alya/

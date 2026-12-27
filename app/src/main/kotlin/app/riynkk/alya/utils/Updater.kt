@@ -72,7 +72,7 @@ object Updater {
      * same key, so a wrong answer can at worst offer a download that will not
      * install. Only https addresses are accepted.
      */
-    internal var primaryApi = "https://api.github.com/repos/rajendra7169/alya"
+    internal var primaryApi = "https://api.github.com/repos/riynkkazis/alya"
     internal var backupHome = "https://rajendrapandey.info.np/alya/home.json"
 
     /** Which source the last answer came from, for the update screen to say. */

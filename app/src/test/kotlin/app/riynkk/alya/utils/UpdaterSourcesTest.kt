@@ -56,7 +56,7 @@ class UpdaterSourcesTest {
     @After
     fun tearDown() {
         Updater.client = HttpClient()
-        Updater.primaryApi = "https://api.github.com/repos/rajendra7169/alya"
+        Updater.primaryApi = "https://api.github.com/repos/riynkkazis/alya"
         Updater.backupHome = "https://rajendrapandey.info.np/alya/home.json"
     }
 

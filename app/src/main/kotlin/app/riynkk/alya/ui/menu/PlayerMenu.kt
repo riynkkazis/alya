@@ -1888,7 +1888,7 @@ fun ListenTogetherDialog(
                                 Spacer(modifier = Modifier.height(12.dp))
                                 val inviteLink =
                                     remember(room.roomCode) {
-                                        "https://rajendra7169.github.io/alya/listen?code=${room.roomCode}"
+                                        "https://riynkkazis.github.io/alya/listen?code=${room.roomCode}"
                                     }
                                 Row(
                                     verticalAlignment = Alignment.CenterVertically,

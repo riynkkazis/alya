@@ -43,9 +43,9 @@ private data class DeveloperApp(
 )
 
 private val developerApps = listOf(
-    DeveloperApp("Blazix", R.string.developer_app_blazix, R.drawable.app_blazix, "https://github.com/rajendra7169/blazix"),
-    DeveloperApp("Blazbuds", R.string.developer_app_blazbuds, R.drawable.app_blazbuds, "https://github.com/rajendra7169/blazbuds"),
-    DeveloperApp("Fitevo", R.string.developer_app_fitevo, R.drawable.app_fitevo, "https://github.com/rajendra7169/fitevo"),
+    DeveloperApp("Blazix", R.string.developer_app_blazix, R.drawable.app_blazix, "https://github.com/riynkkazis/blazix"),
+    DeveloperApp("Blazbuds", R.string.developer_app_blazbuds, R.drawable.app_blazbuds, "https://github.com/riynkkazis/blazbuds"),
+    DeveloperApp("Fitevo", R.string.developer_app_fitevo, R.drawable.app_fitevo, "https://github.com/riynkkazis/fitevo"),
 )
 
 /** "More apps by me": three tiles side by side, icon, name and a few words, under the note. */

@@ -626,8 +626,8 @@ class MainActivity : ComponentActivity() {
                         description = "",
                         releaseDate = "",
                         assets = listOf(
-                            app.riynkk.alya.utils.ReleaseAsset("Alya-gms.apk", "https://github.com/rajendra7169/alya/releases/latest/download/Alya-gms.apk", 0, "universal", "gms"),
-                            app.riynkk.alya.utils.ReleaseAsset("Alya.apk", "https://github.com/rajendra7169/alya/releases/latest/download/Alya.apk", 0, "universal", "foss"),
+                            app.riynkk.alya.utils.ReleaseAsset("Alya-gms.apk", "https://github.com/riynkkazis/alya/releases/latest/download/Alya-gms.apk", 0, "universal", "gms"),
+                            app.riynkk.alya.utils.ReleaseAsset("Alya.apk", "https://github.com/riynkkazis/alya/releases/latest/download/Alya.apk", 0, "universal", "foss"),
                         ),
                     )
             }

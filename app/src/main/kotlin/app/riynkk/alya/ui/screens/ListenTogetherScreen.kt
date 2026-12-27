@@ -129,7 +129,7 @@ import kotlin.math.sin
 import androidx.compose.material3.IconButton as MaterialIconButton
 
 /** The page a room invite opens; the app catches it and joins the room in the link. */
-private fun inviteLink(roomCode: String) = "https://rajendra7169.github.io/alya/listen?code=$roomCode"
+private fun inviteLink(roomCode: String) = "https://riynkkazis.github.io/alya/listen?code=$roomCode"
 
 /** A room code out of pasted text: from an invite link, or a bare 8-letter code. */
 private fun roomCodeIn(text: String): String? {

@@ -59,5 +59,5 @@ Alyaは、GNU General Public License v3.0のもとでライセンスされてい
 
 Alyaは、YouTube、Google LLC、およびそれらの関連会社とは提携しておらず、資金提供、認可、推奨も受けていません。
 
-ソースコード、リリース、課題トラッカー: https://github.com/rajendra7169/alya
-ウェブサイト: https://rajendra7169.github.io/alya/
+ソースコード、リリース、課題トラッカー: https://github.com/riynkkazis/alya
+ウェブサイト: https://riynkkazis.github.io/alya/
