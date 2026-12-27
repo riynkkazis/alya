@@ -31,7 +31,7 @@
     <string name="show_cached_playlist">Afficher la playlist « Mise en Cache »</string>
     <string name="token_adv_login_description">Il s\'agit d\'une méthode de connexion AVANCÉE. Au lieu d\'utiliser le portail Web, vous pouvez saisir ou mettre à jour votre jeton de connexion directement. Cela peut s\'avérer utile pour vous connecter rapidement sur plusieurs appareils. Les jetons dont le format n\'est pas reconnu seront rejetés</string>
     <plurals name="seconds">
-        <item quantity="one">%d seconde</item>
+        <item quantity="one">1 seconde</item>
         <item quantity="many">%d secondes</item>
         <item quantity="other">%d secondes</item>
     </plurals>
