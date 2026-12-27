@@ -1604,4 +1604,212 @@
     <string name="secure_dns">DNS aman</string>
     <string name="secure_dns_desc">Mencari alamat lewat tautan terenkripsi, sehingga jaringan yang memblokir pencarian tidak bisa menghentikan musik Anda</string>
     <string name="secure_dns_off">Mati</string>
+
+    <!-- Added Indonesian translations for strings missing from English source parity audit. -->
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">Abaikan audio focus</string>
+    <string name="ignore_audio_focus_description">Tetap putar musik tanpa menjeda atau mengecilkan volume saat panggilan suara (seperti Snapchat atau Discord) atau saat aplikasi lain digunakan.</string>
+    <string name="wrapped_card_minutes">%1$s menit</string>
+    <string name="wrapped_card_top_artist">%1$s paling sering diputar</string>
+    <string name="wrapped_card_video">Video</string>
+    <string name="wrapped_card_hide">Sembunyikan Wrapped tahun ini</string>
+    <string name="wrapped_hide_confirm_title">Sembunyikan Wrapped tahun ini?</string>
+    <string name="wrapped_hide_confirm_body">Kartu Wrapped tidak akan muncul di Home sampai Desember tahun depan. Kamu bisa menampilkannya kembali melalui Settings › Content › Show Wrapped card.</string>
+    <string name="wrapped_hide_confirm_yes">Sembunyikan</string>
+    <string name="spatial_sound_hint_off">Stereo normal, sesuai rekaman lagu</string>
+    <string name="spatial_sound_hint_surround">Suara dari sekelilingmu, dengan ruang lagu terasa lebih nyata</string>
+    <string name="spatial_sound_hint_orbit">Suara lagu perlahan berputar mengelilingi kepalamu</string>
+    <string name="spatial_sound_headphones">Paling optimal dengan headphone</string>
+    <string name="whats_new_preview_popup">Tampilkan popup (hanya untuk debug build)</string>
+    <string name="year_video_make">Buat video rangkuman tahunku</string>
+    <string name="wrapped_share_video">Bagikan video rangkuman tahunanmu</string>
+    <string name="year_video_title">Tahunmu dalam sebuah video</string>
+    <string name="year_video_ready">Siap</string>
+    <string name="year_video_intro">30 detik berisi lima lagu teratasmu, lengkap dengan suara dan lirik aslinya. Pilih tampilannya.</string>
+    <string name="year_video_theme_vinyl">Vinyl</string>
+    <string name="year_video_theme_neon">Neon</string>
+    <string name="year_video_theme_paper">Kertas</string>
+    <string name="year_video_create">Buat video</string>
+    <string name="year_video_getting_ready">Menyiapkan lagu-lagumu…</string>
+    <string name="year_video_fetching">Mengambil lagu</string>
+    <string name="year_video_drawing">Menyusun videomu</string>
+    <string name="year_video_keep_open">Biarkan Alya tetap terbuka sampai proses selesai.</string>
+    <string name="lyric_video_share">Bagikan sebagai video</string>
+    <string name="lyric_video_title">Lirik dalam bentuk video</string>
+    <string name="lyric_video_eyebrow">Lyrics</string>
+    <string name="lyric_video_meta">%1$s · %2$d dtk</string>
+    <string name="lyric_video_look_cover">Cover</string>
+    <string name="lyric_video_look_poster">Poster</string>
+    <string name="lyric_video_sound">Lagu di dalam video</string>
+    <string name="lyric_video_sound_on">Siap dibagikan ke WhatsApp Status dan platform lainnya.</string>
+    <string name="lyric_video_sound_off">Tambahkan lagunya sendiri di TikTok atau Instagram agar video terhubung ke halaman lagu tersebut.</string>
+    <string name="lyric_video_start_at">Tambahkan lagu di aplikasi tempat kamu mengunggah video, lalu mulai dari %s.</string>
+    <string name="lyric_video_step_song">Mengambil lagu</string>
+    <string name="lyric_video_step_line">Menyusun baris %1$d dari %2$d</string>
+    <string name="lyric_video_no_timing">Lirik ini tidak memiliki penanda waktu, jadi video tidak bisa mengikuti liriknya. Coba gunakan lirik dari sumber lain melalui menu lyrics.</string>
+    <string name="lyric_video_look_custom">Gaya kamu</string>
+    <string name="lyric_video_look_photos">Photos</string>
+    <string name="lyric_photos_even_hint">Tambahkan hingga %d foto. Setiap foto mendapat durasi yang sama dalam video, dengan lirik ditampilkan di atasnya.</string>
+    <string name="lyric_video_text_style">Animasi teks</string>
+    <string name="lyric_video_photos">Foto kamu</string>
+    <string name="lyric_video_photos_hint">Tambahkan hingga %d foto. Foto akan berganti mengikuti beat lagu.</string>
+    <string name="lyric_video_photos_add">Tambah foto</string>
+    <string name="lyric_video_photo_remove">Hapus foto</string>
+    <string name="lyric_video_text_hint">Geser teks untuk memindahkannya. Cubit layar atau gunakan A− dan A+ untuk mengubah ukurannya.</string>
+    <string name="lyric_video_smaller">Perkecil teks</string>
+    <string name="lyric_video_bigger">Perbesar teks</string>
+    <string name="lyric_video_reset">Reset</string>
+    <string name="lyric_style_karaoke">Karaoke</string>
+    <string name="lyric_style_pop">Pop</string>
+    <string name="lyric_style_typewriter">Typewriter</string>
+    <string name="lyric_style_blur">Focus</string>
+    <string name="lyric_style_rise">Rise</string>
+    <string name="lyric_style_neon">Neon</string>
+    <string name="lyric_style_one_word">Satu kata</string>
+    <string name="lyric_tool_animation">Animation</string>
+    <string name="lyric_tool_font">Font</string>
+    <string name="lyric_tool_colour">Warna</string>
+    <string name="lyric_tool_effect">Effect</string>
+    <string name="lyric_tool_photos">Photos</string>
+    <string name="lyric_tool_shape">Bentuk</string>
+    <string name="lyric_tool_length">Durasi</string>
+    <string name="lyric_tool_timing">Timing</string>
+    <string name="lyric_tool_words">Teks lirik</string>
+    <string name="lyric_tool_look">Tampilan</string>
+    <string name="lyric_video_text_tap">Ketuk teks untuk memindahkan atau mengubah ukurannya</string>
+    <string name="lyric_tool_text">Teks</string>
+    <string name="lyric_tool_fix">Lyrics</string>
+    <string name="lyric_tool_sound">Suara</string>
+    <string name="lyric_tool_size">Ukuran</string>
+    <string name="lyric_tool_close">Tutup tool</string>
+    <string name="lyric_speed">Kecepatan</string>
+    <string name="lyric_speed_slow">Lambat</string>
+    <string name="lyric_speed_normal">Normal</string>
+    <string name="lyric_speed_fast">Cepat</string>
+    <string name="lyric_font_auto">Auto</string>
+    <string name="lyric_font_hint">Auto menggunakan font bawaan animasi.</string>
+    <string name="lyric_colour_words">Teks</string>
+    <string name="lyric_colour_highlight">Sorotan</string>
+    <string name="lyric_colour_auto">Mengikuti warna lagu</string>
+    <string name="lyric_effect_none">Tidak ada</string>
+    <string name="lyric_effect_outline">Outline</string>
+    <string name="lyric_effect_box">Kotak</string>
+    <string name="lyric_effect_shadow">Bayangan</string>
+    <string name="lyric_effect_glow">Glow</string>
+    <string name="lyric_effect_hint">Membuat teks tetap mudah dibaca di atas foto yang ramai.</string>
+    <string name="lyric_filter">Filter</string>
+    <string name="lyric_filter_none">Original</string>
+    <string name="lyric_filter_warm">Hangat</string>
+    <string name="lyric_filter_cool">Sejuk</string>
+    <string name="lyric_filter_mono">Hitam &amp; putih</string>
+    <string name="lyric_filter_faded">Pudar</string>
+    <string name="lyric_filter_vivid">Cerah</string>
+    <string name="lyric_vignette">Tepi gelap</string>
+    <string name="lyric_grain">Butiran film</string>
+    <string name="lyric_photos_order">Tekan dan tahan foto, lalu geser untuk mengubah urutannya.</string>
+    <string name="lyric_shape_tall">Vertikal</string>
+    <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
+    <string name="lyric_shape_portrait">Feed</string>
+    <string name="lyric_shape_portrait_for">Postingan Instagram dan Facebook</string>
+    <string name="lyric_shape_square">Persegi</string>
+    <string name="lyric_shape_square_for">Semua jenis feed</string>
+    <string name="lyric_length_picked">Baris yang dipilih</string>
+    <string name="lyric_length_seconds">%d dtk</string>
+    <string name="lyric_length_hint">Video yang lebih panjang membutuhkan waktu pembuatan sedikit lebih lama.</string>
+    <string name="lyric_length_custom">Pilih bagian</string>
+    <string name="lyric_range_start">Awal</string>
+    <string name="lyric_range_end">Akhir</string>
+    <string name="lyric_range_earlier">%s 1 detik lebih awal</string>
+    <string name="lyric_range_later">%s 1 detik lebih lambat</string>
+    <string name="lyric_range_listen">Dengarkan</string>
+    <string name="lyric_range_stop">Berhenti</string>
+    <string name="lyric_range_no_words">Tidak ada lirik di bagian ini. Geser pilihan ke bagian yang memiliki lirik.</string>
+    <string name="lyric_range_hint">Geser ujung untuk mengubah durasi, atau bagian tengah untuk memindahkannya. Maksimal 60 dtk.</string>
+    <string name="lyric_range_estimated">Lirik ini tidak memiliki penanda waktu, jadi barisnya dibagi sepanjang lagu. Geser bagian ini sampai teks sesuai dengan nyanyian.</string>
+    <plurals name="lyric_range_lines">
+        <item quantity="one">%d baris</item>
+        <item quantity="other">%d baris</item>
+    </plurals>
+    <string name="lyric_make_video">Buat video</string>
+    <string name="lyric_timing_hint">Teks muncul terlalu cepat atau lambat? Geser waktunya sampai sesuai dengan lagu.</string>
+    <string name="lyric_timing_earlier">Lebih awal</string>
+    <string name="lyric_timing_later">Lebih lambat</string>
+    <string name="lyric_timing_value">%1$s dtk</string>
+    <string name="lyric_words_hint">Ketuk satu baris untuk memperbaiki kata.</string>
+    <string name="lyric_words_edit">Perbaiki baris ini</string>
+    <string name="lyric_words_original">Asli</string>
+    <string name="lyric_video_personal">Untuk dibagikan secara pribadi. Lagu dan lirik tetap menjadi milik pemegang haknya. Aplikasi lain mungkin membisukan atau mengklaim video yang berisi musik.</string>
+    <string name="year_video_step_songs">Menyiapkan lagu %1$d dari %2$d</string>
+    <string name="year_video_step_mixing">Mencampur soundtrack</string>
+    <string name="year_video_step_minutes">Menghitung durasi mendengarkanmu</string>
+    <string name="year_video_step_song">Menyusun #%1$d · %2$s</string>
+    <string name="year_video_step_five">Menyiapkan lima lagu teratasmu</string>
+    <string name="year_video_step_end">Menutup rangkuman tahunmu</string>
+    <string name="year_video_step_finishing">Menyelesaikan video</string>
+    <string name="year_video_left">Sekitar %d dtk lagi</string>
+    <string-array name="year_video_verbs">
+        <item>Memutar vinyl</item>
+        <item>Mencampur</item>
+        <item>Menikmati irama</item>
+        <item>Menyetel</item>
+        <item>Menyusun lapisan suara</item>
+        <item>Menyelaraskan beat</item>
+        <item>Menyempurnakan</item>
+        <item>Membuat remix</item>
+        <item>Bersenandung</item>
+        <item>Meletakkan piringan</item>
+        <item>Menaikkan volume</item>
+        <item>Menambahkan sentuhan akhir</item>
+    </string-array>
+    <string name="year_video_done">Videomu siap</string>
+    <string name="year_video_share">Bagikan</string>
+    <string name="year_video_save">Simpan ke galeri</string>
+    <string name="year_video_saved">Tersimpan di Movies/Alya</string>
+    <string name="year_video_another">Coba tampilan lain</string>
+    <string name="year_video_failed">Video gagal dibuat. Periksa koneksi lalu coba lagi.</string>
+    <string name="year_video_some_silent">%d lagu gagal diambil, sehingga bagian lagu tersebut tidak memiliki suara.</string>
+    <string name="year_video_need_five">Putar setidaknya lima lagu berbeda tahun ini untuk membuat video.</string>
+    <string name="year_video_try_again">Coba lagi</string>
+    <string name="wrapped_share_card">Bagikan kartu ini</string>
+    <string name="wrapped_share_card_failed">Kartu ini gagal dibagikan</string>
+    <string name="yv_your_year">Tahun %1$d-mu</string>
+    <string name="yv_name_year">Tahun %2$d milik %1$s</string>
+    <string name="yv_in_music">dalam musik.</string>
+    <string name="yv_minutes_label">Menit mendengarkan</string>
+    <plurals name="yv_days">
+        <item quantity="one">Itu setara dengan %1$d hari penuh ditemani musik.</item>
+        <item quantity="other">Itu setara dengan %1$d hari penuh ditemani musik.</item>
+    </plurals>
+    <plurals name="yv_hours">
+        <item quantity="one">Itu setara dengan %1$d jam ditemani musik.</item>
+        <item quantity="other">Itu setara dengan %1$d jam ditemani musik.</item>
+    </plurals>
+    <string name="yv_songs_played">lagu diputar</string>
+    <string name="yv_artists">artis</string>
+    <string name="yv_top_song">Lagu teratasmu</string>
+    <plurals name="yv_plays">
+        <item quantity="one">%1$d kali diputar tahun ini</item>
+        <item quantity="other">%1$d kali diputar tahun ini</item>
+    </plurals>
+    <plurals name="yv_plays_short">
+        <item quantity="one">%1$d kali diputar</item>
+        <item quantity="other">%1$d kali diputar</item>
+    </plurals>
+    <string name="yv_artist_of_year">Artis tahun ini</string>
+    <string name="yv_artist_of_year_line">%1$s menjadi artis teratasmu tahun ini</string>
+    <string name="yv_folio">ALYA — YEAR IN MUSIC</string>
+    <string name="yv_numbers">ANGKA-ANGKANYA</string>
+    <string name="yv_contents">DAFTAR ISI</string>
+    <string name="yv_number">NO. %1$s</string>
+    <string name="yv_in_this_issue">Dalam edisi ini</string>
+    <string name="yv_issue_for">Lima lagu, satu tahun.</string>
+    <plurals name="yv_no_lyrics">
+        <item quantity="one">Lagu ini tidak memiliki lirik tersinkronisasi. Meski begitu, lagu ini tetap diputar %1$d kali.</item>
+        <item quantity="other">Lagu ini tidak memiliki lirik tersinkronisasi. Meski begitu, lagu ini tetap diputar %1$d kali.</item>
+    </plurals>
+    <string name="yv_recap">%1$s menit · %2$s lagu · %3$s artis</string>
+    <string name="remove_from_playlist_failed">Gagal menghapus dari playlist. Periksa koneksi lalu coba lagi</string>
 </resources>
