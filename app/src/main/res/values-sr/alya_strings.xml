@@ -1508,7 +1508,7 @@
         <item quantity="other">%1$d пута</item>
     </plurals>
     <plurals name="seconds">
-        <item quantity="one">%d секунда</item>
+        <item quantity="one">1 секунда</item>
         <item quantity="few">%d секунде</item>
         <item quantity="other">%d секунди</item>
     </plurals>
@@ -1548,7 +1548,7 @@
         <item quantity="other">%1$d фасцикли</item>
     </plurals>
     <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d песма, подељено са тобом.</item>
+        <item quantity="one">%1$s, једна песма подељена са тобом.</item>
         <item quantity="few">%1$s, %2$d песме, подељено са тобом.</item>
         <item quantity="other">%1$s, %2$d песама, подељено са тобом.</item>
     </plurals>
