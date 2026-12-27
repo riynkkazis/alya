@@ -27,8 +27,8 @@ import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
 import com.materialkolor.score.Score
 
-// Keep the upstream Blazify theme defaults: system dynamic color is the default,
-// while the amber-to-deep-orange pair is the app's selectable brand palette.
+// Match Blazify: Amber is the default selected palette; DefaultThemeColor is
+// reserved as the sentinel for the optional Android system Dynamic Color palette.
 val DefaultThemeColor = Color(0xFFED5564)
 val BlazeThemeColor = Color(0xFFFFA726)
 val BlazeGradientEnd = Color(0xFFFF7043)
