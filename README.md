@@ -366,6 +366,6 @@ same freedoms: keep the licence, keep the notices, and make the source available
 
 <div align="center">
 
-Made with ❤️ by **Riyank Azis**
+**© 2026 Riyank Azis. All rights reserved.**
 
 </div>
