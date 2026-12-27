@@ -1,4 +1,3 @@
-```kotlin
 /**
  * Alya Project (C) 2026
  * Licensed under GPL-3.0 | See NOTICE for contributors
@@ -425,4 +424,3 @@ private fun ramp(u: Float, a: Float, b: Float) = ((u - a) / (b - a)).coerceIn(0f
 
 private fun easeInOut(x: Float) =
     if (x < 0.5f) 4f * x * x * x else 1f - (-2f * x + 2f).let { it * it * it } / 2f
-```
