@@ -1825,4 +1825,5 @@
         <item quantity="one">Ladataan %1$d kappaletta</item>
         <item quantity="other">Ladataan %1$d kappaletta</item>
     </plurals>
+
 </resources>
