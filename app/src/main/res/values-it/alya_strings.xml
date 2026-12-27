@@ -1627,4 +1627,211 @@
     <string name="secure_dns">DNS sicuro</string>
     <string name="secure_dns_desc">Cerca gli indirizzi su un collegamento cifrato, così una rete che blocca le ricerche non ferma la tua musica</string>
     <string name="secure_dns_off">Disattivato</string>
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">Ignora il focus audio</string>
+    <string name="ignore_audio_focus_description">Continua a riprodurre la musica senza metterla in pausa o abbassarne il volume durante le chiamate vocali (ad esempio su Snapchat o Discord) o quando usi altre app.</string>
+    <string name="wrapped_card_minutes">%1$s minuti</string>
+    <string name="wrapped_card_top_artist">%1$s in cima</string>
+    <string name="wrapped_card_video">Video</string>
+    <string name="wrapped_card_hide">Nascondi Wrapped di quest'anno</string>
+    <string name="wrapped_hide_confirm_title">Nascondere Wrapped di quest'anno?</string>
+    <string name="wrapped_hide_confirm_body">La scheda Wrapped verrà rimossa da Home fino al prossimo dicembre. Puoi mostrarla di nuovo da Impostazioni › Contenuti › Mostra scheda Wrapped.</string>
+    <string name="wrapped_hide_confirm_yes">Nascondi</string>
+    <string name="developer_footer">Sviluppato da Riyank Azis</string>
+    <string name="spatial_sound_hint_off">Stereo normale, come è stata creata la canzone</string>
+    <string name="spatial_sound_hint_surround">Altoparlanti tutt'intorno a te, con l'ambiente della canzone alle tue spalle</string>
+    <string name="spatial_sound_hint_orbit">La canzone gira lentamente intorno alla tua testa</string>
+    <string name="spatial_sound_headphones">Consigliato l'uso delle cuffie</string>
+    <string name="whats_new_preview_popup">Mostra il popup (solo nelle build di debug)</string>
+    <string name="year_video_make">Crea il mio video dell'anno</string>
+    <string name="wrapped_share_video">Condividi il tuo video dell'anno</string>
+    <string name="year_video_title">Il tuo anno in un video</string>
+    <string name="year_video_ready">Pronto</string>
+    <string name="year_video_intro">30 secondi delle tue cinque canzoni più ascoltate, con audio e testi originali. Scegli uno stile.</string>
+    <string name="year_video_theme_vinyl">Vinile</string>
+    <string name="year_video_theme_neon">Neon</string>
+    <string name="year_video_theme_paper">Carta</string>
+    <string name="year_video_create">Crea video</string>
+    <string name="year_video_getting_ready">Preparazione delle tue canzoni…</string>
+    <string name="year_video_fetching">Recupero delle canzoni</string>
+    <string name="year_video_drawing">Creazione del tuo video</string>
+    <string name="year_video_keep_open">Tieni Alya aperta fino al termine.</string>
+    <string name="lyric_video_share">Condividi come video</string>
+    <string name="lyric_video_title">Testi in video</string>
+    <string name="lyric_video_eyebrow">Testi</string>
+    <string name="lyric_video_meta">%1$s · %2$d s</string>
+    <string name="lyric_video_look_cover">Copertina</string>
+    <string name="lyric_video_look_poster">Poster</string>
+    <string name="lyric_video_sound">Canzone nel video</string>
+    <string name="lyric_video_sound_on">Pronto per WhatsApp Status e per qualsiasi altra piattaforma.</string>
+    <string name="lyric_video_sound_off">Aggiungi tu la canzone su TikTok o Instagram, così il video si collega alla pagina della canzone.</string>
+    <string name="lyric_video_start_at">Aggiungi la canzone nell'app in cui pubblichi e avviala da %s.</string>
+    <string name="lyric_video_step_song">Recupero della canzone</string>
+    <string name="lyric_video_step_line">Creazione della riga %1$d di %2$d</string>
+    <string name="lyric_video_no_timing">Questi testi non hanno indicazioni temporali, quindi il video non può seguirli. Prova i testi di un'altra fonte dal menu dei testi.</string>
+    <string name="lyric_video_look_custom">Il tuo stile</string>
+    <string name="lyric_video_look_photos">Foto</string>
+    <string name="lyric_photos_even_hint">Aggiungi fino a %d foto. Ognuna occuperà una parte uguale del video, con solo le parole in sovrimpressione.</string>
+    <string name="lyric_video_text_style">Animazione del testo</string>
+    <string name="lyric_video_photos">Le tue foto</string>
+    <string name="lyric_video_photos_hint">Aggiungi fino a %d foto. Cambieranno a tempo con la canzone.</string>
+    <string name="lyric_video_photos_add">Aggiungi foto</string>
+    <string name="lyric_video_photo_remove">Rimuovi foto</string>
+    <string name="lyric_video_text_hint">Trascina le parole per spostarle. Pizzica o usa A− e A+ per ridimensionarle.</string>
+    <string name="lyric_video_smaller">Parole più piccole</string>
+    <string name="lyric_video_bigger">Parole più grandi</string>
+    <string name="lyric_video_reset">Ripristina</string>
+    <string name="lyric_style_karaoke">Karaoke</string>
+    <string name="lyric_style_pop">Pop</string>
+    <string name="lyric_style_typewriter">Macchina da scrivere</string>
+    <string name="lyric_style_blur">Messa a fuoco</string>
+    <string name="lyric_style_rise">Salita</string>
+    <string name="lyric_style_neon">Neon</string>
+    <string name="lyric_style_one_word">Una parola</string>
+    <string name="lyric_tool_animation">Animazione</string>
+    <string name="lyric_tool_font">Carattere</string>
+    <string name="lyric_tool_colour">Colore</string>
+    <string name="lyric_tool_effect">Effetto</string>
+    <string name="lyric_tool_photos">Foto</string>
+    <string name="lyric_tool_shape">Formato</string>
+    <string name="lyric_tool_length">Durata</string>
+    <string name="lyric_tool_timing">Sincronizzazione</string>
+    <string name="lyric_tool_words">Parole</string>
+    <string name="lyric_tool_look">Stili</string>
+    <string name="lyric_video_text_tap">Tocca le parole per spostarle o ridimensionarle</string>
+    <string name="lyric_tool_text">Testo</string>
+    <string name="lyric_tool_fix">Testi</string>
+    <string name="lyric_tool_sound">Audio</string>
+    <string name="lyric_tool_size">Dimensione</string>
+    <string name="lyric_tool_close">Chiudi strumento</string>
+    <string name="lyric_speed">Velocità</string>
+    <string name="lyric_speed_slow">Lenta</string>
+    <string name="lyric_speed_normal">Normale</string>
+    <string name="lyric_speed_fast">Veloce</string>
+    <string name="lyric_font_auto">Automatico</string>
+    <string name="lyric_font_hint">Automatico usa il carattere previsto dall'animazione.</string>
+    <string name="lyric_colour_words">Parole</string>
+    <string name="lyric_colour_highlight">Evidenziazione</string>
+    <string name="lyric_colour_auto">Dalla canzone</string>
+    <string name="lyric_effect_none">Nessuno</string>
+    <string name="lyric_effect_outline">Contorno</string>
+    <string name="lyric_effect_box">Riquadro</string>
+    <string name="lyric_effect_shadow">Ombra</string>
+    <string name="lyric_effect_glow">Bagliore</string>
+    <string name="lyric_effect_hint">Rende le parole più leggibili sulle foto ricche di dettagli.</string>
+    <string name="lyric_filter">Filtro</string>
+    <string name="lyric_filter_none">Originale</string>
+    <string name="lyric_filter_warm">Caldo</string>
+    <string name="lyric_filter_cool">Freddo</string>
+    <string name="lyric_filter_mono">Bianco e nero</string>
+    <string name="lyric_filter_faded">Sbiadito</string>
+    <string name="lyric_filter_vivid">Vivace</string>
+    <string name="lyric_vignette">Bordi scuri</string>
+    <string name="lyric_grain">Grana della pellicola</string>
+    <string name="lyric_photos_order">Tieni premuta una foto e trascinala per cambiarne l'ordine.</string>
+    <string name="lyric_shape_tall">Verticale lungo</string>
+    <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
+    <string name="lyric_shape_portrait">Feed verticale</string>
+    <string name="lyric_shape_portrait_for">Post di Instagram e Facebook</string>
+    <string name="lyric_shape_square">Quadrato</string>
+    <string name="lyric_shape_square_for">Qualsiasi feed</string>
+    <string name="lyric_length_picked">Righe selezionate</string>
+    <string name="lyric_length_seconds">%d s</string>
+    <string name="lyric_length_hint">I video più lunghi richiedono un po' più di tempo per essere creati.</string>
+    <string name="lyric_length_custom">Scegli una parte</string>
+    <string name="lyric_range_start">Inizio</string>
+    <string name="lyric_range_end">Fine</string>
+    <string name="lyric_range_earlier">%s 1 secondo prima</string>
+    <string name="lyric_range_later">%s 1 secondo dopo</string>
+    <string name="lyric_range_listen">Ascolta</string>
+    <string name="lyric_range_stop">Interrompi</string>
+    <string name="lyric_range_no_words">Non ci sono parole in questa parte. Spostala sopra il testo.</string>
+    <string name="lyric_range_hint">Trascina un'estremità per modificarla o il centro per spostarla. Fino a 60 s.</string>
+    <string name="lyric_range_estimated">Questi testi non hanno indicazioni temporali, quindi le righe sono distribuite lungo la canzone. Sposta la parte finché le parole non corrispondono al canto.</string>
+    <plurals name="lyric_range_lines">
+        <item quantity="one">%d riga</item>
+        <item quantity="other">%d righe</item>
+    </plurals>
+    <string name="lyric_make_video">Crea video</string>
+    <string name="lyric_timing_hint">Le parole arrivano troppo presto o troppo tardi? Spostale finché non corrispondono alla canzone.</string>
+    <string name="lyric_timing_earlier">Prima</string>
+    <string name="lyric_timing_later">Dopo</string>
+    <string name="lyric_timing_value">%1$s s</string>
+    <string name="lyric_words_hint">Tocca una riga per correggere una parola.</string>
+    <string name="lyric_words_edit">Correggi questa riga</string>
+    <string name="lyric_words_original">Originale</string>
+    <string name="lyric_video_personal">Solo per la condivisione personale. Le canzoni e i testi appartengono ai rispettivi titolari; le app possono disattivare l'audio o rivendicare i video che contengono musica.</string>
+    <string name="year_video_step_songs">Recupero della canzone %1$d di %2$d</string>
+    <string name="year_video_step_mixing">Mixaggio della colonna sonora</string>
+    <string name="year_video_step_minutes">Conteggio dei tuoi minuti</string>
+    <string name="year_video_step_song">Creazione di #%1$d · %2$s</string>
+    <string name="year_video_step_five">Preparazione delle tue cinque canzoni più ascoltate</string>
+    <string name="year_video_step_end">Chiusura del tuo anno</string>
+    <string name="year_video_step_finishing">Completamento del video</string>
+    <string name="year_video_left">Ancora circa %d s</string>
+    <string-array name="year_video_verbs">
+        <item>Gira</item>
+        <item>Mixaggio</item>
+        <item>Segue il ritmo</item>
+        <item>Accordatura</item>
+        <item>Sovrapposizione</item>
+        <item>Sincronizzazione dei beat</item>
+        <item>Rifinitura</item>
+        <item>Remix</item>
+        <item>Canticchia</item>
+        <item>Mette il vinile</item>
+        <item>Alza il volume</item>
+        <item>Aggiunge brillantezza</item>
+    </string-array>
+    <string name="year_video_done">Il tuo video è pronto</string>
+    <string name="year_video_share">Condividi</string>
+    <string name="year_video_save">Salva nella galleria</string>
+    <string name="year_video_saved">Salvato in Movies/Alya</string>
+    <string name="year_video_another">Prova un altro stile</string>
+    <string name="year_video_failed">Impossibile creare il video. Controlla la connessione e riprova.</string>
+    <string name="year_video_some_silent">Non è stato possibile recuperare %d canzoni, quindi le relative parti saranno senza audio.</string>
+    <string name="year_video_need_five">Ascolta almeno cinque canzoni diverse quest'anno per creare un video.</string>
+    <string name="year_video_try_again">Riprova</string>
+    <string name="wrapped_share_card">Condividi questa scheda</string>
+    <string name="wrapped_share_card_failed">Impossibile condividere questa scheda.</string>
+    <string name="yv_your_year">Il tuo %1$d</string>
+    <string name="yv_name_year">Il %2$d di %1$s</string>
+    <string name="yv_in_music">nella musica.</string>
+    <string name="yv_minutes_label">Minuti di ascolto</string>
+    <plurals name="yv_days">
+        <item quantity="one">%1$d giorno di musica.</item>
+        <item quantity="other">%1$d giorni di musica.</item>
+    </plurals>
+    <plurals name="yv_hours">
+        <item quantity="one">%1$d ora di musica.</item>
+        <item quantity="other">%1$d ore di musica.</item>
+    </plurals>
+    <string name="yv_songs_played">canzoni riprodotte</string>
+    <string name="yv_artists">artisti</string>
+    <string name="yv_top_song">La tua canzone più ascoltata</string>
+    <plurals name="yv_plays">
+        <item quantity="one">%1$d riproduzione quest'anno</item>
+        <item quantity="other">%1$d riproduzioni quest'anno</item>
+    </plurals>
+    <plurals name="yv_plays_short">
+        <item quantity="one">%1$d riproduzione</item>
+        <item quantity="other">%1$d riproduzioni</item>
+    </plurals>
+    <string name="yv_artist_of_year">Artista dell'anno</string>
+    <string name="yv_artist_of_year_line">%1$s è stato il tuo artista dell'anno</string>
+    <string name="yv_folio">ALYA — UN ANNO IN MUSICA</string>
+    <string name="yv_numbers">I NUMERI</string>
+    <string name="yv_contents">CONTENUTI</string>
+    <string name="yv_number">N. %1$s</string>
+    <string name="yv_in_this_issue">In questa edizione</string>
+    <string name="yv_issue_for">Cinque canzoni, un anno.</string>
+    <plurals name="yv_no_lyrics">
+        <item quantity="one">Questo brano non ha testi sincronizzati. È stato comunque riprodotto %1$d volta.</item>
+        <item quantity="other">Questo brano non ha testi sincronizzati. È stato comunque riprodotto %1$d volte.</item>
+    </plurals>
+    <string name="yv_recap">%1$s minuti · %2$s canzoni · %3$s artisti</string>
+    <string name="remove_from_playlist_failed">Impossibile rimuovere il brano dalla playlist. Controlla la connessione e riprova.</string>
 </resources>
