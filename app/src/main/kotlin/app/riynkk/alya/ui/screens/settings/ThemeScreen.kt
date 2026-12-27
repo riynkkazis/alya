@@ -106,7 +106,7 @@ import app.riynkk.alya.constants.ShowHomeSearchBarKey
 import app.riynkk.alya.constants.SlimNavBarKey
 import app.riynkk.alya.constants.UseNewMiniPlayerDesignKey
 import app.riynkk.alya.ui.player.MiniPlayerDesign
-import app.riynkk.alya.ui.theme.BlazeThemeColor
+import app.riynkk.alya.ui.theme.AlyaThemeColor
 import app.riynkk.alya.ui.theme.DefaultThemeColor
 import app.riynkk.alya.ui.theme.AlyaTheme
 import app.riynkk.alya.utils.rememberEnumPreference
@@ -119,7 +119,7 @@ data class ThemePalette(
 
 val PaletteColors = listOf(
     ThemePalette(R.string.palette_dynamic, Color.Transparent), // Sentinel for System/Dynamic colors
-    ThemePalette(R.string.palette_rym, BlazeThemeColor), // Blazify amber brand color
+    ThemePalette(R.string.palette_rym, AlyaThemeColor), // Alya maroon brand color
     ThemePalette(R.string.palette_crimson, Color(0xFFEC5464)), // Slightly shifted from DefaultThemeColor (0xFFED5564) to avoid conflict
     ThemePalette(R.string.palette_rose, Color(0xFFD81B60)),
     ThemePalette(R.string.palette_purple, Color(0xFF8E24AA)),
@@ -280,7 +280,7 @@ fun ThemeControls(
 
                 if (showColorPicker) {
                     ColorPickerDialog(
-                        initialColor = if (isCustomColor) selectedThemeColor else BlazeThemeColor,
+                        initialColor = if (isCustomColor) selectedThemeColor else AlyaThemeColor,
                         onDismiss = { showColorPicker = false },
                         onConfirm = { picked ->
                             // DefaultThemeColor is the sentinel that switches theming
@@ -324,7 +324,7 @@ fun ModeCircle(
         if (effectiveDark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
     } else {
         rememberDynamicColorScheme(
-            seedColor = DefaultThemeColor,
+            seedColor = AlyaThemeColor,
             isDark = effectiveDark,
             style = PaletteStyle.TonalSpot
         )
