@@ -1664,12 +1664,12 @@
     <string name="lyric_video_step_line">Regel %1$d van %2$d maken</string>
     <string name="lyric_video_no_timing">Deze songtekst heeft geen tijdsaanduidingen, dus de video kan de tekst niet volgen. Probeer songteksten van een andere bron via het songtekstmenu.</string>
     <string name="lyric_video_look_custom">Jouw stijl</string>
-    <string name="lyric_video_look_photos">Foto's</string>
+    <string name="lyric_video_look_photos">Foto\'s</string>
     <string name="lyric_photos_even_hint">Voeg er maximaal %d toe. Elke foto krijgt evenveel tijd in de video, met alleen de woorden erboven.</string>
     <string name="lyric_video_text_style">Tekstanimatie</string>
-    <string name="lyric_video_photos">Je foto's</string>
+    <string name="lyric_video_photos">Je foto\'s</string>
     <string name="lyric_video_photos_hint">Voeg er maximaal %d toe. Ze wisselen op het ritme van het nummer.</string>
-    <string name="lyric_video_photos_add">Foto's toevoegen</string>
+    <string name="lyric_video_photos_add">Foto\'s toevoegen</string>
     <string name="lyric_video_photo_remove">Foto verwijderen</string>
     <string name="lyric_video_text_hint">Sleep de woorden om ze te verplaatsen. Knijp of gebruik A− en A+ om ze groter of kleiner te maken.</string>
     <string name="lyric_video_smaller">Kleinere woorden</string>
@@ -1686,7 +1686,7 @@
     <string name="lyric_tool_font">Lettertype</string>
     <string name="lyric_tool_colour">Kleur</string>
     <string name="lyric_tool_effect">Effect</string>
-    <string name="lyric_tool_photos">Foto's</string>
+    <string name="lyric_tool_photos">Foto\'s</string>
     <string name="lyric_tool_shape">Vorm</string>
     <string name="lyric_tool_length">Lengte</string>
     <string name="lyric_tool_timing">Timing</string>
@@ -1712,7 +1712,7 @@
     <string name="lyric_effect_box">Vak</string>
     <string name="lyric_effect_shadow">Schaduw</string>
     <string name="lyric_effect_glow">Gloed</string>
-    <string name="lyric_effect_hint">Maakt woorden beter leesbaar op drukke foto's.</string>
+    <string name="lyric_effect_hint">Maakt woorden beter leesbaar op drukke foto\'s.</string>
     <string name="lyric_filter">Filter</string>
     <string name="lyric_filter_none">Origineel</string>
     <string name="lyric_filter_warm">Warm</string>
@@ -1731,7 +1731,7 @@
     <string name="lyric_shape_square_for">Elke feed</string>
     <string name="lyric_length_picked">Geselecteerde regels</string>
     <string name="lyric_length_seconds">%d s</string>
-    <string name="lyric_length_hint">Het maken van langere video's duurt iets langer.</string>
+    <string name="lyric_length_hint">Het maken van langere video\'s duurt iets langer.</string>
     <string name="lyric_length_custom">Gedeelte kiezen</string>
     <string name="lyric_range_start">Begin</string>
     <string name="lyric_range_end">Einde</string>
@@ -1754,7 +1754,7 @@
     <string name="lyric_words_hint">Tik op een regel om een woord te corrigeren.</string>
     <string name="lyric_words_edit">Deze regel corrigeren</string>
     <string name="lyric_words_original">Origineel</string>
-    <string name="lyric_video_personal">Alleen voor persoonlijk delen. Nummers en songteksten zijn eigendom van de rechthebbenden; apps kunnen video's met muziek dempen of claimen.</string>
+    <string name="lyric_video_personal">Alleen voor persoonlijk delen. Nummers en songteksten zijn eigendom van de rechthebbenden; apps kunnen video\'s met muziek dempen of claimen.</string>
     <string name="year_video_step_songs">Nummer %1$d van %2$d ophalen</string>
     <string name="year_video_step_mixing">Soundtrack mixen</string>
     <string name="year_video_step_minutes">Je luisterminuten tellen</string>
@@ -1789,7 +1789,7 @@
     <string name="wrapped_share_card">Deze kaart delen</string>
     <string name="wrapped_share_card_failed">Deze kaart kon niet worden gedeeld.</string>
     <string name="yv_your_year">Jouw %1$d</string>
-    <string name="yv_name_year">%1$s' %2$d</string>
+    <string name="yv_name_year">%1$s\' %2$d</string>
     <string name="yv_in_music">in muziek.</string>
     <string name="yv_minutes_label">Beluisterde minuten</string>
     <plurals name="yv_days">

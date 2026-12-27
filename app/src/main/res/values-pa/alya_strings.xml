@@ -1661,7 +1661,7 @@
     <string name="lyric_tool_timing">ਸਮਾਂ</string>
     <string name="lyric_tool_words">ਸ਼ਬਦ</string>
     <string name="lyric_tool_look">ਦਿੱਖ</string>
-    <string name="lyric_video_text_tap">ਸ਼ਬਦਾਂ ਨੂੰ ਹਿਲਾਉਣ ਜਾਂ ਆਕਾਰ ਬਦਲਣ ਲਈ ਉਨ੍ਹਾਂ 'ਤੇ ਟੈਪ ਕਰੋ</string>
+    <string name="lyric_video_text_tap">ਸ਼ਬਦਾਂ ਨੂੰ ਹਿਲਾਉਣ ਜਾਂ ਆਕਾਰ ਬਦਲਣ ਲਈ ਉਨ੍ਹਾਂ \'ਤੇ ਟੈਪ ਕਰੋ</string>
     <string name="lyric_tool_text">ਟੈਕਸਟ</string>
     <string name="lyric_tool_fix">ਬੋਲ</string>
     <string name="lyric_tool_sound">ਆਵਾਜ਼</string>
@@ -1681,7 +1681,7 @@
     <string name="lyric_effect_box">ਬਾਕਸ</string>
     <string name="lyric_effect_shadow">ਪਰਛਾਵਾਂ</string>
     <string name="lyric_effect_glow">ਚਮਕ</string>
-    <string name="lyric_effect_hint">ਵੇਰਵਿਆਂ ਵਾਲੀਆਂ ਫੋਟੋਆਂ 'ਤੇ ਸ਼ਬਦ ਪੜ੍ਹਨਾ ਆਸਾਨ ਬਣਾਉਂਦਾ ਹੈ।</string>
+    <string name="lyric_effect_hint">ਵੇਰਵਿਆਂ ਵਾਲੀਆਂ ਫੋਟੋਆਂ \'ਤੇ ਸ਼ਬਦ ਪੜ੍ਹਨਾ ਆਸਾਨ ਬਣਾਉਂਦਾ ਹੈ।</string>
     <string name="lyric_filter">ਫਿਲਟਰ</string>
     <string name="lyric_filter_none">ਅਸਲ</string>
     <string name="lyric_filter_warm">ਗਰਮ</string>
@@ -1720,7 +1720,7 @@
     <string name="lyric_timing_earlier">ਪਹਿਲਾਂ</string>
     <string name="lyric_timing_later">ਬਾਅਦ ਵਿੱਚ</string>
     <string name="lyric_timing_value">%1$s ਸਕਿੰਟ</string>
-    <string name="lyric_words_hint">ਕੋਈ ਸ਼ਬਦ ਠੀਕ ਕਰਨ ਲਈ ਲਾਈਨ 'ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="lyric_words_hint">ਕੋਈ ਸ਼ਬਦ ਠੀਕ ਕਰਨ ਲਈ ਲਾਈਨ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="lyric_words_edit">ਇਹ ਲਾਈਨ ਠੀਕ ਕਰੋ</string>
     <string name="lyric_words_original">ਅਸਲ</string>
     <string name="lyric_video_personal">ਨਿੱਜੀ ਸਾਂਝਾ ਕਰਨ ਲਈ। ਗੀਤ ਅਤੇ ਬੋਲ ਉਨ੍ਹਾਂ ਦੇ ਮਾਲਕਾਂ ਦੇ ਹਨ; ਐਪਾਂ ਸੰਗੀਤ ਵਾਲੇ ਵੀਡੀਓ ਦੀ ਆਵਾਜ਼ ਬੰਦ ਕਰ ਸਕਦੀਆਂ ਹਨ ਜਾਂ ਦਾਅਵਾ ਕਰ ਸਕਦੀਆਂ ਹਨ।</string>
