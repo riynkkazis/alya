@@ -1721,7 +1721,7 @@
     <string name="lyric_filter_faded">Vervaagd</string>
     <string name="lyric_filter_vivid">Levendig</string>
     <string name="lyric_vignette">Donkere randen</string>
-    <string name="lyric_grain">Filmk korrel</string>
+    <string name="lyric_grain">Filmkorrel</string>
     <string name="lyric_photos_order">Houd een foto ingedrukt en sleep deze om de volgorde te wijzigen.</string>
     <string name="lyric_shape_tall">Lang verticaal</string>
     <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
@@ -1768,9 +1768,9 @@
         <item>Mixt</item>
         <item>Groovet</item>
         <item>Stemt af</item>
-        <item>Laagt</item>
-        <item>Beatmatcht</item>
-        <item>Poetst op</item>
+        <item>Voegt lagen toe</item>
+        <item>Synchroniseert de beat</item>
+        <item>Werkt bij</item>
         <item>Remixt</item>
         <item>Neuriet mee</item>
         <item>Legt de plaat op</item>
