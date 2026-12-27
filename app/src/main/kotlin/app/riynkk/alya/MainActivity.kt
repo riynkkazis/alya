@@ -228,6 +228,7 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.sp
 import app.riynkk.alya.ui.theme.rymGradientEnd
+import app.riynkk.alya.ui.theme.BlazeThemeColor
 import app.riynkk.alya.ui.theme.rymThemeColor
 import app.riynkk.alya.ui.theme.ColorSaver
 import app.riynkk.alya.ui.theme.DefaultThemeColor
@@ -761,7 +762,7 @@ class MainActivity : ComponentActivity() {
                 pureBlackEnabled && useDarkTheme
             }
 
-        val (selectedThemeColorInt) = rememberPreference(SelectedThemeColorKey, defaultValue = rymThemeColor.toArgb())
+        val (selectedThemeColorInt) = rememberPreference(SelectedThemeColorKey, defaultValue = BlazeThemeColor.toArgb())
         val selectedThemeColor = Color(selectedThemeColorInt)
 
         val showChangelog = rememberSaveable { mutableStateOf(false) }
