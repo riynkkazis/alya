@@ -1599,4 +1599,37 @@
     <string name="secure_dns">Sigurni DNS</string>
     <string name="secure_dns_desc">Traži adrese preko šifrirane veze, pa mreža koja blokira upite ne može zaustaviti vašu glazbu</string>
     <string name="secure_dns_off">Isključeno</string>
+    <string name="artist_follow">Prati</string>
+    <string name="artist_following">Praćenje</string>
+    <plurals name="artist_stat_plays">
+        <item quantity="one">reprodukcija</item>
+        <item quantity="few">reprodukcije</item>
+        <item quantity="other">reprodukcija</item>
+    </plurals>
+    <string name="artist_stat_listened">slušano</string>
+    <string name="artist_stat_this_year">ove godine</string>
+    <string name="artist_your_most_played">Tvoje najčešće reproducirane</string>
+    <string name="artist_play_favourites">Reproduciraj favorite</string>
+    <string name="artist_discography">Diskografija</string>
+    <string name="artist_videos">Videozapisi</string>
+    <string name="artist_similar">Slični izvođači</string>
+    <string name="artist_saved">Spremljeno</string>
+    <string name="artist_search_hint">Pretraži pjesme izvođača %1$s</string>
+    <string name="artist_play_top_next">Sljedeće reproduciraj najbolje pjesme</string>
+    <string name="artist_add_top_to_queue">Dodaj najbolje pjesme u red čekanja</string>
+    <string name="artist_download_top">Preuzmi najbolje pjesme</string>
+    <string name="artist_add_top_to_playlist">Dodaj najbolje pjesme na playlistu</string>
+    <string name="artist_share_card">Podijeli karticu izvođača</string>
+    <string name="artist_open_in_ytm">Otvori u YouTube Musicu</string>
+    <string name="artist_youtube_channel">YouTube kanal</string>
+    <string name="artist_share_artist">Podijeli izvođača</string>
+    <string name="artist_about_title">O izvođaču %1$s</string>
+    <string name="artist_source_wikipedia">S Wikipedije · CC BY-SA</string>
+    <string name="artist_share_making">Izrađuje se slika…</string>
+    <string name="artist_top_already_saved">Najbolje pjesme već su spremljene</string>
+    <plurals name="artist_downloading_songs">
+        <item quantity="one">Preuzima se %1$d pjesma</item>
+        <item quantity="few">Preuzimaju se %1$d pjesme</item>
+        <item quantity="other">Preuzima se %1$d pjesama</item>
+    </plurals>
 </resources>
