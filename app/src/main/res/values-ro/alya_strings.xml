@@ -274,7 +274,7 @@
     <string name="failed_to_parse_proxy">Nu s-a putut analiza URL-ul proxy-ului</string>
     <string name="wavy">Ondulat</string>
     <plurals name="profiles_count">
-        <item quantity="one">Un profil</item>
+        <item quantity="one">%d profil</item>
         <item quantity="few">%d profile</item>
         <item quantity="other">%d de profile</item>
     </plurals>
@@ -283,7 +283,7 @@
     <string name="import_profile">Importă profil</string>
     <string name="eq_disabled">Dezactivat</string>
     <plurals name="band_count">
-        <item quantity="one">O bandă</item>
+        <item quantity="one">%d bandă</item>
         <item quantity="few">%d benzi</item>
         <item quantity="other">%d de benzi</item>
     </plurals>
@@ -637,7 +637,7 @@
     <string name="remove_episode_from_saved">Eliminată din salvate</string>
     <string name="subscribe_to_podcast">Salvează podcastul în bibliotecă</string>
     <plurals name="n_episode">
-        <item quantity="one">Un episod</item>
+        <item quantity="one">%d episod</item>
         <item quantity="few">%d episoade</item>
         <item quantity="other">%d de episoade</item>
     </plurals>
@@ -648,7 +648,7 @@
     <string name="no_subscribed_channels">Nu te-ai abonat la niciun canal</string>
     <string name="no_downloaded_episodes">Niciun episod descărcat</string>
     <plurals name="n_channel">
-        <item quantity="one">Un canal</item>
+        <item quantity="one">%d canal</item>
         <item quantity="few">%d canale</item>
         <item quantity="other">%d de canale</item>
     </plurals>
@@ -730,7 +730,7 @@
     <string name="alarm_select_playlist">Selectează playlistul</string>
     <string name="alarm_no_playlists">Niciun playlist găsit</string>
     <plurals name="alarm_playlist_song_count">
-        <item quantity="one">o melodie</item>
+        <item quantity="one">%d melodie</item>
         <item quantity="few">%d melodii</item>
         <item quantity="other">%d de melodii</item>
     </plurals>
