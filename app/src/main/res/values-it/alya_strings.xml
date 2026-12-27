@@ -1773,18 +1773,18 @@
     <string name="year_video_step_finishing">Completamento del video</string>
     <string name="year_video_left">Ancora circa %d s</string>
     <string-array name="year_video_verbs">
-        <item>Gira</item>
-        <item>Mixaggio</item>
-        <item>Segue il ritmo</item>
-        <item>Accordatura</item>
-        <item>Sovrapposizione</item>
-        <item>Sincronizzazione dei beat</item>
-        <item>Rifinitura</item>
-        <item>Remix</item>
-        <item>Canticchia</item>
-        <item>Mette il vinile</item>
-        <item>Alza il volume</item>
-        <item>Aggiunge brillantezza</item>
+        <item>Girando</item>
+        <item>Mixando</item>
+        <item>Groovando</item>
+        <item>Accordando</item>
+        <item>Aggiungendo livelli</item>
+        <item>Sincronizzando i beat</item>
+        <item>Rifinendo</item>
+        <item>Remixando</item>
+        <item>Canticchiando</item>
+        <item>Mettendo il vinile</item>
+        <item>Alzando il volume</item>
+        <item>Aggiungendo scintille</item>
     </string-array>
     <string name="year_video_done">Il tuo video è pronto</string>
     <string name="year_video_share">Condividi</string>
