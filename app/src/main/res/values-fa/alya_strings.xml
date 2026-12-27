@@ -54,7 +54,7 @@
     <string name="description">توضیحات</string>
     <string name="likes">پسندها</string>
     <plurals name="seconds">
-        <item quantity="one">%d ثانیه</item>
+        <item quantity="one">۱ ثانیه</item>
         <item quantity="other">%d ثانیه</item>
     </plurals>
     <string name="dislikes">نپسندیدن</string>
@@ -93,8 +93,8 @@
     <string name="charts">چارت‌ها</string>
     <string name="cached_playlist">کش شده</string>
     <string name="now_playing">در حال پخش</string>
-    <string name="seek_forward_dynamic">ثانیه به جلو</string>
-    <string name="seek_backward_dynamic">ثانیه به عقب</string>
+    <string name="seek_forward_dynamic">+%1$d ثانیه به جلو</string>
+    <string name="seek_backward_dynamic">-%1$d ثانیه به عقب</string>
     <string name="close">بستن</string>
     <string name="seek_seconds_addup_description">درصورت فعال بودن، با هر بار پرش، ۵ ثانیه به‌صورت تدریجی اضافه می‌شود</string>
     <string name="lyrics_auto_scroll">اسکرول خودکار متن‌ترانه</string>
