@@ -1598,7 +1598,7 @@
 <string name="wrapped_card_video">Video</string>
 <string name="wrapped_card_hide">Bu ilın Wrapped özetini gizlət</string>
 <string name="wrapped_hide_confirm_title">Bu ilın Wrapped özetini gizlətmek istiyor musunuz?</string>
-<string name="wrapped_hide_confirm_body">Wrapped kartı, gelecek Aralık ayına kadar Əsas səhifə'dan silılır. Parametrlər › Məzmun › Wrapped kartını göstər bölümünden yenidən açabilirsiniz.</string>
+<string name="wrapped_hide_confirm_body">Wrapped kartı, gelecek Aralık ayına kadar Əsas səhifə\'dan silılır. Parametrlər › Məzmun › Wrapped kartını göstər bölümünden yenidən açabilirsiniz.</string>
 <string name="wrapped_hide_confirm_yes">Gizlət</string>
 <string name="developer_footer">Riyank Azis tarafından geliştirildi</string>
 <string name="spatial_sound_hint_off">Mahnının yaratulduğu şekliyle normal stereo səs</string>
@@ -1618,7 +1618,7 @@
 <string name="year_video_getting_ready">Mahnılarınız hazırlanıyor…</string>
 <string name="year_video_fetching">Mahnılar alınıyor</string>
 <string name="year_video_drawing">Videonuz yaratuluyor</string>
-<string name="year_video_keep_open">Tamamlanana kadar Alya'yı açık tutun.</string>
+<string name="year_video_keep_open">Tamamlanana kadar Alya\'yı açık tutun.</string>
 <string name="lyric_video_share">Video olarak paylaş</string>
 <string name="lyric_video_title">Video olarak mahnı sözleri</string>
 <string name="lyric_video_eyebrow">Mahnı sözleri</string>
@@ -1627,7 +1627,7 @@
 <string name="lyric_video_look_poster">Poster</string>
 <string name="lyric_video_sound">Videodaki mahnı</string>
 <string name="lyric_video_sound_on">WhatsApp Durumu ve diğer platformlarda paylaşmaya hazır.</string>
-<string name="lyric_video_sound_off">Videonun mahnı sayfasına bağlanması için mahnıyı TikTok veya Instagram'da kendiniz əlavə etyin.</string>
+<string name="lyric_video_sound_off">Videonun mahnı sayfasına bağlanması için mahnıyı TikTok veya Instagram\'da kendiniz əlavə etyin.</string>
 <string name="lyric_video_start_at">Paylaşım yaptığınız tətbiqda mahnıyı əlavə etyin ve %s noktasından başlatın.</string>
 <string name="lyric_video_step_song">Mahnı alınıyor</string>
 <string name="lyric_video_step_line">%2$d satırdan %1$d. satır çiziliyor</string>
@@ -1757,7 +1757,7 @@
 <string name="wrapped_share_card">Bu kartı paylaş</string>
 <string name="wrapped_share_card_failed">Bu kart paylaşılamadı.</string>
 <string name="yv_your_year">Sənin %1$d</string>
-<string name="yv_name_year">%1$s'in %2$d</string>
+<string name="yv_name_year">%1$s\'in %2$d</string>
 <string name="yv_in_music">musiqite.</string>
 <string name="yv_minutes_label">Dinlenen dəqiqə</string>
 <plurals name="yv_days">
