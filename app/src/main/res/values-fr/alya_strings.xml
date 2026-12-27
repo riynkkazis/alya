@@ -1818,4 +1818,31 @@
     <string name="secure_dns">DNS sécurisé</string>
     <string name="secure_dns_desc">Cherche les adresses par un lien chiffré, pour qu\'un réseau qui bloque les recherches ne coupe pas votre musique</string>
     <string name="secure_dns_off">Désactivé</string>
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">Ignorer la gestion du focus audio</string>
+    <string name="ignore_audio_focus_description">Continuer la lecture de la musique sans la mettre en pause ni réduire son volume pendant les appels vocaux (par exemple sur Snapchat ou Discord) ou lorsque d’autres applications sont utilisées.</string>
+    <string name="wrapped_hide_confirm_title">Masquer le récapitulatif de cette année ?</string>
+    <string name="wrapped_hide_confirm_body">La carte Wrapped sera masquée de l’écran d’accueil jusqu’en décembre prochain. Vous pourrez la réafficher dans Paramètres › Contenu › Afficher la carte Wrapped.</string>
+    <string name="wrapped_hide_confirm_yes">Masquer</string>
+    <string name="developer_footer">Développé par Riyank Azis</string>
+    <string name="whats_new_preview_popup">Afficher la fenêtre contextuelle (versions de débogage uniquement)</string>
+    <string name="lyric_range_estimated">Ces paroles ne sont pas synchronisées ; les lignes sont donc réparties sur toute la durée du morceau. Déplacez la section jusqu’à ce que les mots correspondent au chant.</string>
+    <string-array name="year_video_verbs">
+        <item>Ça tourne</item>
+        <item>Ça mixe</item>
+        <item>Ça groove</item>
+        <item>Ça s’accorde</item>
+        <item>Ça se superpose</item>
+        <item>Ça synchronise les rythmes</item>
+        <item>Ça se peaufine</item>
+        <item>Ça se remixe</item>
+        <item>Ça fredonne</item>
+        <item>Ça pose le disque</item>
+        <item>Ça monte le volume</item>
+        <item>Ça ajoute des étincelles</item>
+    </string-array>
+    <string name="remove_from_playlist_failed">Impossible de retirer l’élément de la playlist. Vérifiez votre connexion et réessayez.</string>
 </resources>
