@@ -53,7 +53,7 @@
     <string name="top_length">Довжина мого топ-списку</string>
     <string name="history_duration">Довжина історії</string>
     <plurals name="seconds">
-        <item quantity="one">%d секунда</item>
+        <item quantity="one">1 секунда</item>
         <item quantity="few">%d секунди</item>
         <item quantity="many">%d cекунд</item>
         <item quantity="other">%d cекунд</item>
@@ -1322,7 +1322,7 @@
     <string name="beta_updates">Отримувати бета-оновлення</string>
     <string name="beta_updates_desc">Пробуйте нові версії раніше за всіх. Бета-версії можуть мати помилки; вимкніть, щоб чекати на наступне стабільне оновлення.</string>
     <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d пісня, поділилися з вами.</item>
+        <item quantity="one">З вами поділилися плейлистом «%1$s» (одна пісня).</item>
         <item quantity="few">%1$s, %2$d пісні, поділилися з вами.</item>
         <item quantity="many">%1$s, %2$d пісень, поділилися з вами.</item>
         <item quantity="other">%1$s, %2$d пісні, поділилися з вами.</item>
