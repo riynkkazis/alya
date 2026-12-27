@@ -50,7 +50,7 @@
     <string name="crop_album_art_desc">כפיית יחס אורך-רוחב ריבועי ע\"י חיתוך צלמיות הוידאו</string>
     <string name="already_in_playlist">כבר נכללים ברשימת ההשמעה:</string>
     <plurals name="n_time">
-        <item quantity="one">פעם אחת</item>
+        <item quantity="one">%d פעם</item>
         <item quantity="two">%d פעמים</item>
         <item quantity="other">%d פעמים</item>
     </plurals>
@@ -1811,13 +1811,13 @@
     <string name="yv_in_music">במוזיקה.</string>
     <string name="yv_minutes_label">דקות האזנה</string>
     <plurals name="yv_days">
-        <item quantity="one">זה יום אחד של מוזיקה.</item>
+        <item quantity="one">זה %1$d יום של מוזיקה.</item>
         <item quantity="two">אלה %1$d ימי מוזיקה.</item>
         <item quantity="many">אלה %1$d ימי מוזיקה.</item>
         <item quantity="other">אלה %1$d ימי מוזיקה.</item>
     </plurals>
     <plurals name="yv_hours">
-        <item quantity="one">זו שעה אחת של מוזיקה.</item>
+        <item quantity="one">זו %1$d שעה של מוזיקה.</item>
         <item quantity="two">אלה %1$d שעות מוזיקה.</item>
         <item quantity="many">אלה %1$d שעות מוזיקה.</item>
         <item quantity="other">אלה %1$d שעות מוזיקה.</item>
@@ -1826,14 +1826,14 @@
     <string name="yv_artists">אמנים</string>
     <string name="yv_top_song">השיר שהאזנת לו הכי הרבה</string>
     <plurals name="yv_plays">
-        <item quantity="one">הושמע פעם אחת השנה</item>
-        <item quantity="two">הושמע פעמיים השנה</item>
+        <item quantity="one">הושמע %1$d פעמים השנה</item>
+        <item quantity="two">הושמע %1$d פעמים השנה</item>
         <item quantity="many">הושמע %1$d פעמים השנה</item>
         <item quantity="other">הושמע %1$d פעמים השנה</item>
     </plurals>
     <plurals name="yv_plays_short">
-        <item quantity="one">הושמע פעם אחת</item>
-        <item quantity="two">הושמע פעמיים</item>
+        <item quantity="one">הושמע %1$d פעמים</item>
+        <item quantity="two">הושמע %1$d פעמים</item>
         <item quantity="many">הושמע %1$d פעמים</item>
         <item quantity="other">הושמע %1$d פעמים</item>
     </plurals>
@@ -1846,8 +1846,8 @@
     <string name="yv_in_this_issue">בגיליון הזה</string>
     <string name="yv_issue_for">חמישה שירים, שנה אחת.</string>
     <plurals name="yv_no_lyrics">
-        <item quantity="one">אין מילים מסונכרנות לשיר הזה. למרות זאת, הוא הושמע פעם אחת.</item>
-        <item quantity="two">אין מילים מסונכרנות לשיר הזה. למרות זאת, הוא הושמע פעמיים.</item>
+        <item quantity="one">אין מילים מסונכרנות לשיר הזה. למרות זאת, הוא הושמע %1$d פעמים.</item>
+        <item quantity="two">אין מילים מסונכרנות לשיר הזה. למרות זאת, הוא הושמע %1$d פעמים.</item>
         <item quantity="many">אין מילים מסונכרנות לשיר הזה. למרות זאת, הוא הושמע %1$d פעמים.</item>
         <item quantity="other">אין מילים מסונכרנות לשיר הזה. למרות זאת, הוא הושמע %1$d פעמים.</item>
     </plurals>
