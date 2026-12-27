@@ -1322,7 +1322,7 @@
     <string name="beta_updates">Dostávat beta aktualizace</string>
     <string name="beta_updates_desc">Vyzkoušejte nové verze dřív než ostatní. Bety mohou mít chyby; vypnutím počkáte na další stabilní aktualizaci.</string>
     <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, jedna skladba, sdíleno s vámi.</item>
+        <item quantity="one">%1$s, jedna skladba sdílená s vámi.</item>
         <item quantity="few">%1$s, %2$d skladby, sdíleno s vámi.</item>
         <item quantity="many">%1$s, %2$d skladby, sdíleno s vámi.</item>
         <item quantity="other">%1$s, %2$d skladeb, sdíleno s vámi.</item>
