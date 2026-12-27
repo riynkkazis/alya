@@ -86,6 +86,7 @@ import app.riynkk.alya.ui.screens.settings.MockPhoneWidth
 import app.riynkk.alya.ui.screens.settings.MockPhoneHeight
 import app.riynkk.alya.ui.screens.settings.ThemePhonePreview
 import app.riynkk.alya.ui.theme.AlyaTheme
+import app.riynkk.alya.ui.theme.rymThemeColor
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
 import kotlinx.coroutines.launch
