@@ -20,15 +20,15 @@ to a television. Or get it from
 
 **Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and downloads for every platform · [Instagram](https://www.instagram.com/riynkk_/) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
 
-[![Release](https://img.shields.io/github/v/release/riynkkazis/alya?color=FFA726&label=release)](https://github.com/riynkkazis/alya/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/riynkkazis/alya/total?color=FFA726&label=downloads)](https://github.com/riynkkazis/alya/releases)
-[![Website](https://img.shields.io/badge/website-alya-FFA726)](https://riynkkazis.github.io/alya/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-FFA726?logo=whatsapp&logoColor=1A0E00)](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
-[![Discussions](https://img.shields.io/badge/discussions-ask%20anything-FFA726?logo=github&logoColor=1A0E00)](https://github.com/riynkkazis/alya/discussions)
-[![License](https://img.shields.io/badge/license-GPL--3.0-FFA726.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/riynkkazis/alya?color=800020&label=release)](https://github.com/riynkkazis/alya/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/riynkkazis/alya/total?color=800020&label=downloads)](https://github.com/riynkkazis/alya/releases)
+[![Website](https://img.shields.io/badge/website-alya-800020)](https://riynkkazis.github.io/alya/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-800020?logo=whatsapp&logoColor=FFFFFF)](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
+[![Discussions](https://img.shields.io/badge/discussions-ask%20anything-800020?logo=github&logoColor=FFFFFF)](https://github.com/riynkkazis/alya/discussions)
+[![License](https://img.shields.io/badge/license-GPL--3.0-800020.svg)](LICENSE)
 [![Translation status](https://hosted.weblate.org/widget/alya-music/svg-badge.svg)](https://hosted.weblate.org/engage/alya-music/)
-![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-FFA726)
-![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-FFA726)
+![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-800020)
+![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-800020)
 
 </div>
 
