@@ -1837,4 +1837,5 @@
         <item quantity="one">S'està baixant %1$d cançó</item>
         <item quantity="other">S'estan baixant %1$d cançons</item>
     </plurals>
+
 </resources>
