@@ -36,8 +36,8 @@ private val PAPER = Color(0xFFF2ECE1)
 
 /**
  * The year video picker as it is: Vinyl, Neon and Paper side by side, a finger picks Neon and taps
- * Make video, the wait screen counts up with its step, then the finished video with Share. Always
- * in the picker's own dark amber colours, as the real screen is.
+ * Make video, the wait screen counts up with its step, then the finished video with Share.
+ * Accent details follow the active Alya theme, including in the preview.
  */
 @Composable
 internal fun YearVideoDemo(
