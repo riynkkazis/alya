@@ -1618,4 +1618,211 @@
     <string name="secure_dns">DNS امن</string>
     <string name="secure_dns_desc">نشانی‌ها را از راه یک پیوند رمزگذاری‌شده پیدا می‌کند تا شبکه‌ای که جست‌وجو را مسدود می‌کند موسیقی شما را متوقف نکند</string>
     <string name="secure_dns_off">خاموش</string>
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">نادیده گرفتن تمرکز صوتی</string>
+    <string name="ignore_audio_focus_description">هنگام تماس صوتی (مانند Snapchat یا Discord) یا استفاده از برنامه‌های دیگر، موسیقی را بدون توقف یا کاهش صدا پخش کنید.</string>
+    <string name="wrapped_card_minutes">%1$s دقیقه</string>
+    <string name="wrapped_card_top_artist">نفر اول: %1$s</string>
+    <string name="wrapped_card_video">ویدیو</string>
+    <string name="wrapped_card_hide">پنهان کردن Wrapped امسال</string>
+    <string name="wrapped_hide_confirm_title">Wrapped امسال پنهان شود؟</string>
+    <string name="wrapped_hide_confirm_body">کارت Wrapped تا دسامبر آینده از صفحهٔ اصلی حذف می‌شود. می‌توانید آن را از تنظیمات › محتوا › نمایش کارت Wrapped دوباره فعال کنید.</string>
+    <string name="wrapped_hide_confirm_yes">پنهان کردن</string>
+    <string name="developer_footer">توسعه‌یافته توسط Riyank Azis</string>
+    <string name="spatial_sound_hint_off">استریوی معمولی، همان‌طور که آهنگ ساخته شده است</string>
+    <string name="spatial_sound_hint_surround">بلندگوها در اطراف شما و فضای آهنگ در پشت سرتان</string>
+    <string name="spatial_sound_hint_orbit">آهنگ به‌آرامی دور سر شما می‌چرخد</string>
+    <string name="spatial_sound_headphones">استفاده از هدفون پیشنهاد می‌شود</string>
+    <string name="whats_new_preview_popup">نمایش پنجرهٔ بازشو (فقط در نسخه‌های اشکال‌زدایی)</string>
+    <string name="year_video_make">ساخت ویدیوی سال من</string>
+    <string name="wrapped_share_video">اشتراک‌گذاری ویدیوی سال شما</string>
+    <string name="year_video_title">سال شما در قالب ویدیو</string>
+    <string name="year_video_ready">آماده</string>
+    <string name="year_video_intro">۳۰ ثانیه از پنج آهنگی که بیشترین گوش‌دادن را داشته‌اند، با صدای واقعی و متن ترانه. یک ظاهر انتخاب کنید.</string>
+    <string name="year_video_theme_vinyl">وینیل</string>
+    <string name="year_video_theme_neon">نئون</string>
+    <string name="year_video_theme_paper">کاغذ</string>
+    <string name="year_video_create">ساخت ویدیو</string>
+    <string name="year_video_getting_ready">در حال آماده‌سازی آهنگ‌ها…</string>
+    <string name="year_video_fetching">در حال دریافت آهنگ‌ها</string>
+    <string name="year_video_drawing">در حال ساخت ویدیوی شما</string>
+    <string name="year_video_keep_open">تا پایان کار Alya را باز نگه دارید.</string>
+    <string name="lyric_video_share">اشتراک‌گذاری به‌صورت ویدیو</string>
+    <string name="lyric_video_title">متن ترانه به‌شکل ویدیو</string>
+    <string name="lyric_video_eyebrow">متن ترانه</string>
+    <string name="lyric_video_meta">%1$s · %2$d ثانیه</string>
+    <string name="lyric_video_look_cover">جلد</string>
+    <string name="lyric_video_look_poster">پوستر</string>
+    <string name="lyric_video_sound">آهنگ در ویدیو</string>
+    <string name="lyric_video_sound_on">آماده برای WhatsApp Status و هر جای دیگر.</string>
+    <string name="lyric_video_sound_off">آهنگ را خودتان در TikTok یا Instagram اضافه کنید تا ویدیو به صفحهٔ آهنگ پیوند بخورد.</string>
+    <string name="lyric_video_start_at">آهنگ را در برنامه‌ای که با آن پست می‌کنید اضافه کنید و از %s شروع کنید.</string>
+    <string name="lyric_video_step_song">در حال دریافت آهنگ</string>
+    <string name="lyric_video_step_line">در حال رسم خط %1$d از %2$d</string>
+    <string name="lyric_video_no_timing">این متن ترانه زمان‌بندی ندارد، بنابراین ویدیو نمی‌تواند آن را دنبال کند. از منوی متن ترانه، منبع دیگری را امتحان کنید.</string>
+    <string name="lyric_video_look_custom">سبک شما</string>
+    <string name="lyric_video_look_photos">عکس‌ها</string>
+    <string name="lyric_photos_even_hint">تا %d عکس اضافه کنید. هر عکس به‌اندازهٔ برابر در ویدیو نمایش داده می‌شود و فقط کلمات روی آن قرار می‌گیرند.</string>
+    <string name="lyric_video_text_style">انیمیشن متن</string>
+    <string name="lyric_video_photos">عکس‌های شما</string>
+    <string name="lyric_video_photos_hint">تا %d عکس اضافه کنید. عکس‌ها با ضرب‌آهنگ آهنگ عوض می‌شوند.</string>
+    <string name="lyric_video_photos_add">افزودن عکس</string>
+    <string name="lyric_video_photo_remove">حذف عکس</string>
+    <string name="lyric_video_text_hint">برای جابه‌جایی، کلمات را بکشید. برای تغییر اندازه از حرکت نیشگون یا دکمه‌های A− و A+ استفاده کنید.</string>
+    <string name="lyric_video_smaller">کلمات کوچک‌تر</string>
+    <string name="lyric_video_bigger">کلمات بزرگ‌تر</string>
+    <string name="lyric_video_reset">بازنشانی</string>
+    <string name="lyric_style_karaoke">کارائوکه</string>
+    <string name="lyric_style_pop">پاپ</string>
+    <string name="lyric_style_typewriter">ماشین تحریر</string>
+    <string name="lyric_style_blur">تمرکز</string>
+    <string name="lyric_style_rise">بالا آمدن</string>
+    <string name="lyric_style_neon">نئون</string>
+    <string name="lyric_style_one_word">یک کلمه</string>
+    <string name="lyric_tool_animation">انیمیشن</string>
+    <string name="lyric_tool_font">قلم</string>
+    <string name="lyric_tool_colour">رنگ</string>
+    <string name="lyric_tool_effect">جلوه</string>
+    <string name="lyric_tool_photos">عکس‌ها</string>
+    <string name="lyric_tool_shape">شکل</string>
+    <string name="lyric_tool_length">مدت</string>
+    <string name="lyric_tool_timing">زمان‌بندی</string>
+    <string name="lyric_tool_words">کلمات</string>
+    <string name="lyric_tool_look">ظاهرها</string>
+    <string name="lyric_video_text_tap">برای جابه‌جایی یا تغییر اندازهٔ کلمات، روی آن‌ها بزنید</string>
+    <string name="lyric_tool_text">متن</string>
+    <string name="lyric_tool_fix">متن ترانه</string>
+    <string name="lyric_tool_sound">صدا</string>
+    <string name="lyric_tool_size">اندازه</string>
+    <string name="lyric_tool_close">بستن ابزار</string>
+    <string name="lyric_speed">سرعت</string>
+    <string name="lyric_speed_slow">آهسته</string>
+    <string name="lyric_speed_normal">معمولی</string>
+    <string name="lyric_speed_fast">سریع</string>
+    <string name="lyric_font_auto">خودکار</string>
+    <string name="lyric_font_hint">حالت خودکار از قلم مخصوص انیمیشن استفاده می‌کند.</string>
+    <string name="lyric_colour_words">کلمات</string>
+    <string name="lyric_colour_highlight">برجسته‌سازی</string>
+    <string name="lyric_colour_auto">از آهنگ</string>
+    <string name="lyric_effect_none">هیچ‌کدام</string>
+    <string name="lyric_effect_outline">حاشیه</string>
+    <string name="lyric_effect_box">کادر</string>
+    <string name="lyric_effect_shadow">سایه</string>
+    <string name="lyric_effect_glow">درخشش</string>
+    <string name="lyric_effect_hint">خواندن کلمات را روی عکس‌های شلوغ آسان‌تر می‌کند.</string>
+    <string name="lyric_filter">فیلتر</string>
+    <string name="lyric_filter_none">اصلی</string>
+    <string name="lyric_filter_warm">گرم</string>
+    <string name="lyric_filter_cool">سرد</string>
+    <string name="lyric_filter_mono">سیاه‌وسفید</string>
+    <string name="lyric_filter_faded">محو</string>
+    <string name="lyric_filter_vivid">پررنگ</string>
+    <string name="lyric_vignette">لبه‌های تیره</string>
+    <string name="lyric_grain">دانه‌های فیلم</string>
+    <string name="lyric_photos_order">برای تغییر ترتیب، عکس را نگه دارید و بکشید.</string>
+    <string name="lyric_shape_tall">عمودی بلند</string>
+    <string name="lyric_shape_tall_for">Status، Reels، TikTok، Shorts</string>
+    <string name="lyric_shape_portrait">فید</string>
+    <string name="lyric_shape_portrait_for">پست‌های Instagram و Facebook</string>
+    <string name="lyric_shape_square">مربع</string>
+    <string name="lyric_shape_square_for">هر نوع فید</string>
+    <string name="lyric_length_picked">خطوط انتخاب‌شده</string>
+    <string name="lyric_length_seconds">%d ثانیه</string>
+    <string name="lyric_length_hint">ساخت ویدیوهای طولانی‌تر کمی بیشتر زمان می‌برد.</string>
+    <string name="lyric_length_custom">انتخاب بخش</string>
+    <string name="lyric_range_start">شروع</string>
+    <string name="lyric_range_end">پایان</string>
+    <string name="lyric_range_earlier">%s یک ثانیه زودتر</string>
+    <string name="lyric_range_later">%s یک ثانیه دیرتر</string>
+    <string name="lyric_range_listen">شنیدن</string>
+    <string name="lyric_range_stop">توقف</string>
+    <string name="lyric_range_no_words">در این بخش کلمه‌ای وجود ندارد. آن را روی متن ترانه قرار دهید.</string>
+    <string name="lyric_range_hint">برای تغییر، یکی از دو سر را بکشید؛ برای جابه‌جایی، وسط را بکشید. حداکثر ۶۰ ثانیه.</string>
+    <string name="lyric_range_estimated">این متن ترانه زمان‌بندی ندارد، بنابراین خط‌ها در سراسر آهنگ پخش می‌شوند. بخش را جابه‌جا کنید تا کلمات با خواندن هماهنگ شوند.</string>
+    <plurals name="lyric_range_lines">
+        <item quantity="one">%d خط</item>
+        <item quantity="other">%d خط</item>
+    </plurals>
+    <string name="lyric_make_video">ساخت ویدیو</string>
+    <string name="lyric_timing_hint">کلمات خیلی زود یا دیر ظاهر می‌شوند؟ آن‌ها را تا هماهنگی با آهنگ جابه‌جا کنید.</string>
+    <string name="lyric_timing_earlier">زودتر</string>
+    <string name="lyric_timing_later">دیرتر</string>
+    <string name="lyric_timing_value">%1$s ثانیه</string>
+    <string name="lyric_words_hint">برای اصلاح یک کلمه روی خط بزنید.</string>
+    <string name="lyric_words_edit">اصلاح این خط</string>
+    <string name="lyric_words_original">اصلی</string>
+    <string name="lyric_video_personal">فقط برای اشتراک‌گذاری شخصی است. آهنگ‌ها و متن ترانه متعلق به صاحبان حقوق آن‌ها هستند؛ برنامه‌ها ممکن است صدای ویدیوهای دارای موسیقی را قطع کنند یا ادعای مالکیت کنند.</string>
+    <string name="year_video_step_songs">در حال دریافت آهنگ %1$d از %2$d</string>
+    <string name="year_video_step_mixing">در حال میکس موسیقی متن</string>
+    <string name="year_video_step_minutes">در حال محاسبهٔ دقیقه‌های شنیدن</string>
+    <string name="year_video_step_song">در حال رسم #%1$d · %2$s</string>
+    <string name="year_video_step_five">در حال مرتب‌سازی پنج آهنگ برتر شما</string>
+    <string name="year_video_step_end">در حال پایان دادن به سال شما</string>
+    <string name="year_video_step_finishing">در حال تکمیل ویدیو</string>
+    <string name="year_video_left">حدود %d ثانیه باقی مانده</string>
+    <string-array name="year_video_verbs">
+        <item>در حال چرخش</item>
+        <item>در حال میکس</item>
+        <item>در حال هماهنگی با ریتم</item>
+        <item>در حال کوک شدن</item>
+        <item>در حال لایه‌بندی</item>
+        <item>در حال تنظیم ضرب</item>
+        <item>در حال پرداخت</item>
+        <item>در حال ریمیکس</item>
+        <item>در حال زمزمه</item>
+        <item>در حال گذاشتن صفحه</item>
+        <item>در حال بلند کردن صدا</item>
+        <item>در حال افزودن درخشش</item>
+    </string-array>
+    <string name="year_video_done">ویدیوی شما آماده است</string>
+    <string name="year_video_share">اشتراک‌گذاری</string>
+    <string name="year_video_save">ذخیره در گالری</string>
+    <string name="year_video_saved">در Movies/Alya ذخیره شد</string>
+    <string name="year_video_another">ظاهر دیگری را امتحان کنید</string>
+    <string name="year_video_failed">ساخت ویدیو ممکن نشد. اتصال خود را بررسی و دوباره تلاش کنید.</string>
+    <string name="year_video_some_silent">دریافت %d آهنگ ممکن نشد، بنابراین بخش‌های مربوط به آن‌ها بی‌صدا خواهند بود.</string>
+    <string name="year_video_need_five">برای ساخت ویدیو، امسال دست‌کم به پنج آهنگ متفاوت گوش دهید.</string>
+    <string name="year_video_try_again">تلاش دوباره</string>
+    <string name="wrapped_share_card">اشتراک‌گذاری این کارت</string>
+    <string name="wrapped_share_card_failed">اشتراک‌گذاری این کارت ممکن نشد.</string>
+    <string name="yv_your_year">%1$d شما</string>
+    <string name="yv_name_year">%2$dِ %1$s</string>
+    <string name="yv_in_music">در موسیقی.</string>
+    <string name="yv_minutes_label">دقایق شنیده‌شده</string>
+    <plurals name="yv_days">
+        <item quantity="one">این برابر با %1$d روز موسیقی است.</item>
+        <item quantity="other">این برابر با %1$d روز موسیقی است.</item>
+    </plurals>
+    <plurals name="yv_hours">
+        <item quantity="one">این برابر با %1$d ساعت موسیقی است.</item>
+        <item quantity="other">این برابر با %1$d ساعت موسیقی است.</item>
+    </plurals>
+    <string name="yv_songs_played">آهنگ پخش‌شده</string>
+    <string name="yv_artists">هنرمند</string>
+    <string name="yv_top_song">پرتکرارترین آهنگ شما</string>
+    <plurals name="yv_plays">
+        <item quantity="one">%1$d بار پخش در این سال</item>
+        <item quantity="other">%1$d بار پخش در این سال</item>
+    </plurals>
+    <plurals name="yv_plays_short">
+        <item quantity="one">%1$d بار پخش</item>
+        <item quantity="other">%1$d بار پخش</item>
+    </plurals>
+    <string name="yv_artist_of_year">هنرمند سال</string>
+    <string name="yv_artist_of_year_line">%1$s هنرمند سال شما بود</string>
+    <string name="yv_folio">ALYA — یک سال در موسیقی</string>
+    <string name="yv_numbers">آمار</string>
+    <string name="yv_contents">فهرست مطالب</string>
+    <string name="yv_number">شمارهٔ %1$s</string>
+    <string name="yv_in_this_issue">در این شماره</string>
+    <string name="yv_issue_for">پنج آهنگ، یک سال.</string>
+    <plurals name="yv_no_lyrics">
+        <item quantity="one">برای این آهنگ متن همگام‌شده‌ای وجود ندارد. با این حال، %1$d بار پخش شد.</item>
+        <item quantity="other">برای این آهنگ متن همگام‌شده‌ای وجود ندارد. با این حال، %1$d بار پخش شد.</item>
+    </plurals>
+    <string name="yv_recap">%1$s دقیقه · %2$s آهنگ · %3$s هنرمند</string>
+    <string name="remove_from_playlist_failed">حذف آهنگ از فهرست پخش ممکن نشد. اتصال خود را بررسی و دوباره تلاش کنید.</string>
 </resources>
