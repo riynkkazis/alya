@@ -161,8 +161,8 @@ fun OnboardingScreen(onFinish: () -> Unit) {
             },
             shape = CircleShape,
             colors = ButtonDefaults.buttonColors(
-                 containerColor = rymThemeColor,
-                 contentColor = Color.White,
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
             ),
             modifier = modifier.height(54.dp),
         ) {
