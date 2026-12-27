@@ -228,7 +228,6 @@ import app.riynkk.alya.ui.component.WavySlider
 import app.riynkk.alya.ui.component.rememberBottomSheetState
 import app.riynkk.alya.ui.menu.PlayerMenu
 import app.riynkk.alya.ui.screens.settings.DarkMode
-import app.riynkk.alya.ui.theme.rymThemeColor
 import app.riynkk.alya.ui.theme.PlayerColorExtractor
 import app.riynkk.alya.ui.theme.PlayerSliderColors
 import app.riynkk.alya.ui.utils.ShowMediaInfo
@@ -1874,7 +1873,7 @@ fun BottomSheetPlayer(
                                 val shuffleModeEnabled by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
                                 ResizableIconButton(
                                     icon = R.drawable.shuffle,
-                                    color = if (shuffleModeEnabled) rymThemeColor else TextBackgroundColor,
+                                    color = if (shuffleModeEnabled) MaterialTheme.colorScheme.primary else TextBackgroundColor,
                                     modifier =
                                         Modifier
                                             .size(32.dp)
@@ -1979,7 +1978,7 @@ fun BottomSheetPlayer(
                                             Player.REPEAT_MODE_ONE -> R.drawable.repeat_one
                                             else -> throw IllegalStateException()
                                         },
-                                    color = if (repeatMode != Player.REPEAT_MODE_OFF) rymThemeColor else TextBackgroundColor,
+                                    color = if (repeatMode != Player.REPEAT_MODE_OFF) MaterialTheme.colorScheme.primary else TextBackgroundColor,
                                     modifier =
                                         Modifier
                                             .size(32.dp)
@@ -2578,7 +2577,7 @@ fun BottomSheetPlayer(
                         label = stringResource(R.string.queue),
                         active = false,
                         tint = TextBackgroundColor,
-                        activeTint = rymThemeColor,
+                        activeTint = MaterialTheme.colorScheme.primary,
                         modifier = Modifier.weight(1f),
                         onClick = { queueSheetState.expandSoft() },
                     )
@@ -2586,7 +2585,7 @@ fun BottomSheetPlayer(
                         modifier = Modifier.weight(1f),
                         tintColor = TextBackgroundColor,
                         label = stringResource(R.string.cast),
-                        activeTint = rymThemeColor,
+                        activeTint = MaterialTheme.colorScheme.primary,
                     )
                     PlayerBottomButton(
                         icon = R.drawable.bedtime,
@@ -2598,7 +2597,7 @@ fun BottomSheetPlayer(
                             },
                         active = sleepTimerEnabled,
                         tint = TextBackgroundColor,
-                        activeTint = rymThemeColor,
+                        activeTint = MaterialTheme.colorScheme.primary,
                         enabled = !isListenTogetherGuest,
                         modifier = Modifier.weight(1f),
                         onClick = { showSleepTimerDialog = true },
@@ -2608,7 +2607,7 @@ fun BottomSheetPlayer(
                         label = stringResource(R.string.lyrics),
                         active = false,
                         tint = TextBackgroundColor,
-                        activeTint = rymThemeColor,
+                        activeTint = MaterialTheme.colorScheme.primary,
                         modifier = Modifier.weight(1f),
                         onClick = { showInlineLyrics = true },
                     )
@@ -3174,7 +3173,7 @@ private fun BoxScope.LandscapePlayer(
                                     label = stringResource(R.string.queue),
                                     active = false,
                                     tint = textBackgroundColor,
-                                    activeTint = rymThemeColor,
+                                    activeTint = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.weight(1f),
                                     onClick = { queueSheetState.expandSoft() },
                                 )
@@ -3182,7 +3181,7 @@ private fun BoxScope.LandscapePlayer(
                                     modifier = Modifier.weight(1f),
                                     tintColor = textBackgroundColor,
                                     label = stringResource(R.string.cast),
-                                    activeTint = rymThemeColor,
+                                    activeTint = MaterialTheme.colorScheme.primary,
                                 )
                                 PlayerBottomButton(
                                     icon = R.drawable.bedtime,
@@ -3194,7 +3193,7 @@ private fun BoxScope.LandscapePlayer(
                                         },
                                     active = sleepTimerEnabled,
                                     tint = textBackgroundColor,
-                                    activeTint = rymThemeColor,
+                                    activeTint = MaterialTheme.colorScheme.primary,
                                     enabled = !isListenTogetherGuest,
                                     modifier = Modifier.weight(1f),
                                     onClick = { onSleepTimer() },
@@ -3204,7 +3203,7 @@ private fun BoxScope.LandscapePlayer(
                                     label = stringResource(R.string.lyrics),
                                     active = showInlineLyrics,
                                     tint = textBackgroundColor,
-                                    activeTint = rymThemeColor,
+                                    activeTint = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.weight(1f),
                                     onClick = { onToggleLyrics() },
                                 )
@@ -3396,7 +3395,7 @@ private fun RingPlayerLayout(
             // on this design's own lyrics page, so nothing moves when the lyrics open (issue #19).
             RingIconButton(
                 res = R.drawable.shuffle,
-                tint = if (shuffleOn) rymThemeColor else textColor,
+                tint = if (shuffleOn) MaterialTheme.colorScheme.primary else textColor,
                 size = 24,
                 onClick = onToggleShuffle,
             )
@@ -3425,7 +3424,7 @@ private fun RingPlayerLayout(
             RingIconButton(R.drawable.skip_next, textColor, size = 34, onClick = onNext)
             RingIconButton(
                 res = if (repeatMode == Player.REPEAT_MODE_ONE) R.drawable.repeat_one else R.drawable.repeat,
-                tint = if (repeatMode != Player.REPEAT_MODE_OFF) rymThemeColor else textColor,
+                tint = if (repeatMode != Player.REPEAT_MODE_OFF) MaterialTheme.colorScheme.primary else textColor,
                 size = 24,
                 onClick = onToggleRepeat,
             )
