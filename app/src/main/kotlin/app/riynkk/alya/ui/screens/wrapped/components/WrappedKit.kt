@@ -353,7 +353,7 @@ private val SettleEasing = CubicBezierEasing(0.12f, 0f, 0f, 1f)
 
 /**
  * A big number that rolls in like a stadium scoreboard: every digit spins on its own drum, the right
- * ones faster, and they settle left to right. On landing it punches once and an amber speed stripe
+ * ones faster, and they settle left to right. On landing it punches once and a maroon speed stripe
  * slides in under it. Works in any script's digits. All the motion is read while drawing, so it never
  * recomposes.
  */

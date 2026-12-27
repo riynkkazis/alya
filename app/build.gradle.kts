@@ -233,6 +233,26 @@ android {
                     signingConfigs.getByName("debug")
                 }
         }
+        create("beta") {
+            initWith(getByName("release"))
+            if (applicationIdOverride == null) {
+                applicationIdSuffix = ".beta"
+            }
+            versionNameSuffix = "-beta"
+            isDebuggable = false
+            matchingFallbacks += listOf("release")
+            // Prefer the stable release certificate for distributable beta builds.
+            // Local builds can still run without private signing credentials.
+            signingConfig =
+                if (file("keystore/release.keystore").exists() && releaseStorePassword != null) {
+                    signingConfigs.getByName("release")
+                } else {
+                    signingConfigs.getByName("debug")
+                }
+            if (appNameOverride == null) {
+                resValue("string", "app_name", "Alya Beta")
+            }
+        }
         debug {
             if (applicationIdOverride == null) {
                 applicationIdSuffix = ".debug"

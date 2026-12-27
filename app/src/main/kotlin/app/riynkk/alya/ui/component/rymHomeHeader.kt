@@ -289,7 +289,7 @@ fun rymHomeHeader(
                 }
             }
 
-            // In the card's corner, in front of her: a "Wrapped 2026" pill in the rym amber, so
+            // In the card's corner, in front of her: a "Wrapped 2026" pill in Alya maroon, so
             // the year's recap reads as what it is at a glance (a bare share mark did not).
             onWrappedVideoClick?.let { onClick ->
                 val label = stringResource(R.string.wrapped_group_title) + " " +
