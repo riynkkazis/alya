@@ -573,7 +573,7 @@ internal fun LyricsSampleInterior(
                 ) {
                     Icon(painterResource(R.drawable.translate), null, tint = Color.White, modifier = Modifier.size(7.dp))
                     Spacer(Modifier.width(3.dp))
-                    Text(stringResource(R.string.language_group_title), fontSize = 5.5.sp, lineHeight = 6.sp, color = Color.White)
+                    Text("English", fontSize = 5.5.sp, lineHeight = 6.sp, color = Color.White)
                 }
             }
             // Stanzas fill the whole page height — dimmed · bright active · dimmed —
@@ -664,7 +664,7 @@ internal fun LyricsSampleInterior(
                     R.drawable.bedtime to R.string.sleep_timer,
                     R.drawable.lyrics to R.string.lyrics,
                 ).forEach { (icon, label) ->
-                    val tint = if (label == R.string.lyrics) rymThemeColor else Color.White.copy(alpha = 0.85f)
+                    val tint = if (label == R.string.lyrics) cs.primary else Color.White.copy(alpha = 0.85f)
                     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Icon(painterResource(icon), null, tint = tint, modifier = Modifier.size(8.dp))
                         Text(stringResource(label), color = tint, fontSize = 4.5.sp, lineHeight = 5.sp, maxLines = 1)
