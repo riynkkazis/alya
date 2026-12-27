@@ -35,7 +35,7 @@ object PlayerSliderColors {
         playerBackground: PlayerBackgroundStyle,
         useDarkTheme: Boolean,
         // When set, this colour is used for the active track/thumb instead of the
-        // static rym amber — e.g. the RING design passes the dynamic album colour.
+        // static Blaze amber — e.g. the RING design passes the dynamic album colour.
         activeOverride: Color? = null,
     ): SliderColors {
         val inactiveTrackColor = when (playerBackground) {
@@ -47,15 +47,15 @@ object PlayerSliderColors {
                 }
             }
             PlayerBackgroundStyle.BLUR, PlayerBackgroundStyle.GRADIENT -> {
-                // Alya: white24 inactive track over the artwork gradient
+                // Blazify: white24 inactive track over the artwork gradient
                 Color.White.copy(alpha = 0.24f)
             }
         }
 
-        // Alya: amber accent progress over blur/gradient backgrounds,
+        // Blazify: amber accent progress over blur/gradient backgrounds,
         // unless an override (e.g. the dynamic album colour) is provided.
         val effectiveActiveColor = activeOverride ?: when (playerBackground) {
-            PlayerBackgroundStyle.BLUR, PlayerBackgroundStyle.GRADIENT -> rymThemeColor
+            PlayerBackgroundStyle.BLUR, PlayerBackgroundStyle.GRADIENT -> BlazeThemeColor
             else -> activeColor
         }
 
