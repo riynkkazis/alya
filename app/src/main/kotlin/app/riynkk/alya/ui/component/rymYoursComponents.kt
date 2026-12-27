@@ -503,8 +503,8 @@ private fun rymCategoryTile(
 }
 
 /**
- * Horizontal amber pill filter chips (Library / search-style filters). The
- * selected chip fills with the rym amber→orange gradient.
+ * Horizontal pill filter chips (Library / search-style filters). The
+ * selected chip fills with Alya's maroon gradient.
  */
 @Composable
 fun <T> rymFilterChips(
@@ -540,7 +540,7 @@ fun <T> rymFilterChips(
                     text = label,
                     fontSize = 13.sp,
                     fontWeight = FontWeight.SemiBold,
-                    color = if (selected) Color(0xFF241500) else MaterialTheme.colorScheme.onSurfaceVariant,
+                    color = if (selected) Color.White else MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
         }
