@@ -29,7 +29,7 @@
     <string name="already_in_playlist">Ya está en la lista de reproducción:</string>
     <plurals name="n_time">
         <item quantity="one">%d vez</item>
-        <item quantity="many">%d de veces</item>
+        <item quantity="many">%d veces</item>
         <item quantity="other">%d veces</item>
     </plurals>
     <string name="similar_content">Contenido similar</string>
@@ -82,7 +82,7 @@
     <string name="dislikes">No me gustas</string>
     <plurals name="seconds">
         <item quantity="one">1 segundo</item>
-        <item quantity="many">%d de segundos</item>
+        <item quantity="many">%d segundos</item>
         <item quantity="other">%d segundos</item>
     </plurals>
     <string name="please_wait">Por favor, espera</string>
@@ -314,7 +314,7 @@
     </plurals>
     <plurals name="band_count">
         <item quantity="one">%d banda</item>
-        <item quantity="many">%d de bandas</item>
+        <item quantity="many">%d bandas</item>
         <item quantity="other">%d bandas</item>
     </plurals>
     <string name="error_title">Error</string>
@@ -752,7 +752,7 @@
     <string name="alarm_no_playlists">Lista de reproducción no encontrada</string>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d cancion</item>
-        <item quantity="many">%d Canciones</item>
+        <item quantity="many">%d canciones</item>
         <item quantity="other">%d Canciones</item>
     </plurals>
     <string name="alarm_selected">Seleccionado</string>
