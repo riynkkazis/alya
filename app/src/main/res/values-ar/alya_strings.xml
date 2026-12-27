@@ -23,7 +23,7 @@
     <string name="sort_by_last_updated">تاريخ التحديث</string>
     <string name="already_in_playlist">موجود بالفعل في قائمة التشغيل:</string>
     <plurals name="n_time">
-        <item quantity="zero">لا مرات</item>
+        <item quantity="zero">%d مرة</item>
         <item quantity="one">%d مرة</item>
         <item quantity="two">%d مرتان</item>
         <item quantity="few">%d مرات</item>
@@ -31,8 +31,8 @@
         <item quantity="other">%d مرة</item>
     </plurals>
     <plurals name="seconds">
-        <item quantity="zero">لا ثوانٍ</item>
-        <item quantity="one">%d ثانية</item>
+        <item quantity="zero">%d ثانية</item>
+        <item quantity="one">ثانية واحدة</item>
         <item quantity="two">%d ثانيتان</item>
         <item quantity="few">%d ثوانٍ</item>
         <item quantity="many">%d ثانية</item>
@@ -1109,8 +1109,8 @@
     <string name="local_music_seconds">%1$d ثانية</string>
     <plurals name="local_music_minutes">
         <item quantity="zero">%1$d دقيقة</item>
-        <item quantity="one">دقيقة واحدة</item>
-        <item quantity="two">دقيقتان</item>
+        <item quantity="one">%1$d دقيقة</item>
+        <item quantity="two">%1$d دقيقتان</item>
         <item quantity="few">%1$d دقائق</item>
         <item quantity="many">%1$d دقيقة</item>
         <item quantity="other">%1$d دقيقة</item>
@@ -1212,8 +1212,8 @@
     <string name="show_uploaded_playlist_desc">عرض الأغاني التي رفعتها في مكتبتك</string>
     <plurals name="local_music_folders_some">
         <item quantity="zero">%1$d مجلد</item>
-        <item quantity="one">مجلد واحد</item>
-        <item quantity="two">مجلدان</item>
+        <item quantity="one">%1$d مجلد</item>
+        <item quantity="two">%1$d مجلدان</item>
         <item quantity="few">%1$d مجلدات</item>
         <item quantity="many">%1$d مجلدًا</item>
         <item quantity="other">%1$d مجلد</item>
@@ -1336,7 +1336,7 @@
     <plurals name="shared_playlist_body">
         <item quantity="zero">%1$s، %2$d أغنية، تمت مشاركتها معك.</item>
         <item quantity="one">%1$s، أغنية واحدة، تمت مشاركتها معك.</item>
-        <item quantity="two">%1$s، أغنيتان، تمت مشاركتهما معك.</item>
+        <item quantity="two">%1$s، تمت مشاركة %2$d أغنيتين معك.</item>
         <item quantity="few">%1$s، %2$d أغانٍ، تمت مشاركتها معك.</item>
         <item quantity="many">%1$s، %2$d أغنية، تمت مشاركتها معك.</item>
         <item quantity="other">%1$s، %2$d أغنية، تمت مشاركتها معك.</item>
@@ -1872,7 +1872,7 @@
     <plurals name="yv_plays">
         <item quantity="zero">تم التشغيل %1$d مرة هذا العام</item>
         <item quantity="one">تم التشغيل %1$d مرة هذا العام</item>
-        <item quantity="two">تم التشغيل مرتين هذا العام</item>
+        <item quantity="two">تم التشغيل %1$d مرة هذا العام</item>
         <item quantity="few">تم التشغيل %1$d مرات هذا العام</item>
         <item quantity="many">تم التشغيل %1$d مرة هذا العام</item>
         <item quantity="other">تم التشغيل %1$d مرة هذا العام</item>
@@ -1880,7 +1880,7 @@
     <plurals name="yv_plays_short">
         <item quantity="zero">%1$d مرة تشغيل</item>
         <item quantity="one">%1$d مرة تشغيل</item>
-        <item quantity="two">مرتا تشغيل</item>
+        <item quantity="two">%1$d مرة تشغيل</item>
         <item quantity="few">%1$d مرات تشغيل</item>
         <item quantity="many">%1$d مرة تشغيل</item>
         <item quantity="other">%1$d مرة تشغيل</item>
@@ -1895,8 +1895,8 @@
     <string name="yv_issue_for">خمس أغانٍ، عام واحد.</string>
     <plurals name="yv_no_lyrics">
         <item quantity="zero">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها %1$d مرة.</item>
-        <item quantity="one">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها مرة واحدة.</item>
-        <item quantity="two">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها مرتين.</item>
+        <item quantity="one">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها %1$d مرة.</item>
+        <item quantity="two">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها %1$d مرة.</item>
         <item quantity="few">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها %1$d مرات.</item>
         <item quantity="many">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها %1$d مرة.</item>
         <item quantity="other">لا تتوفر كلمات متزامنة لهذه الأغنية. ومع ذلك، تم تشغيلها %1$d مرة.</item>
