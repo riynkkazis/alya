@@ -2,7 +2,7 @@
 
 <img src="docs/assets/logo-tight.png" width="120" alt="Alya logo: a flame with a play button inside headphones" />
 
-# Alya 🎧🔥
+# ALYA MUSIC
 
 **A free, open-source music player and YouTube Music client. No ads of its own, no tracking, no account needed.**
 
@@ -72,7 +72,7 @@ familiar, and if you used InnerTune or Metrolist, Alya grew from them (see
 
 ---
 
-## Alya everywhere else
+<!-- ## Alya everywhere else
 
 The same player, built natively for each platform. The buttons at the top of
 this page download any of them. These are the repos:
@@ -90,7 +90,7 @@ this page download any of them. These are the repos:
 </tr></table>
 
 Screenshots, install guides and everything else: **[alya website](https://riynkkazis.github.io/alya/)**
-
+-->
 ---
 
 ## Features
@@ -115,7 +115,7 @@ Screenshots, install guides and everything else: **[alya website](https://riynkk
 - **Search works offline**: Finds your downloaded, cached and on-device songs by title, artist or album
 - **Trending where you live**: Charts and a Home shelf for your own country
 
-### 🎚️ Sound
+### 📳 Sound
 
 - **10-band equalizer**: Drag each band, with a live frequency-response curve above
 - **13 presets**: Rock · Pop · Jazz · Classical · Hip-hop · Electronic · Acoustic · Vocal · Bass boost · Treble boost · Loudness · Podcast · Flat
