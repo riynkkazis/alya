@@ -81,7 +81,6 @@ import kotlin.math.sin
 
 private val Amber = Color(0xFFFFA726)
 private val Coral = Color(0xFFFF7043)
-private val ButtonInk = Color(0xFF1A0E00)
 
 /**
  * The card's measurements. On a short screen, a phone on its side or a small phone with large
@@ -242,7 +241,7 @@ private fun PromptPill(
                 .clip(shape)
                 .then(
                     if (primary) {
-                        Modifier.background(Brush.horizontalGradient(listOf(Amber, Coral)))
+                        Modifier.background(MaterialTheme.colorScheme.primary)
                     } else {
                         Modifier.background(MaterialTheme.colorScheme.onSurface.copy(alpha = 0.08f))
                     },
@@ -252,7 +251,7 @@ private fun PromptPill(
     ) {
         Text(
             text = label,
-            color = if (primary) ButtonInk else MaterialTheme.colorScheme.onSurface,
+            color = if (primary) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
             fontWeight = if (primary) FontWeight.Bold else FontWeight.Medium,
             fontSize = 14.sp,
             lineHeight = 17.sp,
