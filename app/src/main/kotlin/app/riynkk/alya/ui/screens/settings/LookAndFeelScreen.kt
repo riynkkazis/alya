@@ -584,17 +584,17 @@ internal fun LyricsSampleInterior(
                 modifier = Modifier.weight(1f).fillMaxWidth(),
             ) {
                 Text(
-                    "Baatein teri,\nraatein-saugaate\nin teri",
+                    "City lights are fading,\nquiet streets are breathing\nunder the stars",
                     color = Color.White.copy(alpha = 0.30f), fontSize = 10.sp, lineHeight = 12.sp,
                     fontWeight = FontWeight.Bold, textAlign = textAlign, modifier = Modifier.fillMaxWidth(),
                 )
                 Text(
-                    "Kyun tera sab\nyeh ho gaya?\nHua kya?",
+                    "Every moment feels like\na place I know,\na light that leads me home",
                     color = Color.White, fontSize = 13.sp, lineHeight = 15.5.sp,
                     fontWeight = FontWeight.Bold, textAlign = textAlign, modifier = Modifier.fillMaxWidth(),
                 )
                 Text(
-                    "Main kahin bhi\njaata hoon, tum\nse hi mil jaata hoon",
+                    "Wherever the road may go,\nI find my way back\nto you",
                     color = Color.White.copy(alpha = 0.30f), fontSize = 10.sp, lineHeight = 12.sp,
                     fontWeight = FontWeight.Bold, textAlign = textAlign, modifier = Modifier.fillMaxWidth(),
                 )
