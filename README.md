@@ -26,7 +26,7 @@ to a television. Or get it from
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-FFA726?logo=whatsapp&logoColor=1A0E00)](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
 [![Discussions](https://img.shields.io/badge/discussions-ask%20anything-FFA726?logo=github&logoColor=1A0E00)](https://github.com/riynkkazis/alya/discussions)
 [![License](https://img.shields.io/badge/license-GPL--3.0-FFA726.svg)](LICENSE)
-[![Translation status](https://hosted.weblate.org/widget/alya/svg-badge.svg)](https://hosted.weblate.org/engage/alya/)
+[![Translation status](https://hosted.weblate.org/widget/alya-music/svg-badge.svg)](https://hosted.weblate.org/engage/alya-music/)
 ![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-FFA726)
 ![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-FFA726)
 
@@ -289,11 +289,11 @@ difference between a bug that gets fixed and one that cannot be reproduced.
 
 <h2>Translations</h2>
 
-<a href="https://hosted.weblate.org/engage/alya/"><img src="https://hosted.weblate.org/widget/alya/svg-badge.svg" alt="Translation status" /></a>
+<a href="https://hosted.weblate.org/engage/alya-music/"><img src="https://hosted.weblate.org/widget/alya-music/svg-badge.svg" alt="Translation status" /></a>
 
-<p>We use Weblate to translate Alya. <a href="https://hosted.weblate.org/engage/alya/">Contribute a translation</a>.</p>
+<p>We use Weblate to translate Alya. <a href="https://hosted.weblate.org/engage/alya-music/">Contribute a translation</a>.</p>
 
-<a href="https://hosted.weblate.org/engage/alya/"><img src="https://hosted.weblate.org/widget/alya/horizontal-auto.svg" alt="Translation status per language" /></a>
+<a href="https://hosted.weblate.org/engage/alya-music/"><img src="https://hosted.weblate.org/widget/alya-music/horizontal-auto.svg" alt="Translation status per language" /></a>
 
 </div>
 
@@ -318,7 +318,7 @@ Everyone who helped make Alya better. Thank you!
 
 **Want to help?** Fix a bug or add something with a
 [pull request](https://github.com/riynkkazis/alya/pulls), or
-[translate Alya on Weblate](https://hosted.weblate.org/engage/alya/) without any
+[translate Alya on Weblate](https://hosted.weblate.org/engage/alya-music/) without any
 coding. Every merged pull request puts you in the picture above, and every translator
 gets a line in this table.
 -->
