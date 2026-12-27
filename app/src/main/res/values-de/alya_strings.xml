@@ -1631,7 +1631,7 @@
     <string name="wrapped_hide_confirm_title">Wrapped für dieses Jahr ausblenden?</string>
     <string name="wrapped_hide_confirm_body">Die Wrapped-Karte wird bis zum nächsten Dezember von der Startseite entfernt. Du kannst sie unter Einstellungen › Inhalte › Wrapped-Karte anzeigen wieder einblenden.</string>
     <string name="wrapped_hide_confirm_yes">Ausblenden</string>
-    <string name="developer_footer">Desarrollt von Riyank Azis</string>
+    <string name="developer_footer">Entwickelt von Riyank Azis</string>
     <string name="spatial_sound_hint_off">Normales Stereo, so wie der Song produziert wurde</string>
     <string name="spatial_sound_hint_surround">Lautsprecher rund um dich herum, mit dem Raum des Songs hinter dir</string>
     <string name="spatial_sound_hint_orbit">Der Song kreist langsam um deinen Kopf</string>
@@ -1721,7 +1721,7 @@
     <string name="lyric_filter_faded">Verblasst</string>
     <string name="lyric_filter_vivid">Kräftig</string>
     <string name="lyric_vignette">Dunkle Ränder</string>
-    <string name="lyric_grain">Film körnung</string>
+    <string name="lyric_grain">Filmkörnung</string>
     <string name="lyric_photos_order">Halte ein Foto gedrückt und ziehe es, um die Reihenfolge zu ändern.</string>
     <string name="lyric_shape_tall">Hochformat (lang)</string>
     <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
