@@ -1632,4 +1632,217 @@
     <string name="secure_dns">DNS securizat</string>
     <string name="secure_dns_desc">Caută adresele printr-o legătură criptată, ca o rețea care blochează căutările să nu-ți oprească muzica</string>
     <string name="secure_dns_off">Oprit</string>
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">Ignoră focalizarea audio</string>
+    <string name="ignore_audio_focus_description">Continuă redarea muzicii fără pauză sau reducerea volumului în timpul apelurilor vocale (precum Snapchat sau Discord) ori în alte aplicații.</string>
+    <string name="wrapped_card_minutes">%1$s minute</string>
+    <string name="wrapped_card_top_artist">Pe primul loc: %1$s</string>
+    <string name="wrapped_card_video">Video</string>
+    <string name="wrapped_card_hide">Ascunde Wrapped pentru acest an</string>
+    <string name="wrapped_hide_confirm_title">Ascunzi Wrapped pentru acest an?</string>
+    <string name="wrapped_hide_confirm_body">Cardul Wrapped va dispărea din Acasă până în decembrie anul viitor. Îl poți readuce din Setări › Conținut › Afișează cardul Wrapped.</string>
+    <string name="wrapped_hide_confirm_yes">Ascunde</string>
+    <string name="developer_footer">Dezvoltat de Riyank Azis</string>
+    <string name="spatial_sound_hint_off">Stereo normal, exact așa cum a fost creată piesa</string>
+    <string name="spatial_sound_hint_surround">Difuzoare în jurul tău, cu spațiul sonor al piesei în spatele tău</string>
+    <string name="spatial_sound_hint_orbit">Piesa se rotește încet în jurul capului tău</string>
+    <string name="spatial_sound_headphones">Recomandat cu căști</string>
+    <string name="whats_new_preview_popup">Afișează fereastra pop-up (doar în versiunile de depanare)</string>
+    <string name="year_video_make">Creează videoclipul meu al anului</string>
+    <string name="wrapped_share_video">Partajează videoclipul anului tău</string>
+    <string name="year_video_title">Anul tău într-un videoclip</string>
+    <string name="year_video_ready">Gata</string>
+    <string name="year_video_intro">30 de secunde cu cele mai ascultate cinci melodii, cu sunetul și versurile originale. Alege un aspect.</string>
+    <string name="year_video_theme_vinyl">Vinil</string>
+    <string name="year_video_theme_neon">Neon</string>
+    <string name="year_video_theme_paper">Hârtie</string>
+    <string name="year_video_create">Creează videoclip</string>
+    <string name="year_video_getting_ready">Se pregătesc melodiile…</string>
+    <string name="year_video_fetching">Se preiau melodiile</string>
+    <string name="year_video_drawing">Se creează videoclipul tău</string>
+    <string name="year_video_keep_open">Lasă Alya deschis până la finalizare.</string>
+    <string name="lyric_video_share">Partajează ca videoclip</string>
+    <string name="lyric_video_title">Versuri ca videoclip</string>
+    <string name="lyric_video_eyebrow">Versuri</string>
+    <string name="lyric_video_meta">%1$s · %2$d sec</string>
+    <string name="lyric_video_look_cover">Copertă</string>
+    <string name="lyric_video_look_poster">Poster</string>
+    <string name="lyric_video_sound">Melodia din videoclip</string>
+    <string name="lyric_video_sound_on">Pregătit pentru WhatsApp Status și oriunde altundeva.</string>
+    <string name="lyric_video_sound_off">Adaugă melodia manual în TikTok sau Instagram pentru ca videoclipul să fie asociat cu pagina melodiei.</string>
+    <string name="lyric_video_start_at">Adaugă melodia în aplicația în care postezi și pornește de la %s.</string>
+    <string name="lyric_video_step_song">Se preia melodia</string>
+    <string name="lyric_video_step_line">Se desenează rândul %1$d din %2$d</string>
+    <string name="lyric_video_no_timing">Aceste versuri nu au sincronizare, așa că videoclipul nu le poate urma. Încearcă versurile din altă sursă din meniul versurilor.</string>
+    <string name="lyric_video_look_custom">Stilul tău</string>
+    <string name="lyric_video_look_photos">Fotografii</string>
+    <string name="lyric_photos_even_hint">Adaugă până la %d fotografii. Fiecare va ocupa o parte egală din videoclip, cu doar cuvintele suprapuse.</string>
+    <string name="lyric_video_text_style">Animație text</string>
+    <string name="lyric_video_photos">Fotografiile tale</string>
+    <string name="lyric_video_photos_hint">Adaugă până la %d fotografii. Se vor schimba în ritmul melodiei.</string>
+    <string name="lyric_video_photos_add">Adaugă fotografii</string>
+    <string name="lyric_video_photo_remove">Elimină fotografia</string>
+    <string name="lyric_video_text_hint">Trage cuvintele pentru a le muta. Folosește gestul de ciupire sau A− și A+ pentru redimensionare.</string>
+    <string name="lyric_video_smaller">Cuvinte mai mici</string>
+    <string name="lyric_video_bigger">Cuvinte mai mari</string>
+    <string name="lyric_video_reset">Resetează</string>
+    <string name="lyric_style_karaoke">Karaoke</string>
+    <string name="lyric_style_pop">Pop</string>
+    <string name="lyric_style_typewriter">Mașină de scris</string>
+    <string name="lyric_style_blur">Focalizare</string>
+    <string name="lyric_style_rise">Ridicare</string>
+    <string name="lyric_style_neon">Neon</string>
+    <string name="lyric_style_one_word">Un cuvânt</string>
+    <string name="lyric_tool_animation">Animație</string>
+    <string name="lyric_tool_font">Font</string>
+    <string name="lyric_tool_colour">Culoare</string>
+    <string name="lyric_tool_effect">Efect</string>
+    <string name="lyric_tool_photos">Fotografii</string>
+    <string name="lyric_tool_shape">Formă</string>
+    <string name="lyric_tool_length">Durată</string>
+    <string name="lyric_tool_timing">Sincronizare</string>
+    <string name="lyric_tool_words">Cuvinte</string>
+    <string name="lyric_tool_look">Aspecte</string>
+    <string name="lyric_video_text_tap">Atinge cuvintele pentru a le muta sau redimensiona</string>
+    <string name="lyric_tool_text">Text</string>
+    <string name="lyric_tool_fix">Versuri</string>
+    <string name="lyric_tool_sound">Sunet</string>
+    <string name="lyric_tool_size">Dimensiune</string>
+    <string name="lyric_tool_close">Închide instrumentul</string>
+    <string name="lyric_speed">Viteză</string>
+    <string name="lyric_speed_slow">Lent</string>
+    <string name="lyric_speed_normal">Normal</string>
+    <string name="lyric_speed_fast">Rapid</string>
+    <string name="lyric_font_auto">Automat</string>
+    <string name="lyric_font_hint">Automat folosește fontul propriu al animației.</string>
+    <string name="lyric_colour_words">Cuvinte</string>
+    <string name="lyric_colour_highlight">Evidențiere</string>
+    <string name="lyric_colour_auto">Din melodie</string>
+    <string name="lyric_effect_none">Niciunul</string>
+    <string name="lyric_effect_outline">Contur</string>
+    <string name="lyric_effect_box">Casetă</string>
+    <string name="lyric_effect_shadow">Umbră</string>
+    <string name="lyric_effect_glow">Strălucire</string>
+    <string name="lyric_effect_hint">Face cuvintele mai ușor de citit pe fotografii aglomerate.</string>
+    <string name="lyric_filter">Filtru</string>
+    <string name="lyric_filter_none">Original</string>
+    <string name="lyric_filter_warm">Cald</string>
+    <string name="lyric_filter_cool">Rece</string>
+    <string name="lyric_filter_mono">Alb-negru</string>
+    <string name="lyric_filter_faded">Estompat</string>
+    <string name="lyric_filter_vivid">Viu</string>
+    <string name="lyric_vignette">Margini întunecate</string>
+    <string name="lyric_grain">Granulație de film</string>
+    <string name="lyric_photos_order">Ține apăsată o fotografie și trage-o pentru a schimba ordinea.</string>
+    <string name="lyric_shape_tall">Vertical înalt</string>
+    <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
+    <string name="lyric_shape_portrait">Feed</string>
+    <string name="lyric_shape_portrait_for">Postări Instagram și Facebook</string>
+    <string name="lyric_shape_square">Pătrat</string>
+    <string name="lyric_shape_square_for">Orice feed</string>
+    <string name="lyric_length_picked">Rânduri selectate</string>
+    <string name="lyric_length_seconds">%d sec</string>
+    <string name="lyric_length_hint">Videoclipurile mai lungi necesită puțin mai mult timp pentru creare.</string>
+    <string name="lyric_length_custom">Alege fragmentul</string>
+    <string name="lyric_range_start">Început</string>
+    <string name="lyric_range_end">Sfârșit</string>
+    <string name="lyric_range_earlier">%s cu 1 secundă mai devreme</string>
+    <string name="lyric_range_later">%s cu 1 secundă mai târziu</string>
+    <string name="lyric_range_listen">Ascultă</string>
+    <string name="lyric_range_stop">Oprește</string>
+    <string name="lyric_range_no_words">Nu există cuvinte în acest fragment. Mută-l peste versuri.</string>
+    <string name="lyric_range_hint">Trage un capăt pentru a-l modifica sau mijlocul pentru a muta fragmentul. Maximum 60 sec.</string>
+    <string name="lyric_range_estimated">Aceste versuri nu au sincronizare, așa că rândurile sunt distribuite pe toată durata melodiei. Mută fragmentul până când cuvintele se potrivesc cu vocea.</string>
+    <plurals name="lyric_range_lines">
+        <item quantity="one">%d rând</item>
+        <item quantity="few">%d rânduri</item>
+        <item quantity="other">%d de rânduri</item>
+    </plurals>
+    <string name="lyric_make_video">Creează videoclip</string>
+    <string name="lyric_timing_hint">Cuvintele apar prea devreme sau prea târziu? Mută-le până se potrivesc cu melodia.</string>
+    <string name="lyric_timing_earlier">Mai devreme</string>
+    <string name="lyric_timing_later">Mai târziu</string>
+    <string name="lyric_timing_value">%1$s sec</string>
+    <string name="lyric_words_hint">Atinge un rând pentru a corecta un cuvânt.</string>
+    <string name="lyric_words_edit">Corectează acest rând</string>
+    <string name="lyric_words_original">Original</string>
+    <string name="lyric_video_personal">Doar pentru distribuire personală. Melodiile și versurile aparțin deținătorilor drepturilor; aplicațiile pot dezactiva sunetul sau revendica videoclipurile care conțin muzică.</string>
+    <string name="year_video_step_songs">Se preia melodia %1$d din %2$d</string>
+    <string name="year_video_step_mixing">Se mixează coloana sonoră</string>
+    <string name="year_video_step_minutes">Se calculează minutele de ascultare</string>
+    <string name="year_video_step_song">Se desenează #%1$d · %2$s</string>
+    <string name="year_video_step_five">Se pregătesc cele mai bune cinci melodii</string>
+    <string name="year_video_step_end">Se încheie anul tău</string>
+    <string name="year_video_step_finishing">Se finalizează videoclipul</string>
+    <string name="year_video_left">Mai sunt aproximativ %d sec</string>
+    <string-array name="year_video_verbs">
+        <item>Se învârte</item>
+        <item>Se mixează</item>
+        <item>Intră în ritm</item>
+        <item>Se acordează</item>
+        <item>Se adaugă straturi</item>
+        <item>Se potrivește ritmul</item>
+        <item>Se șlefuiește</item>
+        <item>Se remixează</item>
+        <item>Fredonează</item>
+        <item>Se pune discul</item>
+        <item>Se dă volumul mai tare</item>
+        <item>Se adaugă strălucire</item>
+    </string-array>
+    <string name="year_video_done">Videoclipul tău este gata</string>
+    <string name="year_video_share">Partajează</string>
+    <string name="year_video_save">Salvează în galerie</string>
+    <string name="year_video_saved">Salvat în Movies/Alya</string>
+    <string name="year_video_another">Încearcă un alt aspect</string>
+    <string name="year_video_failed">Videoclipul nu a putut fi creat. Verifică-ți conexiunea și încearcă din nou.</string>
+    <string name="year_video_some_silent">%d melodii nu au putut fi preluate, așa că părțile respective vor fi fără sunet.</string>
+    <string name="year_video_need_five">Ascultă cel puțin cinci melodii diferite anul acesta pentru a crea un videoclip.</string>
+    <string name="year_video_try_again">Încearcă din nou</string>
+    <string name="wrapped_share_card">Partajează acest card</string>
+    <string name="wrapped_share_card_failed">Acest card nu a putut fi partajat.</string>
+    <string name="yv_your_year">Al tău %1$d</string>
+    <string name="yv_name_year">%2$d al lui %1$s</string>
+    <string name="yv_in_music">în muzică.</string>
+    <string name="yv_minutes_label">Minute ascultate</string>
+    <plurals name="yv_days">
+        <item quantity="one">Asta înseamnă %1$d zi de muzică.</item>
+        <item quantity="few">Asta înseamnă %1$d zile de muzică.</item>
+        <item quantity="other">Asta înseamnă %1$d de zile de muzică.</item>
+    </plurals>
+    <plurals name="yv_hours">
+        <item quantity="one">Asta înseamnă %1$d oră de muzică.</item>
+        <item quantity="few">Asta înseamnă %1$d ore de muzică.</item>
+        <item quantity="other">Asta înseamnă %1$d de ore de muzică.</item>
+    </plurals>
+    <string name="yv_songs_played">melodii redate</string>
+    <string name="yv_artists">artiști</string>
+    <string name="yv_top_song">Melodia ta cea mai ascultată</string>
+    <plurals name="yv_plays">
+        <item quantity="one">%1$d redare anul acesta</item>
+        <item quantity="few">%1$d redări anul acesta</item>
+        <item quantity="other">%1$d de redări anul acesta</item>
+    </plurals>
+    <plurals name="yv_plays_short">
+        <item quantity="one">%1$d redare</item>
+        <item quantity="few">%1$d redări</item>
+        <item quantity="other">%1$d de redări</item>
+    </plurals>
+    <string name="yv_artist_of_year">Artistul anului</string>
+    <string name="yv_artist_of_year_line">%1$s a fost artistul anului pentru tine</string>
+    <string name="yv_folio">ALYA — UN AN ÎN MUZICĂ</string>
+    <string name="yv_numbers">CIFRELE</string>
+    <string name="yv_contents">CUPRINS</string>
+    <string name="yv_number">NR. %1$s</string>
+    <string name="yv_in_this_issue">În acest număr</string>
+    <string name="yv_issue_for">Cinci melodii, un an.</string>
+    <plurals name="yv_no_lyrics">
+        <item quantity="one">Nu există versuri sincronizate pentru această melodie. Totuși, a fost redată de %1$d ori.</item>
+        <item quantity="few">Nu există versuri sincronizate pentru această melodie. Totuși, a fost redată de %1$d ori.</item>
+        <item quantity="other">Nu există versuri sincronizate pentru această melodie. Totuși, a fost redată de %1$d de ori.</item>
+    </plurals>
+    <string name="yv_recap">%1$s minute · %2$s melodii · %3$s artiști</string>
+    <string name="remove_from_playlist_failed">Melodia nu a putut fi eliminată din playlist. Verifică-ți conexiunea și încearcă din nou.</string>
 </resources>
