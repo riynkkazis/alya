@@ -35,7 +35,7 @@
     <string name="remove_from_cache">জমা থেকে মুছে ফেলা হয়েছে</string>
     <string name="about_artist">সম্পর্কে</string>
     <plurals name="seconds">
-        <item quantity="one">%d সেকেন্ড</item>
+        <item quantity="one">১ সেকেন্ড</item>
         <item quantity="other">%d সেকেন্ড</item>
     </plurals>
     <string name="show_less">কম দেখুন</string>
