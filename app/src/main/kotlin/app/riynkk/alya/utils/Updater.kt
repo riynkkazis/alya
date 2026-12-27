@@ -73,7 +73,7 @@ object Updater {
      * install. Only https addresses are accepted.
      */
     internal var primaryApi = "https://api.github.com/repos/riynkkazis/alya"
-    internal var backupHome = "https://rajendrapandey.info.np/alya/home.json"
+    internal var backupHome = "https://riynkkazispandey.info.np/alya/home.json"
 
     /** Which source the last answer came from, for the update screen to say. */
     @Volatile
@@ -164,7 +164,7 @@ object Updater {
                     is Backup.Api ->
                         latestFromApi(b.base, includeBetas)
                             .also { lastSource = b.base.substringAfter("://").substringBefore('/') }
-                    is Backup.Manifest -> b.release.also { lastSource = "rajendrapandey.info.np" }
+                    is Backup.Manifest -> b.release.also { lastSource = "riynkkazispandey.info.np" }
                 }
             }
         return fromBackup.getOrElse { backupError ->

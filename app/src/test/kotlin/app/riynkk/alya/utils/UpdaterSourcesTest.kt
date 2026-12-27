@@ -57,7 +57,7 @@ class UpdaterSourcesTest {
     fun tearDown() {
         Updater.client = HttpClient()
         Updater.primaryApi = "https://api.github.com/repos/riynkkazis/alya"
-        Updater.backupHome = "https://rajendrapandey.info.np/alya/home.json"
+        Updater.backupHome = "https://riynkkazispandey.info.np/alya/home.json"
     }
 
     @Test
@@ -97,7 +97,7 @@ class UpdaterSourcesTest {
         ))
         val r = Updater.latestFromAnySource(includeBetas = false)
         assertEquals("9.17.0", r.versionName)
-        assertEquals("rajendrapandey.info.np", Updater.lastSource)
+        assertEquals("riynkkazispandey.info.np", Updater.lastSource)
         // The F-Droid build is never offered by the in-app updater, from any source.
         assertEquals(2, r.assets.size)
         assertTrue(r.assets.any { it.variant == "gms" && it.downloadUrl.endsWith("gms-9.17.0.apk") })
