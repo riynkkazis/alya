@@ -101,7 +101,7 @@ import kotlin.random.Random
 
 /**
  * Wrapped's colours. Dark is black with white type, the way people who use dark mode want it; light is
- * near-white with near-black type. Amber is only an accent: the year, a stripe, a button, a ring.
+ * near-white with near-black type. Maroon is the fixed brand accent: the year, a stripe, a button, and a ring.
  */
 @Immutable
 data class WrappedPalette(
@@ -123,8 +123,8 @@ private val DarkWrapped =
         soft = Color.White.copy(alpha = 0.62f),
         faint = Color.White.copy(alpha = 0.08f),
         card = Color(0xFF141414),
-        accent = Color(0xFFFFA726),
-        onAccent = Color(0xFF1A0E00),
+        accent = Color(0xFFB34A5F),
+        onAccent = Color.White,
     )
 
 private val LightWrapped =
@@ -135,7 +135,7 @@ private val LightWrapped =
         soft = Color(0xFF121212).copy(alpha = 0.62f),
         faint = Color.Black.copy(alpha = 0.06f),
         card = Color(0xFFEFEFEF),
-        accent = Color(0xFFEF6C00),
+        accent = Color(0xFF800020),
         onAccent = Color.White,
     )
 
@@ -199,7 +199,7 @@ private class Particle(
 
 /**
  * Small rym flames and music notes floating up, tilting as they go. Mostly in the text colour at a
- * whisper, a few in amber. One clock drives them all and they are read only while drawing.
+ * whisper, a few in maroon. One clock drives them all and they are read only while drawing.
  */
 @Composable
 fun MusicParticles(count: Int = 14) {
@@ -469,7 +469,7 @@ fun ScoreNumber(
 
 /**
  * Artwork with a quiet tile underneath, so a missing or failed picture still looks deliberate. No
- * ring on small pictures; [ring] draws a thin amber one on the big ones.
+ * ring on small pictures; [ring] draws a thin maroon one on the big ones.
  */
 @Composable
 fun WrappedArt(
@@ -508,7 +508,7 @@ fun WrappedArt(
     }
 }
 
-/** Thin amber rings breathing out from behind a circle, like sound leaving a speaker. */
+/** Thin maroon rings breathing out from behind a circle, like sound leaving a speaker. */
 private fun Modifier.soundRings(
     t: () -> Float,
     accent: Color,
@@ -759,7 +759,7 @@ fun WrappedColumn(content: @Composable ColumnScope.() -> Unit) {
 }
 
 /**
- * The flame logo, alive: it springs in with a twist, then beats like a kick drum while thin amber
+ * The flame logo, alive: it springs in with a twist, then beats like a kick drum while thin maroon
  * sound rings leave it. No glow behind it.
  */
 @Composable
@@ -839,7 +839,7 @@ fun SwipeHint(modifier: Modifier = Modifier) {
 
 /**
  * The cover of the year's playlist, drawn here rather than shipped as a picture: black, faint rings,
- * the amber glyph, ALYA / WRAPPED and the year in amber.
+ * the maroon glyph, ALYA / WRAPPED and the year in maroon.
  */
 object WrappedCover {
     fun render(
@@ -850,7 +850,7 @@ object WrappedCover {
         val bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
         val canvas = android.graphics.Canvas(bitmap)
         val s = size.toFloat()
-        val amber = 0xFFFFA726.toInt()
+        val maroon = 0xFFB34A5F.toInt()
 
         canvas.drawColor(0xFF0B0B0B.toInt())
 
@@ -865,12 +865,12 @@ object WrappedCover {
             ring.alpha = (a * 255).toInt()
             canvas.drawCircle(cx, cy, s * r, ring)
         }
-        val dot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = amber }
+        val dot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = maroon }
         canvas.drawCircle(cx - s * 0.25f * 0.71f, cy + s * 0.25f * 0.71f, s * 0.018f, dot)
 
         BitmapFactory.decodeResource(context.resources, R.drawable.small_icon)?.let { glyph ->
             val p = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG).apply {
-                colorFilter = PorterDuffColorFilter(amber, PorterDuff.Mode.SRC_IN)
+                colorFilter = PorterDuffColorFilter(maroon, PorterDuff.Mode.SRC_IN)
             }
             val g = s * 0.11f
             canvas.drawBitmap(glyph, null, RectF(s * 0.07f, s * 0.07f, s * 0.07f + g, s * 0.07f + g), p)
@@ -894,7 +894,7 @@ object WrappedCover {
         canvas.drawText("WRAPPED", s * 0.065f, s * 0.70f, word)
 
         val yearPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = amber
+            color = maroon
             typeface = android.graphics.Typeface.create("sans-serif-condensed", android.graphics.Typeface.BOLD_ITALIC)
             textSize = s * 0.30f
         }

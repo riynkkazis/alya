@@ -933,16 +933,16 @@
     <string name="custom_color">Warna kustom</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="developer_heading">Kenali pengembangnya</string>
-    <string name="developer_role">Membuat Alya dari Kathmandu</string>
-    <string name="developer_role_short">Pengembang, Kathmandu</string>
+    <string name="developer_heading">Tentang pengembang</string>
+    <string name="developer_role">Pengembang independen</string>
+    <string name="developer_role_short">Pengembang</string>
     <string name="developer_star">Bintang</string>
     <string name="update_check_idle">Ketuk untuk memeriksa</string>
     <string name="update_check_running">Memeriksa…</string>
     <string name="update_check_latest">Anda memakai versi terbaru</string>
     <string name="update_check_available">%1$s sudah tersedia. Ketuk untuk mendapatkannya</string>
     <string name="update_check_failed">Gagal memeriksa. Ketuk untuk mencoba lagi</string>
-    <string name="developer_bio">Saya membuat Alya sendiri, secara terbuka. Awalnya karena saya ingin pemutar musik yang tampilannya seperti yang saya bayangkan, dan orang-orang terus meminta salinannya. Isi tiap versi kebanyakan berasal dari hal yang orang laporkan rusak atau kurang.</string>
+    <string name="developer_bio">Saya membangun Alya sendiri secara terbuka. Proyek ini berawal dari keinginan membuat pemutar musik dengan tampilan dan pengalaman seperti yang saya bayangkan. Masukan pengguna ikut membentuk setiap pembaruan, terutama hal-hal yang perlu diperbaiki atau dilengkapi.</string>
     <string name="developer_website">Situs web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Aplikasi saya lainnya</string>
@@ -1019,8 +1019,8 @@
     <string name="downloads">Unduhan</string>
     <string name="no_recently_played">Belum ada lagu yang baru diputar.</string>
     <string name="no_recommendations">Belum ada rekomendasi.</string>
-    <string name="about_developer_role">Pengembang</string>
-    <string name="about_me_body">Saya Riyank Azis, pengembang aplikasi independen dari Nepal yang senang mengubah ide menjadi pengalaman sehari-hari yang rapi. Alya adalah versi saya tentang streaming musik — cepat, indah, dan personal — dibuat dari awal dengan Kotlin dan Jetpack Compose. Saya peduli pada detail kecil yang membuat aplikasi terasa mudah, dan saya terus mengutak-atiknya agar makin baik. Terima kasih sudah ada di sini dan membiarkan karya saya menjadi bagian dari hari Anda.</string>
+    <string name="about_developer_role">Pengembang independen</string>
+    <string name="about_me_body">Saya Riyank Azis, pengembang independen yang merancang, membangun, dan merawat Alya dengan Kotlin dan Jetpack Compose. Fokus saya adalah pengalaman mendengarkan musik yang nyaman, andal, dan personal. Saya terus menyempurnakan aplikasi ini melalui masukan dan kebutuhan pengguna.</string>
     <string name="buy_me_a_coffee">Traktir saya kopi</string>
     <string name="coffee_dialog_subtitle">Pindai kode untuk mendukung Alya</string>
     <string name="made_with_love">Dibuat dengan ❤️ oleh Riyank Azis</string>
@@ -1544,7 +1544,7 @@
     <string name="report_problem_copied">Laporan disalin. Tempel di pesan Anda, tidak perlu yang lain.</string>
     <string name="report_problem_paste_in_issue">Laporan disalin. Tempel di kotak deskripsi.</string>
     <string name="whats_new_any_lyrics_title">Video dari <annotation type="accent">lirik apa pun</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Lirik tanpa waktu, seperti sebagian besar lagu Nepal dan Hindi, kini juga bisa jadi video. Geser bagiannya sampai kata-katanya pas dengan nyanyiannya.</string>
+    <string name="whats_new_any_lyrics_desc">Lirik yang belum memiliki penanda waktu juga bisa dijadikan video. Geser bagian lirik sampai kata-katanya selaras dengan nyanyian.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> tinggal satu ketukan</string>
     <string name="whats_new_wrapped_button_desc">Tombol Wrapped di kartu sapaan membuka tahun Anda, dan menutup kartu Wrapped kini meminta konfirmasi dulu.</string>
     <string name="whats_new_report_language_title">Laporkan masalah <annotation type="accent">dalam bahasa Anda</annotation></string>

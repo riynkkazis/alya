@@ -342,8 +342,8 @@
     <string name="fewer_genres">Fewer genres</string>
     <string name="developer_heading">Know about the developer</string>
     <string name="developer_name" translatable="false">Riyank Azis</string>
-    <string name="developer_role">Builds Alya, from Kathmandu</string>
-    <string name="developer_role_short">Developer, Kathmandu</string>
+    <string name="developer_role">Independent developer</string>
+    <string name="developer_role_short">Developer</string>
     <string name="developer_star">Star</string>
     <string name="update_check_idle">Tap to check</string>
     <string name="update_check_running">Checking\u2026</string>
@@ -1633,7 +1633,7 @@
     <string name="whats_new_preview_popup" translatable="false">Show the popup (debug builds only)</string>
 
     <string name="whats_new_any_lyrics_title">A video from <annotation type="accent">any lyrics</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Lyrics without timing, like most Nepali and Hindi songs, can become a video too. Move the part until the words match the singing.</string>
+    <string name="whats_new_any_lyrics_desc">Lyrics without timestamps can still become a video. Adjust the segment until the words line up with the singing.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> is one tap away</string>
     <string name="whats_new_wrapped_button_desc">The Wrapped button on the greeting card opens your year, and closing the Wrapped card now asks first.</string>
     <string name="whats_new_report_language_title">Report a problem <annotation type="accent">in your language</annotation></string>

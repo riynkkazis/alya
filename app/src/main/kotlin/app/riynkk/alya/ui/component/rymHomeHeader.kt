@@ -308,7 +308,7 @@ fun rymHomeHeader(
                 ) {
                     Text(
                         text = label,
-                        color = Color(0xFF1A0E00),
+                        color = Color.White,
                         fontSize = 13.sp,
                         lineHeight = 13.sp,
                         fontWeight = FontWeight.ExtraBold,

@@ -27,11 +27,11 @@ import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
 import com.materialkolor.score.Score
 
-val DefaultThemeColor = Color(0xFFED5564)
+val DefaultThemeColor = Color(0xFF800020)
 
-// Alya brand colors (amber -> deep orange gradient)
-val rymThemeColor = Color(0xFFFFA726)
-val rymGradientEnd = Color(0xFFFF7043)
+// Fixed Alya brand accents. User-selected theme palettes remain independent.
+val rymThemeColor = Color(0xFF800020)
+val rymGradientEnd = Color(0xFFB34A5F)
 
 /**
  * Cards and sheets in pure-black dark.
@@ -120,8 +120,8 @@ fun Bitmap.extractGradientColors(): List<Color> {
 /**
  * The pure-black dark scheme, matched to the iPhone build.
  *
- * Material generates every surface tone from the seed colour, so with an amber
- * seed a "black" theme still drew its cards in a warm brown-grey, and album-art
+ * Material generates every surface tone from the seed colour, so with a saturated
+ * seed a "black" theme can still draw its cards in a tinted grey, and album-art
  * theming moved them about as the artwork changed. Blacking out `surface` and
  * `background` alone left every container role behind, which is most of what a
  * settings page is made of.
