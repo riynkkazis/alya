@@ -27,15 +27,21 @@ import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
 import com.materialkolor.score.Score
 
-// Match Blazify: Amber is the default selected palette; DefaultThemeColor is
-// reserved as the sentinel for the optional Android system Dynamic Color palette.
+// Alya's default brand palette. DefaultThemeColor remains the sentinel for
+// the optional Android system Dynamic Color palette; it is not the brand color.
 val DefaultThemeColor = Color(0xFFED5564)
-val BlazeThemeColor = Color(0xFFFFA726)
-val BlazeGradientEnd = Color(0xFFFF7043)
+val AlyaThemeColor = Color(0xFF800020)
+val AlyaGradientEnd = Color(0xFFA52A45)
 
-// Compatibility aliases for any existing Alya call sites.
-val rymThemeColor = BlazeThemeColor
-val rymGradientEnd = BlazeGradientEnd
+// Used once to migrate the previously saved Amber default without changing
+// Dynamic Color or custom palettes selected by the user.
+internal val PreviousDefaultThemeColor = Color(0xFFFFA726)
+
+// Compatibility aliases for existing Alya call sites.
+val BlazeThemeColor = AlyaThemeColor
+val BlazeGradientEnd = AlyaGradientEnd
+val rymThemeColor = AlyaThemeColor
+val rymGradientEnd = AlyaGradientEnd
 
 /** Cards and sheets in pure-black dark. */
 val BlazeBlackSurface = Color(0xFF141414)
@@ -51,7 +57,7 @@ val rymBlackSurfaceHigh = BlazeBlackSurfaceHigh
 fun AlyaTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     pureBlack: Boolean = false,
-    themeColor: Color = DefaultThemeColor,
+    themeColor: Color = AlyaThemeColor,
     content: @Composable () -> Unit,
 ) {
     val context = LocalContext.current
