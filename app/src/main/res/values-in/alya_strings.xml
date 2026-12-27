@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <plurals name="n_time">
+        <item quantity="one">%d kali</item>
         <item quantity="other">%d kali</item>
     </plurals>
     <string name="similar_content">Konten serupa</string>
@@ -270,6 +271,7 @@
     <string name="shuffle_playlist_first_desc">Saat mengacak, putar semua lagu dari playlist atau album saat ini sebelum beralih ke konten serupa</string>
     <string name="wavy">Bergelombang</string>
     <plurals name="profiles_count">
+        <item quantity="one">%d profil</item>
         <item quantity="other">%d profil</item>
     </plurals>
     <string name="equalizer_header">Ekualiser</string>
@@ -277,6 +279,7 @@
     <string name="import_profile">Impor profil</string>
     <string name="eq_disabled">Dinonaktifkan</string>
     <plurals name="band_count">
+        <item quantity="one">%d pita frekuensi</item>
         <item quantity="other">%d pita frekuensi</item>
     </plurals>
     <string name="delete_profile_desc">Hapus profil</string>
@@ -653,6 +656,7 @@
     <string name="remove_episode_from_saved">Hapus dari tersimpan</string>
     <string name="subscribe_to_podcast">Simpan podcast ke perpustakaan</string>
     <plurals name="n_episode">
+        <item quantity="one">%d episode</item>
         <item quantity="other">%d episode</item>
     </plurals>
     <string name="filter_episodes">Episode</string>
@@ -663,6 +667,7 @@
     <string name="no_subscribed_channels">Tidak ada saluran yang diikuti</string>
     <string name="no_downloaded_episodes">Tidak ada episode yang diunduh</string>
     <plurals name="n_channel">
+        <item quantity="one">%d saluran</item>
         <item quantity="other">%d saluran</item>
     </plurals>
     <string name="restore_confirm_title">Pulihkan cadangan?</string>
@@ -734,6 +739,7 @@
     <string name="alarm_select_playlist">Pilih daftar putar</string>
     <string name="alarm_no_playlists">Daftar putar tidak di temukan</string>
     <plurals name="alarm_playlist_song_count">
+        <item quantity="one">%d lagu</item>
         <item quantity="other">%d lagu</item>
     </plurals>
     <string name="alarm_selected">Dipilih</string>
@@ -1075,6 +1081,7 @@
     <string name="local_music_no_limit">Tanpa batas</string>
     <string name="local_music_seconds">%1$d detik</string>
     <plurals name="local_music_minutes">
+        <item quantity="one">%1$d menit</item>
         <item quantity="other">%1$d menit</item>
     </plurals>
     <string name="local_music_kb">%1$d KB</string>
@@ -1173,6 +1180,7 @@
     <string name="show_cached_playlist_desc">Tampilkan playlist otomatis Dalam cache di pustaka Anda</string>
     <string name="show_uploaded_playlist_desc">Tampilkan lagu yang Anda unggah di pustaka Anda</string>
     <plurals name="local_music_folders_some">
+        <item quantity="one">%1$d folder</item>
         <item quantity="other">%1$d folder</item>
     </plurals>
     <string name="local_music_cannot_play">File ini tidak dapat diputar. Formatnya mungkin tidak didukung.</string>
@@ -1198,6 +1206,7 @@
     <string name="repeat_times_choose">Berapa kali lagi?</string>
     <string name="repeat_times_stop">Berhenti mengulang</string>
     <plurals name="repeat_times_count">
+        <item quantity="one">%1$d kali</item>
         <item quantity="other">%1$d kali</item>
     </plurals>
     <string name="listenbrainz_scrobbling">Kirim riwayat dengar saya ke ListenBrainz</string>
@@ -1286,6 +1295,7 @@
     <string name="video_on_mobile_switch_desc">Di pemutar Sampul Video. Video memakai data jauh lebih banyak daripada sampul</string>
     <string name="local_music_reason">Alasan: %1$s</string>
     <plurals name="shared_playlist_body">
+        <item quantity="one">%1$s, satu lagu, dibagikan kepada Anda.</item>
         <item quantity="other">%1$s, %2$d lagu, dibagikan kepada Anda.</item>
     </plurals>
     <string name="sync_lyrics_title">Sinkronkan lirik</string>
@@ -1329,6 +1339,7 @@
     <string name="update_card_title">Pembaruan tersedia</string>
     <string name="update_card_text">Alya %1$s siap diunduh</string>
     <plurals name="accounts_more_saved">
+        <item quantity="one">%1$d akun lagi di ponsel ini</item>
         <item quantity="other">%1$d akun lagi di ponsel ini</item>
     </plurals>
     <string name="mini_player_buttons">Tombol</string>
@@ -1578,6 +1589,7 @@
     <string name="artist_share_making">Membuat gambar…</string>
     <string name="artist_top_already_saved">Lagu teratas sudah tersimpan</string>
     <plurals name="artist_downloading_songs">
+        <item quantity="one">Mengunduh %1$d lagu</item>
         <item quantity="other">Mengunduh %1$d lagu</item>
     </plurals>
     <!-- Connection page: proxy, Secure DNS and a connection test -->
