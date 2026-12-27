@@ -1618,4 +1618,211 @@
     <string name="secure_dns">নিরাপদ DNS</string>
     <string name="secure_dns_desc">এনক্রিপ্ট করা লিংকে ঠিকানা খোঁজে, তাই খোঁজ আটকানো নেটওয়ার্ক আপনার গান থামাতে পারবে না</string>
     <string name="secure_dns_off">বন্ধ</string>
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">অডিও ফোকাস উপেক্ষা করুন</string>
+    <string name="ignore_audio_focus_description">ভয়েস কল (যেমন Snapchat বা Discord) বা অন্য অ্যাপ ব্যবহারের সময় বিরতি না দিয়ে বা ভলিউম না কমিয়ে গান চালিয়ে যান।</string>
+    <string name="wrapped_card_minutes">%1$s মিনিট</string>
+    <string name="wrapped_card_top_artist">শীর্ষে: %1$s</string>
+    <string name="wrapped_card_video">ভিডিও</string>
+    <string name="wrapped_card_hide">এই বছরের Wrapped লুকান</string>
+    <string name="wrapped_hide_confirm_title">এই বছরের Wrapped লুকাবেন?</string>
+    <string name="wrapped_hide_confirm_body">Wrapped কার্ডটি আগামী ডিসেম্বর পর্যন্ত Home থেকে সরিয়ে রাখা হবে। সেটিংস › কনটেন্ট › Wrapped কার্ড দেখান থেকে আবার চালু করতে পারবেন।</string>
+    <string name="wrapped_hide_confirm_yes">লুকান</string>
+    <string name="developer_footer">Riyank Azis-এর তৈরি</string>
+    <string name="spatial_sound_hint_off">গানটি যেভাবে তৈরি করা হয়েছে সেভাবেই সাধারণ স্টেরিও</string>
+    <string name="spatial_sound_hint_surround">আপনার চারপাশে স্পিকার, আর গানের পরিবেশ আপনার পেছনে</string>
+    <string name="spatial_sound_hint_orbit">গানটি ধীরে ধীরে আপনার মাথার চারপাশে ঘোরে</string>
+    <string name="spatial_sound_headphones">হেডফোনে শুনলে ভালো</string>
+    <string name="whats_new_preview_popup">পপআপ দেখান (শুধু ডিবাগ বিল্ডে)</string>
+    <string name="year_video_make">আমার বছরের ভিডিও তৈরি করুন</string>
+    <string name="wrapped_share_video">আপনার বছরের ভিডিও শেয়ার করুন</string>
+    <string name="year_video_title">ভিডিওতে আপনার বছর</string>
+    <string name="year_video_ready">প্রস্তুত</string>
+    <string name="year_video_intro">আপনার সবচেয়ে বেশি শোনা পাঁচটি গানের আসল শব্দ ও লিরিক্সসহ ৩০ সেকেন্ডের ভিডিও। একটি লুক বেছে নিন।</string>
+    <string name="year_video_theme_vinyl">ভিনাইল</string>
+    <string name="year_video_theme_neon">নিয়ন</string>
+    <string name="year_video_theme_paper">কাগজ</string>
+    <string name="year_video_create">ভিডিও তৈরি করুন</string>
+    <string name="year_video_getting_ready">আপনার গান প্রস্তুত করা হচ্ছে…</string>
+    <string name="year_video_fetching">গান আনা হচ্ছে</string>
+    <string name="year_video_drawing">আপনার ভিডিও তৈরি হচ্ছে</string>
+    <string name="year_video_keep_open">শেষ না হওয়া পর্যন্ত Alya খোলা রাখুন।</string>
+    <string name="lyric_video_share">ভিডিও হিসেবে শেয়ার করুন</string>
+    <string name="lyric_video_title">ভিডিও আকারে লিরিক্স</string>
+    <string name="lyric_video_eyebrow">লিরিক্স</string>
+    <string name="lyric_video_meta">%1$s · %2$d সেকেন্ড</string>
+    <string name="lyric_video_look_cover">কভার</string>
+    <string name="lyric_video_look_poster">পোস্টার</string>
+    <string name="lyric_video_sound">ভিডিওতে গান</string>
+    <string name="lyric_video_sound_on">WhatsApp Status এবং অন্য যেকোনো জায়গায় শেয়ার করার জন্য প্রস্তুত।</string>
+    <string name="lyric_video_sound_off">ভিডিওটি গানের পাতার সঙ্গে যুক্ত করতে TikTok বা Instagram-এ নিজে গান যোগ করুন।</string>
+    <string name="lyric_video_start_at">যে অ্যাপে পোস্ট করবেন সেখানে গান যোগ করুন এবং %s থেকে শুরু করুন।</string>
+    <string name="lyric_video_step_song">গান আনা হচ্ছে</string>
+    <string name="lyric_video_step_line">%2$dটির মধ্যে %1$d নম্বর লাইন তৈরি হচ্ছে</string>
+    <string name="lyric_video_no_timing">এই লিরিক্সে সময়ের তথ্য নেই, তাই ভিডিও এটি অনুসরণ করতে পারবে না। লিরিক্স মেনুতে অন্য উৎসের লিরিক্স চেষ্টা করুন।</string>
+    <string name="lyric_video_look_custom">আপনার স্টাইল</string>
+    <string name="lyric_video_look_photos">ছবি</string>
+    <string name="lyric_photos_even_hint">সর্বোচ্চ %dটি ছবি যোগ করুন। প্রতিটি ছবি ভিডিওতে সমান সময় থাকবে, আর ওপরে শুধু শব্দগুলো দেখা যাবে।</string>
+    <string name="lyric_video_text_style">টেক্সট অ্যানিমেশন</string>
+    <string name="lyric_video_photos">আপনার ছবি</string>
+    <string name="lyric_video_photos_hint">সর্বোচ্চ %dটি ছবি যোগ করুন। গানটির বিটের সঙ্গে ছবিগুলো বদলাবে।</string>
+    <string name="lyric_video_photos_add">ছবি যোগ করুন</string>
+    <string name="lyric_video_photo_remove">ছবি সরান</string>
+    <string name="lyric_video_text_hint">শব্দ সরাতে টেনে নিন। আকার বদলাতে পিঞ্চ করুন অথবা A− ও A+ ব্যবহার করুন।</string>
+    <string name="lyric_video_smaller">ছোট শব্দ</string>
+    <string name="lyric_video_bigger">বড় শব্দ</string>
+    <string name="lyric_video_reset">রিসেট</string>
+    <string name="lyric_style_karaoke">কারাওকে</string>
+    <string name="lyric_style_pop">পপ</string>
+    <string name="lyric_style_typewriter">টাইপরাইটার</string>
+    <string name="lyric_style_blur">ফোকাস</string>
+    <string name="lyric_style_rise">উঠে আসা</string>
+    <string name="lyric_style_neon">নিয়ন</string>
+    <string name="lyric_style_one_word">একটি শব্দ</string>
+    <string name="lyric_tool_animation">অ্যানিমেশন</string>
+    <string name="lyric_tool_font">ফন্ট</string>
+    <string name="lyric_tool_colour">রং</string>
+    <string name="lyric_tool_effect">ইফেক্ট</string>
+    <string name="lyric_tool_photos">ছবি</string>
+    <string name="lyric_tool_shape">আকার</string>
+    <string name="lyric_tool_length">দৈর্ঘ্য</string>
+    <string name="lyric_tool_timing">সময়</string>
+    <string name="lyric_tool_words">শব্দ</string>
+    <string name="lyric_tool_look">লুক</string>
+    <string name="lyric_video_text_tap">শব্দ সরাতে বা আকার বদলাতে সেগুলোতে ট্যাপ করুন</string>
+    <string name="lyric_tool_text">টেক্সট</string>
+    <string name="lyric_tool_fix">লিরিক্স</string>
+    <string name="lyric_tool_sound">সাউন্ড</string>
+    <string name="lyric_tool_size">আকার</string>
+    <string name="lyric_tool_close">টুল বন্ধ করুন</string>
+    <string name="lyric_speed">গতি</string>
+    <string name="lyric_speed_slow">ধীর</string>
+    <string name="lyric_speed_normal">স্বাভাবিক</string>
+    <string name="lyric_speed_fast">দ্রুত</string>
+    <string name="lyric_font_auto">স্বয়ংক্রিয়</string>
+    <string name="lyric_font_hint">স্বয়ংক্রিয় বিকল্পটি অ্যানিমেশনের নিজস্ব ফন্ট ব্যবহার করে।</string>
+    <string name="lyric_colour_words">শব্দ</string>
+    <string name="lyric_colour_highlight">হাইলাইট</string>
+    <string name="lyric_colour_auto">গান থেকে</string>
+    <string name="lyric_effect_none">কিছুই নয়</string>
+    <string name="lyric_effect_outline">আউটলাইন</string>
+    <string name="lyric_effect_box">বক্স</string>
+    <string name="lyric_effect_shadow">ছায়া</string>
+    <string name="lyric_effect_glow">আভা</string>
+    <string name="lyric_effect_hint">জটিল ছবির ওপর শব্দগুলো সহজে পড়তে সাহায্য করে।</string>
+    <string name="lyric_filter">ফিল্টার</string>
+    <string name="lyric_filter_none">আসল</string>
+    <string name="lyric_filter_warm">উষ্ণ</string>
+    <string name="lyric_filter_cool">শীতল</string>
+    <string name="lyric_filter_mono">সাদা-কালো</string>
+    <string name="lyric_filter_faded">ফিকে</string>
+    <string name="lyric_filter_vivid">উজ্জ্বল</string>
+    <string name="lyric_vignette">গাঢ় প্রান্ত</string>
+    <string name="lyric_grain">ফিল্ম গ্রেইন</string>
+    <string name="lyric_photos_order">ক্রম বদলাতে একটি ছবি চেপে ধরে টেনে নিন।</string>
+    <string name="lyric_shape_tall">লম্বা উল্লম্ব</string>
+    <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
+    <string name="lyric_shape_portrait">ফিড</string>
+    <string name="lyric_shape_portrait_for">Instagram ও Facebook পোস্ট</string>
+    <string name="lyric_shape_square">বর্গাকার</string>
+    <string name="lyric_shape_square_for">যেকোনো ফিড</string>
+    <string name="lyric_length_picked">আপনার বেছে নেওয়া লাইন</string>
+    <string name="lyric_length_seconds">%d সেকেন্ড</string>
+    <string name="lyric_length_hint">লম্বা ভিডিও তৈরি হতে একটু বেশি সময় লাগে।</string>
+    <string name="lyric_length_custom">অংশ বেছে নিন</string>
+    <string name="lyric_range_start">শুরু</string>
+    <string name="lyric_range_end">শেষ</string>
+    <string name="lyric_range_earlier">%s ১ সেকেন্ড আগে</string>
+    <string name="lyric_range_later">%s ১ সেকেন্ড পরে</string>
+    <string name="lyric_range_listen">শুনুন</string>
+    <string name="lyric_range_stop">থামান</string>
+    <string name="lyric_range_no_words">এই অংশে কোনো শব্দ নেই। অংশটি লিরিক্সের ওপর নিয়ে যান।</string>
+    <string name="lyric_range_hint">পরিবর্তন করতে এক প্রান্ত টানুন, অথবা সরাতে মাঝখান টানুন। সর্বোচ্চ ৬০ সেকেন্ড।</string>
+    <string name="lyric_range_estimated">এই লিরিক্সে সময়ের তথ্য নেই, তাই লাইনগুলো পুরো গানজুড়ে ছড়িয়ে দেওয়া হয়েছে। শব্দগুলো গানের সঙ্গে মেলা পর্যন্ত অংশটি সরান।</string>
+    <plurals name="lyric_range_lines">
+        <item quantity="one">%dটি লাইন</item>
+        <item quantity="other">%dটি লাইন</item>
+    </plurals>
+    <string name="lyric_make_video">ভিডিও তৈরি করুন</string>
+    <string name="lyric_timing_hint">শব্দগুলো কি খুব আগে বা পরে আসছে? গানের সঙ্গে মেলা পর্যন্ত সরান।</string>
+    <string name="lyric_timing_earlier">আগে</string>
+    <string name="lyric_timing_later">পরে</string>
+    <string name="lyric_timing_value">%1$s সেকেন্ড</string>
+    <string name="lyric_words_hint">একটি শব্দ ঠিক করতে লাইনে ট্যাপ করুন।</string>
+    <string name="lyric_words_edit">এই লাইন ঠিক করুন</string>
+    <string name="lyric_words_original">আসল</string>
+    <string name="lyric_video_personal">শুধু ব্যক্তিগতভাবে শেয়ার করার জন্য। গান ও লিরিক্সের অধিকার তাদের মালিকদের; অ্যাপগুলো মিউজিকসহ ভিডিও মিউট করতে বা দাবি জানাতে পারে।</string>
+    <string name="year_video_step_songs">%2$dটির মধ্যে %1$d নম্বর গান আনা হচ্ছে</string>
+    <string name="year_video_step_mixing">সাউন্ডট্র্যাক মিক্স করা হচ্ছে</string>
+    <string name="year_video_step_minutes">আপনার শোনার মিনিট গণনা হচ্ছে</string>
+    <string name="year_video_step_song">#%1$d · %2$s আঁকা হচ্ছে</string>
+    <string name="year_video_step_five">আপনার সেরা পাঁচটি গান সাজানো হচ্ছে</string>
+    <string name="year_video_step_end">আপনার বছরের সমাপ্তি টানা হচ্ছে</string>
+    <string name="year_video_step_finishing">ভিডিও শেষ করা হচ্ছে</string>
+    <string name="year_video_left">প্রায় %d সেকেন্ড বাকি</string>
+    <string-array name="year_video_verbs">
+        <item>ঘুরছে</item>
+        <item>মিক্স হচ্ছে</item>
+        <item>তালে মিলছে</item>
+        <item>সুর মেলাচ্ছে</item>
+        <item>স্তর যোগ হচ্ছে</item>
+        <item>বিট মিলছে</item>
+        <item>পরিমার্জন হচ্ছে</item>
+        <item>রিমিক্স হচ্ছে</item>
+        <item>গুনগুন করছে</item>
+        <item>রেকর্ড বসছে</item>
+        <item>ভলিউম বাড়ছে</item>
+        <item>ঝিলিক যোগ হচ্ছে</item>
+    </string-array>
+    <string name="year_video_done">আপনার ভিডিও প্রস্তুত</string>
+    <string name="year_video_share">শেয়ার</string>
+    <string name="year_video_save">গ্যালারিতে সংরক্ষণ করুন</string>
+    <string name="year_video_saved">Movies/Alya-তে সংরক্ষিত</string>
+    <string name="year_video_another">অন্য লুক চেষ্টা করুন</string>
+    <string name="year_video_failed">ভিডিও তৈরি করা যায়নি। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="year_video_some_silent">%dটি গান আনা যায়নি, তাই সেগুলোর অংশে শব্দ থাকবে না।</string>
+    <string name="year_video_need_five">ভিডিও তৈরি করতে এই বছর অন্তত পাঁচটি আলাদা গান শুনুন।</string>
+    <string name="year_video_try_again">আবার চেষ্টা করুন</string>
+    <string name="wrapped_share_card">এই কার্ড শেয়ার করুন</string>
+    <string name="wrapped_share_card_failed">এই কার্ড শেয়ার করা যায়নি।</string>
+    <string name="yv_your_year">আপনার %1$d</string>
+    <string name="yv_name_year">%1$s-এর %2$d</string>
+    <string name="yv_in_music">সংগীতে।</string>
+    <string name="yv_minutes_label">শোনার মিনিট</string>
+    <plurals name="yv_days">
+        <item quantity="one">এটি %1$d দিনের সংগীত।</item>
+        <item quantity="other">এটি %1$d দিনের সংগীত।</item>
+    </plurals>
+    <plurals name="yv_hours">
+        <item quantity="one">এটি %1$d ঘণ্টার সংগীত।</item>
+        <item quantity="other">এটি %1$d ঘণ্টার সংগীত।</item>
+    </plurals>
+    <string name="yv_songs_played">চালানো গান</string>
+    <string name="yv_artists">শিল্পী</string>
+    <string name="yv_top_song">আপনার সবচেয়ে বেশি শোনা গান</string>
+    <plurals name="yv_plays">
+        <item quantity="one">এই বছর %1$d বার চালানো হয়েছে</item>
+        <item quantity="other">এই বছর %1$d বার চালানো হয়েছে</item>
+    </plurals>
+    <plurals name="yv_plays_short">
+        <item quantity="one">%1$d বার চালানো হয়েছে</item>
+        <item quantity="other">%1$d বার চালানো হয়েছে</item>
+    </plurals>
+    <string name="yv_artist_of_year">বছরের সেরা শিল্পী</string>
+    <string name="yv_artist_of_year_line">%1$s ছিল আপনার বছরের সেরা শিল্পী</string>
+    <string name="yv_folio">ALYA — সংগীতে একটি বছর</string>
+    <string name="yv_numbers">সংখ্যা</string>
+    <string name="yv_contents">সূচিপত্র</string>
+    <string name="yv_number">নং %1$s</string>
+    <string name="yv_in_this_issue">এই সংখ্যায়</string>
+    <string name="yv_issue_for">পাঁচটি গান, একটি বছর।</string>
+    <plurals name="yv_no_lyrics">
+        <item quantity="one">এই গানের সিঙ্ক করা লিরিক্স নেই। তবুও এটি %1$d বার চালানো হয়েছে।</item>
+        <item quantity="other">এই গানের সিঙ্ক করা লিরিক্স নেই। তবুও এটি %1$d বার চালানো হয়েছে।</item>
+    </plurals>
+    <string name="yv_recap">%1$s মিনিট · %2$sটি গান · %3$s জন শিল্পী</string>
+    <string name="remove_from_playlist_failed">প্লেলিস্ট থেকে গান সরানো যায়নি। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
 </resources>
