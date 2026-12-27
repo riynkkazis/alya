@@ -1,4 +1,3 @@
-```kotlin
 /**
  * Alya Project (C) 2026
  * Licensed under GPL-3.0 | See NOTICE for contributors
@@ -33,4 +32,3 @@ internal object rymLogoShapes {
         "L810.5 803.4 L833.3 800.3 L838.8 795.5 L842.0 785.3 L842.0 717.6 L838.1 709.7 L819.9 703.4 " +
         "L731.7 703.4 L719.1 698.7 L712.8 692.4 L604.1 428.5 L598.6 419.9 Z"
 }
-```
