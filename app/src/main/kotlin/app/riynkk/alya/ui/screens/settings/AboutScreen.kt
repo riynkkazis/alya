@@ -272,7 +272,7 @@ fun AboutScreen(
 
         // ---- Footer ----
         Text(
-            text = stringResource(R.string.made_with_love),
+            text = stringResource(R.string.developer_footer),
             style = MaterialTheme.typography.labelLarge,
             fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
