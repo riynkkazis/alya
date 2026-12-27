@@ -1618,4 +1618,211 @@
     <string name="secure_dns">Biztonságos DNS</string>
     <string name="secure_dns_desc">Titkosított kapcsolaton keresi a címeket, így a lekérdezéseket tiltó hálózat sem állítja le a zenédet</string>
     <string name="secure_dns_off">Ki</string>
+    <string name="developer_name">Riyank Azis</string>
+    <string name="developer_website_url">https://riynkkazis.github.io/alya/</string>
+    <string name="developer_github_url">https://github.com/riynkkazis</string>
+    <string name="alya_repo_url">https://github.com/riynkkazis/alya</string>
+    <string name="ignore_audio_focus">Hangfókusz figyelmen kívül hagyása</string>
+    <string name="ignore_audio_focus_description">Zenelejátszás folytatása szüneteltetés és halkítás nélkül hanghívás (például Snapchat vagy Discord) vagy más alkalmazások használata közben.</string>
+    <string name="wrapped_card_minutes">%1$s perc</string>
+    <string name="wrapped_card_top_artist">Az élen: %1$s</string>
+    <string name="wrapped_card_video">Videó</string>
+    <string name="wrapped_card_hide">Az idei Wrapped elrejtése</string>
+    <string name="wrapped_hide_confirm_title">Elrejted az idei Wrappedet?</string>
+    <string name="wrapped_hide_confirm_body">A Wrapped-kártya jövő decemberig eltűnik a Kezdőlapról. A Beállítások › Tartalom › Wrapped-kártya megjelenítése részen visszakapcsolhatod.</string>
+    <string name="wrapped_hide_confirm_yes">Elrejtés</string>
+    <string name="developer_footer">Fejlesztette: Riyank Azis</string>
+    <string name="spatial_sound_hint_off">Normál sztereó, ahogyan a dal készült</string>
+    <string name="spatial_sound_hint_surround">A körülötted lévő hangszórók, a dal terével mögötted</string>
+    <string name="spatial_sound_hint_orbit">A dal lassan körbejárja a fejedet</string>
+    <string name="spatial_sound_headphones">Fejhallgatóval ajánlott</string>
+    <string name="whats_new_preview_popup">Előugró ablak megjelenítése (csak hibakeresési buildben)</string>
+    <string name="year_video_make">Az évem videójának elkészítése</string>
+    <string name="wrapped_share_video">Az évvideód megosztása</string>
+    <string name="year_video_title">Az éved videóban</string>
+    <string name="year_video_ready">Kész</string>
+    <string name="year_video_intro">30 másodperc az öt legtöbbet hallgatott dalodból, eredeti hanggal és dalszöveggel. Válassz megjelenést.</string>
+    <string name="year_video_theme_vinyl">Vinil</string>
+    <string name="year_video_theme_neon">Neon</string>
+    <string name="year_video_theme_paper">Papír</string>
+    <string name="year_video_create">Videó készítése</string>
+    <string name="year_video_getting_ready">A dalok előkészítése…</string>
+    <string name="year_video_fetching">Dalok lekérése</string>
+    <string name="year_video_drawing">A videód készítése</string>
+    <string name="year_video_keep_open">A befejezésig tartsd nyitva az Alyát.</string>
+    <string name="lyric_video_share">Megosztás videóként</string>
+    <string name="lyric_video_title">Dalszöveg videóként</string>
+    <string name="lyric_video_eyebrow">Dalszöveg</string>
+    <string name="lyric_video_meta">%1$s · %2$d mp</string>
+    <string name="lyric_video_look_cover">Borító</string>
+    <string name="lyric_video_look_poster">Poszter</string>
+    <string name="lyric_video_sound">Dal a videóban</string>
+    <string name="lyric_video_sound_on">Készen áll a WhatsApp Statusra és bárhová máshová.</string>
+    <string name="lyric_video_sound_off">Add hozzá a dalt a TikTokban vagy az Instagramban, hogy a videó a dal oldalához kapcsolódjon.</string>
+    <string name="lyric_video_start_at">Add hozzá a dalt abban az alkalmazásban, ahol közzéteszed, és indítsd innen: %s.</string>
+    <string name="lyric_video_step_song">Dal lekérése</string>
+    <string name="lyric_video_step_line">A(z) %1$d. sor rajzolása a(z) %2$d közül</string>
+    <string name="lyric_video_no_timing">Ehhez a dalszöveghez nincs időzítés, ezért a videó nem tudja követni. Próbálj másik forrásból származó dalszöveget a dalszövegmenüben.</string>
+    <string name="lyric_video_look_custom">Saját stílus</string>
+    <string name="lyric_video_look_photos">Fotók</string>
+    <string name="lyric_photos_even_hint">Legfeljebb %d fotót adhatsz hozzá. Mindegyik azonos ideig jelenik meg a videóban, fölötte csak a szavakkal.</string>
+    <string name="lyric_video_text_style">Szöveganimáció</string>
+    <string name="lyric_video_photos">Fotóid</string>
+    <string name="lyric_video_photos_hint">Legfeljebb %d fotót adhatsz hozzá. A dal ütemére váltakoznak.</string>
+    <string name="lyric_video_photos_add">Fotók hozzáadása</string>
+    <string name="lyric_video_photo_remove">Fotó eltávolítása</string>
+    <string name="lyric_video_text_hint">Húzd a szavakat az áthelyezéshez. Méretezéshez csípd össze vagy használd az A− és A+ gombokat.</string>
+    <string name="lyric_video_smaller">Kisebb szavak</string>
+    <string name="lyric_video_bigger">Nagyobb szavak</string>
+    <string name="lyric_video_reset">Visszaállítás</string>
+    <string name="lyric_style_karaoke">Karaoke</string>
+    <string name="lyric_style_pop">Pop</string>
+    <string name="lyric_style_typewriter">Írógép</string>
+    <string name="lyric_style_blur">Fókusz</string>
+    <string name="lyric_style_rise">Emelkedés</string>
+    <string name="lyric_style_neon">Neon</string>
+    <string name="lyric_style_one_word">Egy szó</string>
+    <string name="lyric_tool_animation">Animáció</string>
+    <string name="lyric_tool_font">Betűtípus</string>
+    <string name="lyric_tool_colour">Szín</string>
+    <string name="lyric_tool_effect">Effekt</string>
+    <string name="lyric_tool_photos">Fotók</string>
+    <string name="lyric_tool_shape">Alak</string>
+    <string name="lyric_tool_length">Hossz</string>
+    <string name="lyric_tool_timing">Időzítés</string>
+    <string name="lyric_tool_words">Szavak</string>
+    <string name="lyric_tool_look">Megjelenések</string>
+    <string name="lyric_video_text_tap">Koppints a szavakra az áthelyezéshez vagy átméretezéshez</string>
+    <string name="lyric_tool_text">Szöveg</string>
+    <string name="lyric_tool_fix">Dalszöveg</string>
+    <string name="lyric_tool_sound">Hang</string>
+    <string name="lyric_tool_size">Méret</string>
+    <string name="lyric_tool_close">Eszköz bezárása</string>
+    <string name="lyric_speed">Sebesség</string>
+    <string name="lyric_speed_slow">Lassú</string>
+    <string name="lyric_speed_normal">Normál</string>
+    <string name="lyric_speed_fast">Gyors</string>
+    <string name="lyric_font_auto">Automatikus</string>
+    <string name="lyric_font_hint">Az automatikus beállítás az animáció saját betűtípusát használja.</string>
+    <string name="lyric_colour_words">Szavak</string>
+    <string name="lyric_colour_highlight">Kiemelés</string>
+    <string name="lyric_colour_auto">A dalból</string>
+    <string name="lyric_effect_none">Nincs</string>
+    <string name="lyric_effect_outline">Körvonal</string>
+    <string name="lyric_effect_box">Doboz</string>
+    <string name="lyric_effect_shadow">Árnyék</string>
+    <string name="lyric_effect_glow">Ragyogás</string>
+    <string name="lyric_effect_hint">A zsúfolt fotókon is könnyebben olvashatóvá teszi a szavakat.</string>
+    <string name="lyric_filter">Szűrő</string>
+    <string name="lyric_filter_none">Eredeti</string>
+    <string name="lyric_filter_warm">Meleg</string>
+    <string name="lyric_filter_cool">Hideg</string>
+    <string name="lyric_filter_mono">Fekete-fehér</string>
+    <string name="lyric_filter_faded">Halvány</string>
+    <string name="lyric_filter_vivid">Élénk</string>
+    <string name="lyric_vignette">Sötét szélek</string>
+    <string name="lyric_grain">Filmszemcsézettség</string>
+    <string name="lyric_photos_order">A sorrend módosításához tartsd lenyomva a fotót, majd húzd arrébb.</string>
+    <string name="lyric_shape_tall">Magas álló</string>
+    <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
+    <string name="lyric_shape_portrait">Hírfolyam</string>
+    <string name="lyric_shape_portrait_for">Instagram- és Facebook-bejegyzések</string>
+    <string name="lyric_shape_square">Négyzet</string>
+    <string name="lyric_shape_square_for">Bármely hírfolyam</string>
+    <string name="lyric_length_picked">Kiválasztott sorok</string>
+    <string name="lyric_length_seconds">%d mp</string>
+    <string name="lyric_length_hint">A hosszabb videók elkészítése valamivel tovább tart.</string>
+    <string name="lyric_length_custom">Rész kiválasztása</string>
+    <string name="lyric_range_start">Kezdés</string>
+    <string name="lyric_range_end">Befejezés</string>
+    <string name="lyric_range_earlier">%s 1 másodperccel korábban</string>
+    <string name="lyric_range_later">%s 1 másodperccel később</string>
+    <string name="lyric_range_listen">Meghallgatás</string>
+    <string name="lyric_range_stop">Leállítás</string>
+    <string name="lyric_range_no_words">Ebben a részben nincsenek szavak. Helyezd át a dalszöveg fölé.</string>
+    <string name="lyric_range_hint">A módosításhoz húzd az egyik végét, az áthelyezéshez pedig a közepét. Legfeljebb 60 mp.</string>
+    <string name="lyric_range_estimated">Ehhez a dalszöveghez nincs időzítés, ezért a sorok a teljes dalban oszlanak el. Addig mozgasd a részt, amíg a szavak nem illeszkednek az énekhez.</string>
+    <plurals name="lyric_range_lines">
+        <item quantity="one">%d sor</item>
+        <item quantity="other">%d sor</item>
+    </plurals>
+    <string name="lyric_make_video">Videó készítése</string>
+    <string name="lyric_timing_hint">Túl korán vagy későn jelennek meg a szavak? Mozgasd őket, amíg illeszkednek a dalhoz.</string>
+    <string name="lyric_timing_earlier">Korábban</string>
+    <string name="lyric_timing_later">Később</string>
+    <string name="lyric_timing_value">%1$s mp</string>
+    <string name="lyric_words_hint">Egy szó javításához koppints a sorra.</string>
+    <string name="lyric_words_edit">Sor javítása</string>
+    <string name="lyric_words_original">Eredeti</string>
+    <string name="lyric_video_personal">Csak személyes megosztásra. A dalok és dalszövegek a jogosultak tulajdonát képezik; az alkalmazások elnémíthatják vagy igényelhetik a zenét tartalmazó videókat.</string>
+    <string name="year_video_step_songs">A(z) %1$d. dal lekérése a(z) %2$d közül</string>
+    <string name="year_video_step_mixing">A hangsáv keverése</string>
+    <string name="year_video_step_minutes">A hallgatási percek összesítése</string>
+    <string name="year_video_step_song">A(z) #%1$d · %2$s rajzolása</string>
+    <string name="year_video_step_five">Az öt legjobb dalod összeállítása</string>
+    <string name="year_video_step_end">Az éved lezárása</string>
+    <string name="year_video_step_finishing">A videó befejezése</string>
+    <string name="year_video_left">Körülbelül %d mp van hátra</string>
+    <string-array name="year_video_verbs">
+        <item>Pörög</item>
+        <item>Keveredik</item>
+        <item>Ritmusra hangolódik</item>
+        <item>Hangolás</item>
+        <item>Rétegek hozzáadása</item>
+        <item>Ütemillesztés</item>
+        <item>Finomítás</item>
+        <item>Remixelés</item>
+        <item>Dúdolás</item>
+        <item>A lemez felhelyezése</item>
+        <item>Hangerő növelése</item>
+        <item>Csillogás hozzáadása</item>
+    </string-array>
+    <string name="year_video_done">Elkészült a videód</string>
+    <string name="year_video_share">Megosztás</string>
+    <string name="year_video_save">Mentés a galériába</string>
+    <string name="year_video_saved">Mentve ide: Movies/Alya</string>
+    <string name="year_video_another">Másik megjelenés kipróbálása</string>
+    <string name="year_video_failed">Nem sikerült elkészíteni a videót. Ellenőrizd a kapcsolatot, majd próbáld újra.</string>
+    <string name="year_video_some_silent">%d dal nem volt lekérhető, ezért ezek a részek hang nélkül maradnak.</string>
+    <string name="year_video_need_five">Videó készítéséhez hallgass meg legalább öt különböző dalt ebben az évben.</string>
+    <string name="year_video_try_again">Újrapróbálás</string>
+    <string name="wrapped_share_card">Kártya megosztása</string>
+    <string name="wrapped_share_card_failed">Nem sikerült megosztani a kártyát.</string>
+    <string name="yv_your_year">A te %1$d</string>
+    <string name="yv_name_year">%1$s %2$d éve</string>
+    <string name="yv_in_music">a zenében.</string>
+    <string name="yv_minutes_label">Meghallgatott percek</string>
+    <plurals name="yv_days">
+        <item quantity="one">Ez %1$d napnyi zene.</item>
+        <item quantity="other">Ez %1$d napnyi zene.</item>
+    </plurals>
+    <plurals name="yv_hours">
+        <item quantity="one">Ez %1$d órányi zene.</item>
+        <item quantity="other">Ez %1$d órányi zene.</item>
+    </plurals>
+    <string name="yv_songs_played">lejátszott dal</string>
+    <string name="yv_artists">előadó</string>
+    <string name="yv_top_song">A legtöbbet hallgatott dalod</string>
+    <plurals name="yv_plays">
+        <item quantity="one">%1$d lejátszás ebben az évben</item>
+        <item quantity="other">%1$d lejátszás ebben az évben</item>
+    </plurals>
+    <plurals name="yv_plays_short">
+        <item quantity="one">%1$d lejátszás</item>
+        <item quantity="other">%1$d lejátszás</item>
+    </plurals>
+    <string name="yv_artist_of_year">Az év előadója</string>
+    <string name="yv_artist_of_year_line">%1$s volt az év előadód</string>
+    <string name="yv_folio">ALYA — EGY ÉV A ZENÉBEN</string>
+    <string name="yv_numbers">A SZÁMOK</string>
+    <string name="yv_contents">TARTALOM</string>
+    <string name="yv_number">SZ. %1$s</string>
+    <string name="yv_in_this_issue">Ebben a számban</string>
+    <string name="yv_issue_for">Öt dal, egy év.</string>
+    <plurals name="yv_no_lyrics">
+        <item quantity="one">Ehhez a dalhoz nincs szinkronizált dalszöveg. Ennek ellenére %1$d alkalommal lejátszottad.</item>
+        <item quantity="other">Ehhez a dalhoz nincs szinkronizált dalszöveg. Ennek ellenére %1$d alkalommal lejátszottad.</item>
+    </plurals>
+    <string name="yv_recap">%1$s perc · %2$s dal · %3$s előadó</string>
+    <string name="remove_from_playlist_failed">Nem sikerült eltávolítani a dalt a lejátszási listáról. Ellenőrizd a kapcsolatot, majd próbáld újra.</string>
 </resources>
