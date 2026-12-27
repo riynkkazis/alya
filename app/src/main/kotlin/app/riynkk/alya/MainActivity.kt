@@ -178,6 +178,7 @@ import app.riynkk.alya.constants.PreferredLyricsProviderKey
 import app.riynkk.alya.constants.PureBlackKey
 import app.riynkk.alya.constants.SYSTEM_DEFAULT
 import app.riynkk.alya.constants.SelectedThemeColorKey
+import app.riynkk.alya.constants.ThemeColorDefaultMigrationDoneKey
 import app.riynkk.alya.constants.SimpMusicMigrationDoneKey
 import app.riynkk.alya.constants.SlimNavBarHeight
 import app.riynkk.alya.constants.SlimNavBarKey
@@ -228,7 +229,8 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.sp
 import app.riynkk.alya.ui.theme.rymGradientEnd
-import app.riynkk.alya.ui.theme.BlazeThemeColor
+import app.riynkk.alya.ui.theme.AlyaThemeColor
+import app.riynkk.alya.ui.theme.PreviousDefaultThemeColor
 import app.riynkk.alya.ui.theme.rymThemeColor
 import app.riynkk.alya.ui.theme.ColorSaver
 import app.riynkk.alya.ui.theme.DefaultThemeColor
@@ -567,6 +569,14 @@ class MainActivity : ComponentActivity() {
 
         lifecycleScope.launch(Dispatchers.IO) {
             safeDataStoreEdit { settings ->
+                if (settings[ThemeColorDefaultMigrationDoneKey] != true) {
+                    // Replace only the old default Amber value. Preserve Dynamic Color
+                    // and any custom palette the user has already selected.
+                    if (settings[SelectedThemeColorKey] == PreviousDefaultThemeColor.toArgb()) {
+                        settings[SelectedThemeColorKey] = AlyaThemeColor.toArgb()
+                    }
+                    settings[ThemeColorDefaultMigrationDoneKey] = true
+                }
                 settings[LastSeenVersionKey] = BuildConfig.VERSION_NAME
             }
         }
@@ -762,7 +772,7 @@ class MainActivity : ComponentActivity() {
                 pureBlackEnabled && useDarkTheme
             }
 
-        val (selectedThemeColorInt) = rememberPreference(SelectedThemeColorKey, defaultValue = BlazeThemeColor.toArgb())
+        val (selectedThemeColorInt) = rememberPreference(SelectedThemeColorKey, defaultValue = AlyaThemeColor.toArgb())
         val selectedThemeColor = Color(selectedThemeColorInt)
 
         val showChangelog = rememberSaveable { mutableStateOf(false) }
