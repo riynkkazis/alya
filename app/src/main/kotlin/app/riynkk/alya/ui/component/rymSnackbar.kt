@@ -13,14 +13,13 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import app.riynkk.alya.ui.theme.rymThemeColor
 
 /**
  * The app's snackbar.
  *
  * Material's own is drawn on `inverseSurface`, which means a white bubble in a dark app —
  * a light-mode popup over a black screen. This one stays on the app's surface in both
- * themes and puts the action in rym amber.
+ * themes and puts the action in the active theme's primary color.
  */
 @Composable
 fun rymSnackbarHost(
@@ -36,7 +35,7 @@ fun rymSnackbarHost(
             shape = RoundedCornerShape(16.dp),
             containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
             contentColor = MaterialTheme.colorScheme.onSurface,
-            actionContentColor = rymThemeColor,
+            actionContentColor = MaterialTheme.colorScheme.primary,
             dismissActionContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
