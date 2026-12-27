@@ -61,16 +61,19 @@ fun AlyaTheme(
     content: @Composable () -> Unit,
 ) {
     val context = LocalContext.current
-    // Match Blazify: Android 12+ uses the system wallpaper palette when the
-    // Dynamic palette is selected; custom palettes use MaterialKolor.
+    // Android 12+ uses the system wallpaper palette when Dynamic Color is selected.
+    // Older Android versions fall back to Alya's maroon brand palette.
     val useSystemDynamicColor =
         themeColor == DefaultThemeColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+    val seedColor = if (themeColor == DefaultThemeColor) AlyaThemeColor else themeColor
 
+    // MaterialKolor derives paired foreground roles (onPrimary, onSurface, etc.)
+    // from the active seed and appearance, keeping text contrast theme-aware.
     val baseColorScheme = if (useSystemDynamicColor) {
         if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
     } else {
         rememberDynamicColorScheme(
-            seedColor = themeColor,
+            seedColor = seedColor,
             isDark = darkTheme,
             specVersion = ColorSpec.SpecVersion.SPEC_2025,
             style = PaletteStyle.TonalSpot
