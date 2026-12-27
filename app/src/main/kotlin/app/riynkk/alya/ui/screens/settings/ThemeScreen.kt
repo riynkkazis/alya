@@ -280,7 +280,7 @@ fun ThemeControls(
 
                 if (showColorPicker) {
                     ColorPickerDialog(
-                        initialColor = if (isCustomColor) selectedThemeColor else rymThemeColor,
+                        initialColor = if (isCustomColor) selectedThemeColor else BlazeThemeColor,
                         onDismiss = { showColorPicker = false },
                         onConfirm = { picked ->
                             // DefaultThemeColor is the sentinel that switches theming
