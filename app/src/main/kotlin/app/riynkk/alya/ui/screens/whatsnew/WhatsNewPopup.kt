@@ -449,7 +449,7 @@ private fun KindBadge(
 ) {
     val (label, icon) =
         when (kind) {
-            FeatureKind.NEW -> R.string.whats_new_kind_new to R.drawable.celebration
+            FeatureKind.NEW -> R.string.whats_new_kind_new to R.drawable.info
             FeatureKind.IMPROVED -> R.string.whats_new_kind_improved to R.drawable.trending_up
             FeatureKind.FIXED -> R.string.whats_new_kind_fixed to R.drawable.check
         }

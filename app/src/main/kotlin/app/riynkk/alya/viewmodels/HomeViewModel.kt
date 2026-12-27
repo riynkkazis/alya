@@ -16,7 +16,8 @@ import com.alya.innertube.models.ArtistItem
 import com.alya.innertube.models.PlaylistItem
 import app.riynkk.alya.constants.ContentCountryKey
 import app.riynkk.alya.constants.SYSTEM_DEFAULT
-import app.riynkk.alya.festival.festivalCountry
+import android.telephony.TelephonyManager
+import java.util.Locale
 import com.alya.innertube.models.SongItem
 import app.riynkk.alya.models.toMediaMetadata
 import app.riynkk.alya.ui.screens.wrapped.WrappedConstants
@@ -577,7 +578,7 @@ class HomeViewModel @Inject constructor(
         blockedArtists: Set<String>,
     ) {
         val chosen = context.dataStore.get(ContentCountryKey, SYSTEM_DEFAULT).takeUnless { it == SYSTEM_DEFAULT }
-        val country = festivalCountry(context, chosen) ?: return
+        val country = contentCountry(context, chosen) ?: return
         val chart =
             YouTube.getChartsPage(country = country).getOrNull()
                 ?.sections?.flatMap { it.items }
@@ -1161,4 +1162,15 @@ class HomeViewModel @Inject constructor(
             }
         }
     }
+}
+
+
+/** Resolve the chart country without depending on any seasonal/festival feature. */
+private fun contentCountry(context: Context, chosenCountry: String?): String? {
+    chosenCountry?.takeIf { it.isNotBlank() }?.let { return it }
+    val telephony = context.getSystemService(TelephonyManager::class.java)
+    val fromPhone =
+        runCatching { telephony?.networkCountryIso }.getOrNull()?.takeIf { it.length == 2 }
+            ?: runCatching { telephony?.simCountryIso }.getOrNull()?.takeIf { it.length == 2 }
+    return fromPhone ?: Locale.getDefault().country.takeIf { it.length == 2 }
 }

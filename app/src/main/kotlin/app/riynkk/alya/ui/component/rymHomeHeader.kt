@@ -45,6 +45,7 @@ import androidx.palette.graphics.Palette
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.LaunchedEffect
@@ -93,6 +94,7 @@ import app.riynkk.alya.ui.theme.rymThemeColor
 import app.riynkk.alya.utils.rememberEnumPreference
 import app.riynkk.alya.utils.rememberPreference
 import java.util.Calendar
+import kotlinx.coroutines.delay
 
 private val SearchRowHeight = 52.dp
 
@@ -215,7 +217,13 @@ fun rymHomeHeader(
             val photoHeight = photoWidth * 1.2f
             // Where the photo begins. Words that reach it go behind her and fade out.
             val photoLeft = maxWidth - photoWidth
-            val greeting = stringResource(greetingRes())
+            val greetingId by produceState(initialValue = greetingRes()) {
+                while (true) {
+                    value = greetingRes()
+                    delay(60_000)
+                }
+            }
+            val greeting = stringResource(greetingId)
             val hasButtons = onForYouClick != null || onSpeedDialClick != null
 
             Box(
@@ -561,9 +569,9 @@ private fun CardButton(
 private fun greetingRes(): Int {
     val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
     return when {
-        hour in 5..11 -> R.string.home_greeting_morning
-        hour in 12..16 -> R.string.home_greeting_afternoon
-        hour in 17..20 -> R.string.home_greeting_evening
+        hour in 5..10 -> R.string.home_greeting_morning
+        hour in 11..14 -> R.string.home_greeting_afternoon
+        hour in 15..17 -> R.string.home_greeting_evening
         else -> R.string.home_greeting_night
     }
 }

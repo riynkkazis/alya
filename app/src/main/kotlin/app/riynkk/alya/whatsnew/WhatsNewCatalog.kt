@@ -118,7 +118,7 @@ object WhatsNewCatalog {
                             heading = R.string.whats_new_wrapped_button_title,
                             description = R.string.whats_new_wrapped_button_desc,
                             demo = DemoId.WRAPPED,
-                            icon = R.drawable.celebration,
+                            icon = R.drawable.info,
                             kind = FeatureKind.IMPROVED,
                         ),
                         FeatureEntry(
@@ -170,7 +170,7 @@ object WhatsNewCatalog {
                             heading = R.string.whats_new_wrapped_title,
                             description = R.string.whats_new_wrapped_desc,
                             demo = DemoId.WRAPPED,
-                            icon = R.drawable.celebration,
+                            icon = R.drawable.info,
                         ),
                         FeatureEntry(
                             id = "year_video",
