@@ -199,7 +199,7 @@ a television, and F-Droid updates it for you.
 GitHub Releases above is the official source and always has the newest
 version first. The same app is also listed here:
 
-<a href="https://apkpure.com/alya/app.riynkk.alya"><img src="docs/assets/buttons/store-apkpure.png" width="130" alt="Get it on APKPure" /></a> <a href="https://appteka.store/app/b16r317210"><img src="docs/assets/buttons/store-appteka.png" width="130" alt="Get it on Appteka" /></a> <a href="https://alya.apk.com/"><img src="docs/assets/buttons/store-apkcom.png" width="130" alt="Also at alya.apk.com" /></a>
+<a href="https://apkpure.com/alya/app.riynkk.alya"><img src="docs/assets/buttons/store-apkpure.png" width="130" alt="Get it on APKPure" /></a> <a href="https://appteka.store/app/b16r31720"><img src="docs/assets/buttons/store-appteka.png" width="130" alt="Get it on Appteka" /></a> <a href="https://alya.apk.com/"><img src="docs/assets/buttons/store-apkcom.png" width="130" alt="Also at alya.apk.com" /></a>
 
 ---
 
