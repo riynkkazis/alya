@@ -62,7 +62,21 @@ fun AlyaTheme(
     )
     // Alya brand buttons use white foreground on the maroon primary.
     val baseColorScheme = if (themeColor == DefaultThemeColor) {
-        generatedScheme.copy(primary = rymThemeColor, onPrimary = Color.White)
+        generatedScheme.copy(
+            primary = rymThemeColor,
+            onPrimary = Color.White,
+            secondary = rymThemeColor,
+            onSecondary = Color.White,
+            tertiary = rymThemeColor,
+            onTertiary = Color.White,
+            primaryContainer = rymThemeColor,
+            onPrimaryContainer = Color.White,
+            secondaryContainer = rymThemeColor,
+            onSecondaryContainer = Color.White,
+            tertiaryContainer = rymThemeColor,
+            onTertiaryContainer = Color.White,
+            inversePrimary = rymThemeColor
+        )
     } else {
         generatedScheme
     }
