@@ -79,14 +79,14 @@ internal fun YearVideoDemo(
                 text(measurer, eyebrow, 14f, 10f, 6f, c.accent.fade(a), u, bold = true, maxWidth = 110f)
                 text(measurer, title, 14f, 22f, 14f, Color.White.fade(a), u, bold = true, maxWidth = 104f, lines = 3)
                 val mp = press(seg(t, 0.29f, 0.35f))
-                pill(Amber.fade(a), 14f - mp, 100f - mp * 0.5f, 98f + mp * 2f, 20f + mp, u)
+                pill(c.accent.fade(a), 14f - mp, 100f - mp * 0.5f, 98f + mp * 2f, 20f + mp, u)
                 centredText(measurer, make, 63f, 110f, 8.5f, Color.White.fade(a), u)
                 themes.forEachIndexed { i, name ->
                     val x = 124f + i * 50f
                     themeStill(measurer, note, c, i, x, 12f, 44f, 76f, u, a)
                     if (i == chosen) {
                         drawRoundRect(
-                            Amber.fade(a),
+                            c.accent.fade(a),
                             Offset((x - 2f) * u, 10f * u),
                             Size(48f * u, 80f * u),
                             CornerRadius(7f * u),
@@ -104,26 +104,26 @@ internal fun YearVideoDemo(
                 val vw = textWidth(measurer, verb, 9f, u, bold = true)
                 val pw = textWidth(measurer, "$percent%", 8f, u, bold = true)
                 val left = DESIGN_W / 2f - (vw + pw + 16f) / 2f
-                centredText(measurer, "✳", left + 4f, 90f, 9f, Amber.fade(waiting), u)
+                centredText(measurer, "✳", left + 4f, 90f, 9f, c.accent.fade(waiting), u)
                 text(measurer, verb, left + 12f, 84f, 9f, Color.White.fade(waiting), u, bold = true)
-                text(measurer, "$percent%", left + 16f + vw, 85f, 8f, Amber.fade(waiting), u, bold = true)
+                text(measurer, "$percent%", left + 16f + vw, 85f, 8f, c.accent.fade(waiting), u, bold = true)
                 centredText(measurer, step, DESIGN_W / 2f, 101f, 7f, Soft.fade(waiting), u, bold = false)
                 pill(Color.White.fade(0.15f * waiting), 80f, 110f, 120f, 3f, u)
-                pill(Amber.fade(waiting), 80f, 110f, 120f * p, 3f, u)
+                pill(c.accent.fade(waiting), 80f, 110f, 120f * p, 3f, u)
                 val left2 = ((1f - p) * 9f).toInt().coerceAtLeast(1)
                 centredText(measurer, resources.getString(R.string.year_video_left, left2), DESIGN_W / 2f, 120f, 6.5f, Soft.fade(waiting), u, bold = false)
             }
 
             if (finished > 0f) {
                 themeStill(measurer, note, c, 1, 40f, 8f, 66f, 116f, u, finished)
-                pill(Amber.fade(finished), 82f, 12f, 22f, 10f, u)
-                centredText(measurer, ready, 93f, 17f, 5f, Color(0xFF1A0E00).fade(finished), u)
+                pill(c.accent.fade(finished), 82f, 12f, 22f, 10f, u)
+                centredText(measurer, ready, 93f, 17f, 5f, Color.White.fade(finished), u)
                 text(measurer, done, 126f, 36f, 13f, Color.White.fade(finished), u, bold = true, maxWidth = 140f, lines = 2)
                 val sp = press(seg(t, 0.84f, 0.90f))
                 val sw = textWidth(measurer, shareLabel, 9f, u, bold = true) + 34f
-                pill(Amber.fade(finished), 126f - sp, 82f - sp * 0.5f, sw + sp * 2f, 22f + sp, u)
-                icon(share, 140f, 93f, 11f, Color(0xFF1A0E00).fade(finished), u)
-                text(measurer, shareLabel, 150f, 87.5f, 9f, Color(0xFF1A0E00).fade(finished), u, bold = true)
+                pill(c.accent.fade(finished), 126f - sp, 82f - sp * 0.5f, sw + sp * 2f, 22f + sp, u)
+                icon(share, 140f, 93f, 11f, Color.White.fade(finished), u)
+                text(measurer, shareLabel, 150f, 87.5f, 9f, Color.White.fade(finished), u, bold = true)
             }
 
             // The finger: Neon, Make video, then Share.
@@ -184,9 +184,9 @@ private fun DrawScope.themeStill(
                 alpha = alpha,
             )
             text(measurer, "#01", x + 3f * s, y + 3f * s, 5f * s, c.accent.fade(alpha), u, bold = true)
-            drawRoundRect(NEON_GOLD.fade(0.8f * alpha), Offset((x + 5f * s) * u, (y + 13f * s) * u), Size(34f * s * u, 32f * s * u), CornerRadius(1.5f * u), style = Stroke(0.8f * u))
+            drawRoundRect(c.accent.fade(0.8f * alpha), Offset((x + 5f * s) * u, (y + 13f * s) * u), Size(34f * s * u, 32f * s * u), CornerRadius(1.5f * u), style = Stroke(0.8f * u))
             cover(c, 0, note, x + 6f * s, y + 14f * s, 32f * s, 1f, u, alpha)
-            pill(NEON_GOLD.fade(alpha), x + 9f * s, y + 50f * s, 26f * s, 3.5f * s, u, radius = 0.6f)
+            pill(c.accent.fade(alpha), x + 9f * s, y + 50f * s, 26f * s, 3.5f * s, u, radius = 0.6f)
             pill(Color.White.fade(0.6f * alpha), x + 15f * s, y + 56f * s, 14f * s, 1.6f * s, u)
             pill(Color.White.fade(0.85f * alpha), x + 6f * s, y + 61f * s, 32f * s, 2f * s, u)
         }
