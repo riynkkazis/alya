@@ -940,7 +940,7 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">Tentang pengembang</string>
-    <string name="developer_role">Pengembang independen</string>
+    <string name="developer_role">Independent developer</string>
     <string name="developer_role_short">Pengembang</string>
     <string name="developer_star">Bintang</string>
     <string name="update_check_idle">Ketuk untuk memeriksa</string>
@@ -951,7 +951,7 @@
     <string name="developer_bio">Saya membangun Alya sendiri secara terbuka. Proyek ini berawal dari keinginan membuat pemutar musik dengan tampilan dan pengalaman seperti yang saya bayangkan. Masukan pengguna ikut membentuk setiap pembaruan, terutama hal-hal yang perlu diperbaiki atau dilengkapi.</string>
     <string name="developer_website">Situs web</string>
     <string name="developer_github">GitHub</string>
-    <string name="developer_more_apps">Aplikasi saya lainnya</string>
+    <string name="developer_more_apps">My other apps</string>
     <string name="developer_app_blazix">Video tanpa iklan, offline dan di popup</string>
     <string name="developer_app_blazbuds">Kendalikan earbud nirkabel Anda</string>
     <string name="developer_app_fitevo">Kebugaran, makanan, dan latihan dengan AI</string>
@@ -1025,11 +1025,11 @@
     <string name="downloads">Unduhan</string>
     <string name="no_recently_played">Belum ada lagu yang baru diputar.</string>
     <string name="no_recommendations">Belum ada rekomendasi.</string>
-    <string name="about_developer_role">Pengembang independen</string>
+    <string name="about_developer_role">Independent developer</string>
     <string name="about_me_body">Saya Riyank Azis, pengembang independen yang merancang, membangun, dan merawat Alya dengan Kotlin dan Jetpack Compose. Fokus saya adalah pengalaman mendengarkan musik yang nyaman, andal, dan personal. Saya terus menyempurnakan aplikasi ini melalui masukan dan kebutuhan pengguna.</string>
-    <string name="buy_me_a_coffee">Traktir saya kopi</string>
+    <string name="buy_me_a_coffee">Treat me to coffee</string>
     <string name="coffee_dialog_subtitle">Pindai kode untuk mendukung Alya</string>
-    <string name="developer_footer">Dikembangkan oleh Riyank Azis</string>
+    <string name="developer_footer">Developed by Riyank Azis</string>
     <string name="arrange">Atur</string>
     <string name="created_by_you">Dibuat oleh Anda</string>
     <string name="artists_you_liked">Artis yang Anda sukai</string>
@@ -1096,7 +1096,7 @@
     <string name="edit_tags_note">Hanya ditampilkan di Alya. File-nya tidak diubah, jadi aplikasi lain tetap melihat tag aslinya.</string>
     <string name="local_music_permission">Alya perlu izin untuk membaca file audio</string>
     <string name="rym_greeting_default_name">Pencinta Musik</string>
-    <string name="star_on_github">Beri bintang Alya di GitHub</string>
+    <string name="star_on_github">Star Alya on GitHub</string>
     <string name="star_prompt_title">Suka memakai Alya?</string>
     <string name="star_prompt_body">Aplikasi ini dibuat oleh satu orang dan dibagikan gratis, tanpa iklan dan tanpa pelacakan. Bintang di GitHub adalah cara utama orang lain menemukannya.</string>
     <string name="star_prompt_yes">Beri bintang</string>
