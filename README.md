@@ -27,8 +27,8 @@ to a television. Or get it from
 [![Discussions](https://img.shields.io/badge/discussions-ask%20anything-800020?logo=github&logoColor=FFFFFF)](https://github.com/riynkkazis/alya/discussions)
 [![License](https://img.shields.io/badge/license-GPL--3.0-800020.svg)](LICENSE)
 [![Translation status](https://hosted.weblate.org/widget/alya-music/svg-badge.svg)](https://hosted.weblate.org/engage/alya-music/)
-[Platform](https://img.shields.io/badge/platform-Android%208.0%2B-800020)
-[Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-800020)
+[![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-800020)](https://github.com/riynkkazis/alya)
+[![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-800020)](https://developer.android.com/jetpack/compose)
 
 </div>
 
@@ -228,14 +228,14 @@ Their contributions inspire us to build with the same spirit of collaboration, i
 ## Libraries & Integrations
 
 <details>
-<summary><b>Projects Alya builds on</b></summary>
+<summary><strong>Projects Alya builds on</strong></summary>
 
 | Project | Contribution |
-|---|---|
-| **Better Lyrics** | Time-synced lyrics with word-by-word highlighting & YouTube Music integration |
+|:--|:--|
+| **Better Lyrics** | Time-synced lyrics with word-by-word highlighting and YouTube Music integration |
 | **LRCLIB · KuGou** | Additional synced-lyrics sources |
 | **metroserver** | Listen-together real-time backend |
-| **MusicRecognizer** | Music recognition feature & Shazam API integration |
+| **MusicRecognizer** | Music recognition and Shazam API integration |
 | **AlyaExtractor** | YouTube cipher deobfuscation and PoToken generation |
 | **last.fm** | Scrobbling and listening history |
 
@@ -244,17 +244,17 @@ Their contributions inspire us to build with the same spirit of collaboration, i
 ## Tech
 
 <details>
-<summary><b>Built with</b></summary>
+<summary><strong>Built with</strong></summary>
 
-| | |
-|---|---|
+| Area | Technology |
+|:--|:--|
 | Language | Kotlin |
-| UI | Jetpack Compose, Material 3 |
+| UI | Jetpack Compose and Material 3 |
 | Playback | Media3 / ExoPlayer |
-| DI | Hilt |
+| Dependency injection | Hilt |
 | Database | Room |
 | Images | Coil |
-| Async | Coroutines + Flow |
+| Asynchronous work | Coroutines and Flow |
 
 </details>
 
@@ -338,17 +338,15 @@ this project belong to their respective owners.
 ## Support ☕
 
 <details>
-<summary><b>Buy me a coffee</b></summary>
+<summary><strong>Buy me a coffee</strong></summary>
 
 If Alya made your day a little better, you can buy me a coffee.
 
-<div align="center">
-
-<img src="docs/assets/coffee-qr.png" width="200" alt="QR code to support Alya" />
-
-**Scan to support Alya**
-
-</div>
+<p align="center">
+  <img src="docs/assets/coffee-qr.png" width="200" alt="QR code to support Alya" />
+  <br />
+  <strong>Scan to support Alya</strong>
+</p>
 
 </details>
 
