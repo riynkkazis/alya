@@ -25,10 +25,10 @@ to a television. Or get it from
 [![Website](https://img.shields.io/badge/website-alya-800020)](https://riynkkazis.github.io/alya/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-channel-800020?logo=whatsapp&logoColor=FFFFFF)](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
 [![Discussions](https://img.shields.io/badge/discussions-ask%20anything-800020?logo=github&logoColor=FFFFFF)](https://github.com/riynkkazis/alya/discussions)
-<!-- [![License](https://img.shields.io/badge/license-GPL--3.0-800020.svg)](LICENSE) -->
+[![License](https://img.shields.io/badge/license-GPL--3.0-800020.svg)](LICENSE)
 [![Translation status](https://hosted.weblate.org/widget/alya-music/svg-badge.svg)](https://hosted.weblate.org/engage/alya-music/)
-!<!-- [Platform](https://img.shields.io/badge/platform-Android%208.0%2B-800020) -->
-!<!-- [Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-800020) -->
+[Platform](https://img.shields.io/badge/platform-Android%208.0%2B-800020)
+[Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-800020)
 
 </div>
 
@@ -36,9 +36,9 @@ to a television. Or get it from
 
 <div align="center">
 
-<!-- <a href="docs/assets/screens/screens-1.png"><img src="docs/assets/screens/screens-1.png" width="412" alt="Alya Home with For you and Quick picks, Search with recent searches, and word-by-word synced lyrics" /></a> --> <!-- <a href="docs/assets/screens/screens-2.png"><img src="docs/assets/screens/screens-2.png" width="412" alt="Yours with Recently Played and Recommended, the Look and Feel hub with a live preview, and Settings" /></a> -->
+<a href="docs/assets/screens/screens-1.png"><img src="docs/assets/screens/screens-1.png" width="412" alt="Alya Home with For you and Quick picks, Search with recent searches, and word-by-word synced lyrics" /></a> <a href="docs/assets/screens/screens-2.png"><img src="docs/assets/screens/screens-2.png" width="412" alt="Yours with Recently Played and Recommended, the Look and Feel hub with a live preview, and Settings" /></a>
 
-<!-- <a href="docs/assets/screens/players-1.png"><img src="docs/assets/screens/players-1.png" width="412" alt="Classic, Ring and Full Art player designs" /></a> --> <!-- <a href="docs/assets/screens/players-2.png"><img src="docs/assets/screens/players-2.png" width="412" alt="Record, Cassette and Video Art player designs" /></a> -->
+<a href="docs/assets/screens/players-1.png"><img src="docs/assets/screens/players-1.png" width="412" alt="Classic, Ring and Full Art player designs" /></a> <a href="docs/assets/screens/players-2.png"><img src="docs/assets/screens/players-2.png" width="412" alt="Record, Cassette and Video Art player designs" /></a>
 
 <sub>Six player designs, each taking its colours from the song that is playing.<br />Tap any screen to see it full size.</sub>
 
@@ -68,7 +68,7 @@ Jetpack Compose, gapless through Media3/ExoPlayer.
 a YouTube Music alternative for Android, an open-source music streaming app, or a free
 music player with synced lyrics and an equalizer. If you used ViMusic, it will feel
 familiar, and if you used InnerTune or Metrolist, Alya grew from them (see
-<!-- [Thank you](#thank-you-) -->).
+[Thank you](#thank-you-)).
 
 ---
 
@@ -161,7 +161,7 @@ Screenshots, install guides and everything else: **[alya website](https://riynkk
 
 ## Roadmap
 
-What is planned, what has been asked for, and what is deliberately not being done: **<!-- [ROADMAP.md](ROADMAP.md) -->**. Vote on what comes next in [Ideas](https://github.com/riynkkazis/alya/discussions/categories/ideas), or pick one in the [poll](https://github.com/riynkkazis/alya/discussions/17).
+What is planned, what has been asked for, and what is deliberately not being done: **[ROADMAP.md](ROADMAP.md)**. Vote on what comes next in [Ideas](https://github.com/riynkkazis/alya/discussions/categories/ideas), or pick one in the [poll](https://github.com/riynkkazis/alya/discussions/17).
 
 ---
 
@@ -207,7 +207,7 @@ version first. The same app is also listed here:
 
 9.12.4 is signed with a new key, so Android will not install it over an
 older build. You have to back up, uninstall, then reinstall. Two minutes,
-steps here: **<!-- [MIGRATION.md](MIGRATION.md) -->**.
+steps here: **[MIGRATION.md](MIGRATION.md)**.
 
 ---
 
@@ -301,12 +301,11 @@ The app follows your phone's language. If a word reads wrong in your language, o
 still shows in English, you can fix it on Weblate in the browser, with no coding and no
 GitHub account needed. Your fix comes to the app in the next release.
 
-Contributors section: hidden until there are more people to thank. Remove this comment line and the closing one to show it.
 ## Contributors
 
 Everyone who helped make Alya better. Thank you!
 
-<!-- <a href="https://github.com/riynkkazis/alya/graphs/contributors">
+<a href="https://github.com/riynkkazis/alya/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=riynkkazis/alya" alt="People who have contributed code to Alya" />
 </a>
 
@@ -321,7 +320,6 @@ Everyone who helped make Alya better. Thank you!
 [translate Alya on Weblate](https://hosted.weblate.org/engage/alya-music/) without any
 coding. Every merged pull request puts you in the picture above, and every translator
 gets a line in this table.
--->
 
 ---
 
@@ -357,7 +355,7 @@ If Alya made your day a little better, you can buy me a coffee.
 
 ## License
 
-Released under the **<!-- [GNU General Public License v3.0](LICENSE) -->**. See <!-- [NOTICE](NOTICE) -->.
+Released under the **[GNU General Public License v3.0](LICENSE)**. See [NOTICE](NOTICE).
 
 If you distribute this app or a build of it, GPL-3.0 asks you to pass on the
 same freedoms: keep the licence, keep the notices, and make the source available.
