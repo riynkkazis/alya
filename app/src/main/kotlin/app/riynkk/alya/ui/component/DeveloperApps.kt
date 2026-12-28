@@ -5,8 +5,6 @@
 
 package app.riynkk.alya.ui.component
 
-internal const val SHOW_DEVELOPER_APPS = false
-
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
@@ -35,6 +33,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.riynkk.alya.R
+
+internal const val SHOW_DEVELOPER_APPS = false
 
 /** The other apps I make, each opening its own repository. */
 private data class DeveloperApp(
