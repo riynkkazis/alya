@@ -78,6 +78,8 @@ private const val PROJECT_URL = "https://github.com/riynkkazis/alya"
 private const val LICENSE_URL = "https://github.com/riynkkazis/alya/blob/main/LICENSE"
 private const val INSTAGRAM_URL = "https://www.instagram.com/riynkk_/"
 private const val GITHUB_AVATAR = "https://github.com/riynkkazis.png"
+// Keep the coffee support UI and dialog in source, but disable its About button.
+private const val SHOW_COFFEE_BUTTON = false
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -243,28 +245,30 @@ fun AboutScreen(
 
                 Spacer(Modifier.height(12.dp))
 
-                Button(
-                    onClick = { showCoffeeDialog = true },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(52.dp),
-                    shape = CircleShape,
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = MaterialTheme.colorScheme.primary,
-                        contentColor = MaterialTheme.colorScheme.onPrimary,
-                    ),
-                ) {
-                    Icon(
-                        painterResource(R.drawable.buymeacoffee),
-                        contentDescription = null,
-                        modifier = Modifier.size(20.dp),
-                    )
-                    Spacer(Modifier.width(12.dp))
-                    Text(
-                        stringResource(R.string.buy_me_a_coffee),
-                        fontWeight = FontWeight.ExtraBold,
-                        fontSize = 16.sp,
-                    )
+                if (SHOW_COFFEE_BUTTON) {
+                    Button(
+                        onClick = { showCoffeeDialog = true },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(52.dp),
+                        shape = CircleShape,
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = MaterialTheme.colorScheme.primary,
+                            contentColor = MaterialTheme.colorScheme.onPrimary,
+                        ),
+                    ) {
+                        Icon(
+                            painterResource(R.drawable.buymeacoffee),
+                            contentDescription = null,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Spacer(Modifier.width(12.dp))
+                        Text(
+                            stringResource(R.string.buy_me_a_coffee),
+                            fontWeight = FontWeight.ExtraBold,
+                            fontSize = 16.sp,
+                        )
+                    }
                 }
             }
         }
