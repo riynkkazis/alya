@@ -136,8 +136,14 @@ fun AboutScreen(
                 Spacer(Modifier.height(12.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     HeroChip(BuildConfig.VERSION_NAME, onHero)
-                    HeroChip("STABLE", onHero)
-                    if (BuildConfig.DEBUG) HeroChip("DEBUG", onHero)
+                    HeroChip(
+                        when {
+                            BuildConfig.DEBUG -> "DEBUG"
+                            BuildConfig.VERSION_NAME.contains("beta", ignoreCase = true) -> "BETA"
+                            else -> "STABLE"
+                        },
+                        onHero,
+                    )
                 }
             }
         }
