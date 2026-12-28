@@ -27,8 +27,7 @@ import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
 import com.materialkolor.score.Score
 
-// Alya's default brand palette. DefaultThemeColor remains the sentinel for
-// the optional Android system Dynamic Color palette; it is not the brand color.
+// Shared default theme color, matching Blazify. Alya maroon remains the brand accent.
 val DefaultThemeColor = Color(0xFFED5564)
 val AlyaThemeColor = Color(0xFF800020)
 val AlyaGradientEnd = Color(0xFFA52A45)
@@ -57,15 +56,15 @@ val rymBlackSurfaceHigh = BlazeBlackSurfaceHigh
 fun AlyaTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     pureBlack: Boolean = false,
-    themeColor: Color = AlyaThemeColor,
+    themeColor: Color = DefaultThemeColor,
     content: @Composable () -> Unit,
 ) {
     val context = LocalContext.current
     // Android 12+ uses the system wallpaper palette when Dynamic Color is selected.
-    // Older Android versions fall back to Alya's maroon brand palette.
+    // Older Android versions fall back to the shared default color palette.
     val useSystemDynamicColor =
         themeColor == DefaultThemeColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
-    val seedColor = if (themeColor == DefaultThemeColor) AlyaThemeColor else themeColor
+    val seedColor = themeColor
 
     // MaterialKolor derives paired foreground roles (onPrimary, onSurface, etc.)
     // from the active seed and appearance, keeping text contrast theme-aware.
