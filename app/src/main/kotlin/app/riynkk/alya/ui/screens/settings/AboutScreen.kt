@@ -214,9 +214,8 @@ fun AboutScreen(
 
                 if (app.riynkk.alya.ui.component.SHOW_DEVELOPER_APPS) {
                     app.riynkk.alya.ui.component.DeveloperApps()
+                    Spacer(Modifier.height(22.dp))
                 }
-
-                Spacer(Modifier.height(22.dp))
 
                 Button(
                     onClick = { uriHandler.openUri(PROJECT_URL) },
