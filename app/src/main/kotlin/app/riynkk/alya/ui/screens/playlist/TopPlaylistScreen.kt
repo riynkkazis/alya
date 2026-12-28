@@ -274,6 +274,9 @@ fun TopPlaylistScreen(
                                 downloadState = downloadState,
                                 onShowRemoveDownloadDialog = { showRemoveDownloadDialog = true },
                                 menuState = menuState,
+                                playlistPlaybackKey = playlistPlaybackKey,
+                                isCurrentPlaylistPlaying = isCurrentPlaylistPlaying,
+                                isPlaying = isPlaying,
                                 modifier = Modifier.animateItem()
                             )
                         }
@@ -536,6 +539,9 @@ private fun TopPlaylistHeader(
     downloadState: Int,
     onShowRemoveDownloadDialog: () -> Unit,
     menuState: app.riynkk.alya.ui.component.MenuState,
+    playlistPlaybackKey: String,
+    isCurrentPlaylistPlaying: Boolean,
+    isPlaying: Boolean,
     modifier: Modifier = Modifier
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
