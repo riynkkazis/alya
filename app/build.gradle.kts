@@ -99,7 +99,7 @@ abstract class GenerateProtoTask : DefaultTask() {
         logger.lifecycle("Protobuf files generated successfully")
     }
 }
-
+//v9.21.0c166
 android {
     namespace = "app.riynkk.alya"
     compileSdk = 37
@@ -108,8 +108,8 @@ android {
         applicationId = applicationIdOverride ?: baseApplicationId
         minSdk = 26
         targetSdk = 36
-        versionCode = providers.gradleProperty("alyaVersionCode").orNull?.toInt() ?: 166
-        versionName = providers.gradleProperty("alyaVersionName").orNull ?: "9.21.0"
+        versionCode = providers.gradleProperty("alyaVersionCode").orNull?.toInt() ?: 30
+        versionName = providers.gradleProperty("alyaVersionName").orNull ?: "1.21.0"
         resValue("string", "app_name", appNameOverride ?: "Alya")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
