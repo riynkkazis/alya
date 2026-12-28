@@ -101,11 +101,11 @@ a{color:inherit}
 .glow::before,.glow::after{content:'';position:absolute;border-radius:50%}
 .glow::before{
   width:880px;height:880px;top:-380px;left:-300px;
-  background:radial-gradient(circle closest-side,rgba(255,167,38,.20),rgba(255,167,38,0));
+  background:radial-gradient(circle closest-side,rgba(181,45,82,.20),rgba(181,45,82,0));
 }
 .glow::after{
   width:760px;height:760px;top:26%;right:-340px;
-  background:radial-gradient(circle closest-side,rgba(255,112,67,.14),rgba(255,112,67,0));
+  background:radial-gradient(circle closest-side,rgba(128,0,32,.14),rgba(128,0,32,0));
 }
 
 /* ── nav ──────────────────────────────────────────────── */
@@ -127,7 +127,7 @@ nav{
   font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;
   transition:transform .25s, box-shadow .25s;
 }
-.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,140,50,.36)}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(157,27,67,.36)}
 /* The language picker: quiet, outlined, so the amber pill stays the thing to press. */
 .lang{position:relative;border:0;padding:0;margin:0;background:none;border-radius:0}
 .lang[open]{border-color:transparent}
@@ -140,7 +140,7 @@ nav{
 }
 .lang summary::-webkit-details-marker{display:none}
 .lang summary .ic{width:17px;height:17px}
-.lang summary:hover,.lang[open] summary{border-color:var(--amber);color:var(--amber);background:rgba(255,167,38,.07)}
+.lang summary:hover,.lang[open] summary{border-color:var(--amber);color:var(--amber);background:rgba(181,45,82,.07)}
 .lang summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .lang ul{
   position:absolute;right:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;z-index:60;
@@ -148,7 +148,7 @@ nav{
   background:#151210;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.5);
 }
 .lang li a{display:block;padding:9px 12px;border-radius:10px;color:var(--cream);text-decoration:none;font-size:14.5px}
-.lang li a:hover,.lang li a:focus-visible{background:rgba(255,167,38,.1);color:var(--amber);outline:none}
+.lang li a:hover,.lang li a:focus-visible{background:rgba(181,45,82,.1);color:var(--amber);outline:none}
 .lang li a[aria-current]{color:var(--amber);font-weight:600}
 
 /* Starring, asked for beside the thing being starred rather than in the menu bar. */
@@ -305,10 +305,10 @@ nav{
 }
 .strip div{
   display:flex;align-items:center;gap:12px;font-size:14.5px;color:var(--cream);font-weight:400;
-  padding:13px 16px;border-radius:var(--r-sm);background:rgba(255,167,38,.05);
-  border:1px solid rgba(255,167,38,.10);transition:border-color .25s,background .25s,transform .25s;
+  padding:13px 16px;border-radius:var(--r-sm);background:rgba(181,45,82,.05);
+  border:1px solid rgba(181,45,82,.10);transition:border-color .25s,background .25s,transform .25s;
 }
-.strip div:hover{background:rgba(255,167,38,.09);border-color:rgba(255,167,38,.26);transform:translateY(-2px)}
+.strip div:hover{background:rgba(181,45,82,.09);border-color:rgba(181,45,82,.26);transform:translateY(-2px)}
 .strip em{font-style:normal;font-size:20px}
 
 /* ── sections ─────────────────────────────────────────── */
@@ -324,7 +324,7 @@ section{position:relative;z-index:1;padding:84px 0}
   background:var(--coal);border:1px solid var(--line);border-radius:var(--r-md);
   padding:32px;transition:transform .3s,border-color .3s;position:relative;overflow:hidden;
 }
-.card:hover{border-color:rgba(255,167,38,.42)}
+.card:hover{border-color:rgba(181,45,82,.42)}
 .card h3{font-family:'Outfit',sans-serif;font-weight:600;font-size:23px;margin:0 0 6px}
 .card .ver{color:var(--amber);font-size:14px;font-weight:500;margin-bottom:16px}
 .card p{color:var(--dim);font-size:15.5px;margin:0 0 22px;min-height:66px}
@@ -340,7 +340,7 @@ svg.mark{
   background:var(--flame);color:#FFFFFF;font-weight:600;font-size:15px;text-decoration:none;
   transition:transform .25s,box-shadow .25s;
 }
-.dl:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,140,50,.34)}
+.dl:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(157,27,67,.34)}
 .dl.ghost{background:transparent;border:1px solid var(--line);color:var(--dim);font-weight:400}
 .betaget{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .betaget .dl{width:100%;justify-content:center;margin-top:8px}
@@ -348,8 +348,8 @@ svg.mark{
 .betaget p{color:var(--dim);font-size:13.5px;line-height:1.5;margin:14px 0 0}
 .beta{
   margin-top:26px;
-  border:1px solid rgba(255,167,38,.38);border-radius:22px;padding:30px;
-  background:linear-gradient(180deg,rgba(255,167,38,.09),rgba(255,167,38,.02));
+  border:1px solid rgba(181,45,82,.38);border-radius:22px;padding:30px;
+  background:linear-gradient(180deg,rgba(181,45,82,.09),rgba(181,45,82,.02));
   display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;align-items:start;
 }
 .beta h3{font-family:'Outfit',sans-serif;font-weight:600;font-size:22px;margin:0 0 8px}
@@ -358,10 +358,10 @@ svg.mark{
   /* The page already has a .tag that pins itself to a corner; this one sits in the text. */
   position:static;
   display:inline-flex;align-items:center;gap:7px;margin-bottom:12px;padding:5px 12px;border-radius:99px;
-  background:rgba(255,167,38,.16);color:var(--amber);font-size:12.5px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;
+  background:rgba(181,45,82,.16);color:var(--amber);font-size:12.5px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;
 }
 .beta .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.beta .links a{color:var(--amber);font-size:14.5px;text-decoration:none;border-bottom:1px solid rgba(255,167,38,.35)}
+.beta .links a{color:var(--amber);font-size:14.5px;text-decoration:none;border-bottom:1px solid rgba(181,45,82,.35)}
 .beta .links a:hover{border-bottom-color:var(--amber)}
 .notes-head{font-family:'Outfit',sans-serif;font-size:14px;font-weight:600;color:var(--amber);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
 .notes-head:first-child{margin-top:0}
@@ -445,7 +445,7 @@ ul.notes li{color:var(--dim);font-size:14.5px;line-height:1.5;margin-bottom:6px}
 .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
 .f{background:var(--coal);border:1px solid var(--line);border-radius:var(--r-md);padding:26px;
    transition:transform .3s,border-color .3s}
-.f:hover{border-color:rgba(255,167,38,.38)}
+.f:hover{border-color:rgba(181,45,82,.38)}
 .f em{font-style:normal;font-size:27px;display:block;margin-bottom:13px}
 .f h4{font-family:'Outfit',sans-serif;font-weight:600;font-size:17.5px;margin:0 0 7px}
 .f p{color:var(--dim);font-size:14.5px;margin:0;line-height:1.55}
@@ -460,7 +460,7 @@ ul.notes li{color:var(--dim);font-size:14.5px;line-height:1.5;margin-bottom:6px}
 /* ── roadmap: three lanes, the last two link to their vote posts ── */
 .rm-lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
 .rm-lane{background:var(--coal);border:1px solid var(--line);border-radius:var(--r-md);padding:24px 22px 10px}
-.rm-lane.next{background:linear-gradient(160deg,rgba(255,167,38,.13),rgba(255,112,67,.03) 55%,var(--coal));border-color:rgba(255,167,38,.34)}
+.rm-lane.next{background:linear-gradient(160deg,rgba(181,45,82,.13),rgba(128,0,32,.03) 55%,var(--coal));border-color:rgba(181,45,82,.34)}
 .rm-h{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-family:'Outfit',sans-serif;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cream)}
 .rm-h small{margin-left:auto;color:var(--dim);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:none;font-variant-numeric:tabular-nums}
 .rm-dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
@@ -485,7 +485,7 @@ a.rm-row:hover .rm-vote,a.rm-row:focus-visible .rm-vote{border-color:var(--amber
 .rm-cta .ic{width:17px;height:17px;stroke-width:2.2}
 .rm-cta a.rm-primary{background:var(--flame);border-color:transparent;color:#FFFFFF}
 .rm-cta a.rm-primary:hover{color:#FFFFFF;box-shadow:0 14px 30px rgba(128,0,32,.32)}
-@keyframes rmPulse{0%{box-shadow:0 0 0 0 rgba(255,167,38,.55)}70%{box-shadow:0 0 0 9px rgba(255,167,38,0)}100%{box-shadow:0 0 0 0 rgba(255,167,38,0)}}
+@keyframes rmPulse{0%{box-shadow:0 0 0 0 rgba(181,45,82,.55)}70%{box-shadow:0 0 0 9px rgba(181,45,82,0)}100%{box-shadow:0 0 0 0 rgba(181,45,82,0)}}
 @media (prefers-reduced-motion:reduce){.next .rm-dot{animation:none}}
 
 /* ── help Alya grow: the feature cards again, as things to do ── */
@@ -507,8 +507,8 @@ a.rm-row:hover .rm-vote,a.rm-row:focus-visible .rm-vote{border-color:var(--amber
 /* ── the lyrics demo: the one feature worth showing in motion ── */
 .stage{
   display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:0;
-  border:1px solid rgba(255,167,38,.09);border-radius:var(--r-lg);overflow:hidden;
-  background:linear-gradient(160deg,rgba(255,167,38,.05),transparent 55%),var(--coal);
+  border:1px solid rgba(181,45,82,.09);border-radius:var(--r-lg);overflow:hidden;
+  background:linear-gradient(160deg,rgba(181,45,82,.05),transparent 55%),var(--coal);
   box-shadow:0 34px 90px -30px color-mix(in srgb,var(--accent,#B52D52) 42%,transparent);
   transition:background .9s ease,box-shadow .9s ease;
 }
@@ -585,11 +585,11 @@ a.rm-row:hover .rm-vote,a.rm-row:focus-visible .rm-vote{border-color:var(--amber
   position:absolute;top:18px;right:18px;z-index:2;
   display:inline-flex;align-items:center;gap:6px;
   padding:6px 12px;border-radius:99px;cursor:pointer;
-  background:rgba(255,167,38,.07);border:1px solid rgba(255,167,38,.16);
+  background:rgba(181,45,82,.07);border:1px solid rgba(181,45,82,.16);
   color:var(--dim);font-family:'Outfit',sans-serif;font-size:12.5px;
   transition:color .25s,border-color .25s,background .25s;
 }
-.howto:hover{color:var(--amber);border-color:rgba(255,167,38,.4);background:rgba(255,167,38,.12)}
+.howto:hover{color:var(--amber);border-color:rgba(181,45,82,.4);background:rgba(181,45,82,.12)}
 .howto:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .howto svg{width:14px;height:14px;stroke-width:1.9}
 
@@ -613,12 +613,12 @@ dialog.guide::backdrop{background:rgba(6,5,4,.72);backdrop-filter:blur(4px)}
 .guide-body li{color:var(--dim);font-size:15px;line-height:1.6}
 .guide-body li b{color:var(--cream);font-weight:600}
 .guide-body code{
-  background:rgba(255,167,38,.09);border:1px solid rgba(128,0,32,.28);border-radius:6px;
+  background:rgba(181,45,82,.09);border:1px solid rgba(128,0,32,.28);border-radius:6px;
   padding:2px 7px;font-size:13.5px;color:var(--amber);
 }
 .guide-note{
   margin:20px 0 0;padding:14px 16px;border-radius:var(--r-sm);
-  background:rgba(255,167,38,.06);border:1px solid rgba(255,167,38,.13);
+  background:rgba(181,45,82,.06);border:1px solid rgba(181,45,82,.13);
   color:var(--dim);font-size:14px;line-height:1.6;
 }
 .guide-note b{color:var(--amber)}
@@ -637,15 +637,15 @@ dialog.guide::backdrop{background:rgba(6,5,4,.72);backdrop-filter:blur(4px)}
 .pick{display:flex;flex-direction:column;gap:11px}
 .pick a{
   display:flex;align-items:center;gap:15px;padding:15px 17px;border-radius:var(--r-sm);
-  background:rgba(255,167,38,.05);border:1px solid rgba(255,167,38,.12);
+  background:rgba(181,45,82,.05);border:1px solid rgba(181,45,82,.12);
   text-decoration:none;transition:border-color .25s,background .25s,transform .25s;
 }
-.pick a:hover{background:rgba(255,167,38,.1);border-color:rgba(255,167,38,.32);transform:translateY(-2px)}
+.pick a:hover{background:rgba(181,45,82,.1);border-color:rgba(181,45,82,.32);transform:translateY(-2px)}
 .pick b{display:block;font-family:'Outfit',sans-serif;font-weight:600;font-size:15.5px;color:var(--cream)}
 .pick span{display:block;color:var(--dim);font-size:13.5px;line-height:1.5;margin-top:3px}
 .pick em{
   font-style:normal;flex:0 0 auto;font-family:'Outfit',sans-serif;font-weight:600;font-size:12px;
-  color:var(--amber);background:rgba(255,167,38,.1);border:1px solid rgba(255,167,38,.18);
+  color:var(--amber);background:rgba(181,45,82,.1);border:1px solid rgba(181,45,82,.18);
   border-radius:99px;padding:5px 11px;
 }
 
@@ -653,9 +653,9 @@ dialog.guide::backdrop{background:rgba(6,5,4,.72);backdrop-filter:blur(4px)}
    Scroll position drawn as a seek bar, because that is what scrolling
    through a page about a music player ought to feel like. */
 .seek{position:absolute;left:0;right:0;bottom:-1px;height:3px;
-      background:rgba(255,167,38,.10);z-index:60;overflow:hidden}
+      background:rgba(181,45,82,.10);z-index:60;overflow:hidden}
 .seek i{display:block;height:100%;width:0;background:var(--flame);position:relative;
-        box-shadow:0 0 14px rgba(255,167,38,.65)}
+        box-shadow:0 0 14px rgba(181,45,82,.65)}
 .seek i::after{
   content:'';position:absolute;right:-4px;top:50%;transform:translateY(-50%);
   width:9px;height:9px;border-radius:50%;background:#F7DCE4;box-shadow:0 0 12px #B52D52;
@@ -721,7 +721,7 @@ details{
   background:var(--coal);border:1px solid var(--line);border-radius:var(--r-md);
   padding:20px 24px;transition:border-color .25s;height:fit-content;
 }
-details[open]{border-color:rgba(255,167,38,.3)}
+details[open]{border-color:rgba(181,45,82,.3)}
 summary{
   cursor:pointer;list-style:none;font-family:'Outfit',sans-serif;font-weight:600;font-size:16.5px;
   display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--cream);
@@ -762,12 +762,12 @@ details a{color:var(--amber)}
 /* ── the person behind it ─────────────────────────────── */
 .maker{
   position:relative;display:grid;grid-template-columns:auto 1fr;gap:38px;align-items:center;
-  background:linear-gradient(140deg,rgba(255,167,38,.10),rgba(255,112,67,.04) 46%,transparent);
+  background:linear-gradient(140deg,rgba(181,45,82,.10),rgba(128,0,32,.04) 46%,transparent);
   border:1px solid var(--line);border-radius:var(--r-lg);padding:44px 48px;overflow:hidden;
 }
 .maker::after{
   content:'';position:absolute;inset:-1px;border-radius:var(--r-lg);pointer-events:none;
-  background:linear-gradient(120deg,transparent 30%,rgba(255,167,38,.5),transparent 70%);
+  background:linear-gradient(120deg,transparent 30%,rgba(181,45,82,.5),transparent 70%);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
   -webkit-mask-composite:xor;mask-composite:exclude;padding:1px;
 }
@@ -851,12 +851,12 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
 }
 .cmp table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
 .cmp th,.cmp td{
-  padding:15px 18px;text-align:left;border-bottom:1px solid rgba(255,167,38,.09);
+  padding:15px 18px;text-align:left;border-bottom:1px solid rgba(181,45,82,.09);
   white-space:nowrap;
 }
 .cmp thead th{
   font-family:'Outfit',sans-serif;font-weight:600;font-size:14px;letter-spacing:.02em;
-  color:var(--dim);background:rgba(255,167,38,.04);position:sticky;top:0;
+  color:var(--dim);background:rgba(181,45,82,.04);position:sticky;top:0;
 }
 .cmp thead th.us{color:var(--amber)}
 /* the row label stays put while the competitor columns scroll under it,
@@ -867,8 +867,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
 .cmp thead th:first-child{z-index:3;background:#191413}
 .cmp tbody th{font-weight:400;color:var(--cream);white-space:normal;min-width:210px}
 .cmp td{color:var(--dim)}
-.cmp td.us{color:var(--cream);font-weight:500;background:rgba(255,167,38,.055)}
-.cmp thead th.us{background:rgba(255,167,38,.10)}
+.cmp td.us{color:var(--cream);font-weight:500;background:rgba(181,45,82,.055)}
+.cmp thead th.us{background:rgba(181,45,82,.10)}
 .cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
 .cmp .y{color:var(--amber);font-weight:600}
 .cmp .n{color:#B8A6AD}
@@ -880,7 +880,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
 .prose{max-width:74ch;margin-top:26px;display:flex;flex-direction:column;gap:18px}
 .prose p{margin:0;color:var(--dim);font-size:16.5px;line-height:1.72}
 .prose p b{color:var(--cream);font-weight:600}
-.prose a{color:var(--amber);text-decoration:none;border-bottom:1px solid rgba(255,167,38,.35)}
+.prose a{color:var(--amber);text-decoration:none;border-bottom:1px solid rgba(181,45,82,.35)}
 .prose a:hover{border-bottom-color:var(--amber)}
 </style>
 <!-- Tells a search engine this is a free Android music player rather than
