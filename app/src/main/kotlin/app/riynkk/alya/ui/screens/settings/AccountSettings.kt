@@ -582,7 +582,9 @@ fun AccountSettings(
 
             Spacer(Modifier.height(18.dp))
 
-            app.riynkk.alya.ui.component.DeveloperApps()
+            if (app.riynkk.alya.ui.component.SHOW_DEVELOPER_APPS) {
+                app.riynkk.alya.ui.component.DeveloperApps()
+            }
 
             Spacer(Modifier.height(10.dp))
 

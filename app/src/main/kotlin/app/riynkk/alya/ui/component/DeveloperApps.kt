@@ -5,6 +5,8 @@
 
 package app.riynkk.alya.ui.component
 
+internal const val SHOW_DEVELOPER_APPS = false
+
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image

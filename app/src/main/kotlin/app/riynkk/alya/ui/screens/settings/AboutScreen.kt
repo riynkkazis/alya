@@ -212,7 +212,9 @@ fun AboutScreen(
 
                 Spacer(Modifier.height(22.dp))
 
-                app.riynkk.alya.ui.component.DeveloperApps()
+                if (app.riynkk.alya.ui.component.SHOW_DEVELOPER_APPS) {
+                    app.riynkk.alya.ui.component.DeveloperApps()
+                }
 
                 Spacer(Modifier.height(22.dp))
 
