@@ -139,7 +139,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                         .clip(CircleShape)
                         .background(
                             if (active) {
-                                Brush.horizontalGradient(listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary))
+                                Brush.horizontalGradient(listOf(rymThemeColor, rymThemeColor))
                             } else {
                                 Brush.horizontalGradient(
                                     listOf(Color.White.copy(alpha = 0.22f), Color.White.copy(alpha = 0.22f)),
@@ -182,7 +182,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                 Brush.verticalGradient(
                     listOf(
                         Color.Black,
-                        lerp(Color.Black, MaterialTheme.colorScheme.primary, 0.14f),
+                        lerp(Color.Black, rymThemeColor, 0.14f),
                         Color.Black,
                     ),
                 ),
