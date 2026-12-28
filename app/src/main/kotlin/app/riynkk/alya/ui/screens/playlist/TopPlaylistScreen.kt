@@ -91,6 +91,7 @@ import app.riynkk.alya.ui.component.DefaultDialog
 import app.riynkk.alya.ui.component.DraggableScrollbar
 import app.riynkk.alya.ui.component.EmptyPlaceholder
 import app.riynkk.alya.ui.component.IconButton
+import app.riynkk.alya.ui.component.PlaylistPlayButton
 import app.riynkk.alya.ui.component.LocalMenuState
 import app.riynkk.alya.ui.component.SongListItem
 import app.riynkk.alya.ui.component.SortHeader
@@ -114,6 +115,7 @@ fun TopPlaylistScreen(
     val playerConnection = LocalPlayerConnection.current ?: return
     val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
+    val currentQueueKey by playerConnection.currentQueueKey.collectAsStateWithLifecycle()
     val maxSize = viewModel.top
 
     val songs by viewModel.topSongs.collectAsStateWithLifecycle(null)
@@ -178,6 +180,8 @@ fun TopPlaylistScreen(
 
     val sortType by viewModel.topPeriod.collectAsStateWithLifecycle()
     val name = stringResource(R.string.my_top) + " $maxSize"
+    val playlistPlaybackKey = remember(maxSize, sortType) { "top-playlist:$maxSize:$sortType" }
+    val isCurrentPlaylistPlaying = isPlaying && currentQueueKey == playlistPlaybackKey
 
     val downloadUtil = LocalDownloadUtil.current
     var downloadState by remember { mutableIntStateOf(Download.STATE_STOPPED) }
@@ -359,7 +363,8 @@ fun TopPlaylistScreen(
                                                 ListQueue(
                                                     title = name,
                                                     items = songs!!.map { it.toMediaItem() },
-                                                    startIndex = songs!!.indexOfFirst { it.id == song.id }
+                                                    startIndex = songs!!.indexOfFirst { it.id == song.id },
+                                                    playbackKey = playlistPlaybackKey,
                                                 ),
                                             )
                                         }
@@ -608,6 +613,7 @@ private fun TopPlaylistHeader(
                         ListQueue(
                             title = name,
                             items = songs.shuffled().map { it.toMediaItem() },
+                            playbackKey = playlistPlaybackKey,
                         ),
                     )
                 },
@@ -627,32 +633,19 @@ private fun TopPlaylistHeader(
                 }
             }
 
-            // Play Button - Larger primary circular button
-            Surface(
+            PlaylistPlayButton(
+                isPlaying = isCurrentPlaylistPlaying,
                 onClick = {
-                    playerConnection.playQueue(
+                    playerConnection.playOrToggleQueue(
                         ListQueue(
                             title = name,
                             items = songs.map { it.toMediaItem() },
+                            playbackKey = playlistPlaybackKey,
                         ),
+                        isCurrentlyPlaying = isPlaying,
                     )
                 },
-                color = MaterialTheme.colorScheme.primary,
-                shape = androidx.compose.foundation.shape.CircleShape,
-                modifier = Modifier.size(72.dp)
-            ) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier.fillMaxSize()
-                ) {
-                    Icon(
-                        painter = painterResource(R.drawable.play),
-                        contentDescription = stringResource(R.string.play),
-                        tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(32.dp)
-                    )
-                }
-            }
+            )
 
             // Menu Button - Smaller secondary button
             androidx.compose.material3.Surface(
