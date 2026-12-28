@@ -86,6 +86,7 @@ import app.riynkk.alya.ui.screens.settings.MockPhoneWidth
 import app.riynkk.alya.ui.screens.settings.MockPhoneHeight
 import app.riynkk.alya.ui.screens.settings.ThemePhonePreview
 import app.riynkk.alya.ui.theme.AlyaTheme
+import app.riynkk.alya.ui.theme.rymGradientEnd
 import app.riynkk.alya.ui.theme.rymThemeColor
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
@@ -139,7 +140,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                         .clip(CircleShape)
                         .background(
                             if (active) {
-                                Brush.horizontalGradient(listOf(rymThemeColor, rymThemeColor))
+                                Brush.horizontalGradient(listOf(rymThemeColor, rymGradientEnd))
                             } else {
                                 Brush.horizontalGradient(
                                     listOf(Color.White.copy(alpha = 0.22f), Color.White.copy(alpha = 0.22f)),
