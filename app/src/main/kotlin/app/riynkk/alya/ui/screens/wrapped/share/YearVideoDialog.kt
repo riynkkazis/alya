@@ -47,6 +47,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -92,7 +93,6 @@ import kotlinx.coroutines.withContext
 import timber.log.Timber
 import java.io.File
 
-internal val Amber = Color(0xFFFFA726)
 internal val Ink = Color(0xFF0E0B09)
 internal val Soft = Color.White.copy(alpha = .68f)
 
@@ -226,7 +226,7 @@ fun YearVideoDialog(
                     label = "stage",
                 ) { _ ->
                     when (val s = stage) {
-                        Stage.Loading -> Centered { CircularProgressIndicator(color = Amber); Spacer(Modifier.height(16.dp)); Note(stringResource(R.string.year_video_getting_ready)) }
+                        Stage.Loading -> Centered { CircularProgressIndicator(color = MaterialTheme.colorScheme.primary); Spacer(Modifier.height(16.dp)); Note(stringResource(R.string.year_video_getting_ready)) }
                         Stage.NotEnough -> Centered { Note(stringResource(R.string.year_video_need_five)) }
                         Stage.Failed ->
                             Centered {
@@ -239,7 +239,7 @@ fun YearVideoDialog(
                                 Spacer(Modifier.height(12.dp))
                                 Text(
                                     "ALYA · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
-                                    color = Amber,
+                                    color = MaterialTheme.colorScheme.primary,
                                     fontSize = 12.sp,
                                     fontWeight = FontWeight.Bold,
                                     letterSpacing = 2.5.sp,
@@ -332,17 +332,17 @@ private fun Making(
         }
         Spacer(Modifier.height(26.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(GLYPHS[tick % GLYPHS.size], color = Amber, fontSize = 20.sp, fontWeight = FontWeight.Bold, modifier = Modifier.width(28.dp))
+            Text(GLYPHS[tick % GLYPHS.size], color = MaterialTheme.colorScheme.primary, fontSize = 20.sp, fontWeight = FontWeight.Bold, modifier = Modifier.width(28.dp))
             Text("${verbs[(tick / 12) % verbs.size]}…", color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.width(10.dp))
-            Text("${(progress * 100).toInt()}%", color = Amber, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+            Text("${(progress * 100).toInt()}%", color = MaterialTheme.colorScheme.primary, fontSize = 15.sp, fontWeight = FontWeight.Bold)
         }
         Spacer(Modifier.height(8.dp))
         Text(step, color = Soft, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(horizontal = 24.dp))
         Spacer(Modifier.height(14.dp))
         LinearProgressIndicator(
             progress = { progress },
-            color = Amber,
+            color = MaterialTheme.colorScheme.primary,
             trackColor = Color.White.copy(alpha = .14f),
             modifier = Modifier.fillMaxWidth(.7f).height(6.dp).clip(RoundedCornerShape(3.dp)),
         )
@@ -424,13 +424,13 @@ private fun ThemeCard(
                 .aspectRatio(9f / 16f)
                 .clip(RoundedCornerShape(14.dp))
                 .background(Color.White.copy(alpha = .06f))
-                .border(if (selected) 2.5.dp else 1.dp, if (selected) Amber else Color.White.copy(alpha = .12f), RoundedCornerShape(14.dp)),
+                .border(if (selected) 2.5.dp else 1.dp, if (selected) MaterialTheme.colorScheme.primary else Color.White.copy(alpha = .12f), RoundedCornerShape(14.dp)),
             contentAlignment = Alignment.Center,
         ) {
             if (preview != null) {
                 Image(preview.asImageBitmap(), name, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
             } else {
-                CircularProgressIndicator(color = Amber, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
+                CircularProgressIndicator(color = MaterialTheme.colorScheme.primary, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
             }
             // Already made: Create shows it at once.
             if (ready) {
@@ -444,13 +444,13 @@ private fun ThemeCard(
                             .align(Alignment.TopEnd)
                             .padding(6.dp)
                             .clip(RoundedCornerShape(50))
-                            .background(Amber)
+                            .background(MaterialTheme.colorScheme.primary)
                             .padding(horizontal = 8.dp, vertical = 2.dp),
                 )
             }
         }
         Spacer(Modifier.height(8.dp))
-        Text(name, color = if (selected) Amber else Color.White, fontSize = 14.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium)
+        Text(name, color = if (selected) MaterialTheme.colorScheme.primary else Color.White, fontSize = 14.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium)
         // While this look is being made: a thin bar, gone once it is Ready. The space stays, so
         // the row never jumps.
         Spacer(Modifier.height(8.dp))
@@ -459,7 +459,7 @@ private fun ThemeCard(
                 val p by render.progress.collectAsState()
                 LinearProgressIndicator(
                     progress = { p },
-                    color = Amber,
+                    color = MaterialTheme.colorScheme.primary,
                     trackColor = Color.White.copy(alpha = .14f),
                     drawStopIndicator = {},
                     gapSize = 0.dp,
@@ -491,14 +491,14 @@ internal fun Pill(
         Button(
             onClick = onClick,
             shape = RoundedCornerShape(28.dp),
-            colors = ButtonDefaults.buttonColors(containerColor = Amber, contentColor = Color(0xFF1A0E00)),
+            colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary, contentColor = MaterialTheme.colorScheme.onPrimary),
             modifier = modifier.height(54.dp),
         ) { Text(text, fontWeight = FontWeight.Bold, fontSize = 16.sp) }
     } else {
         OutlinedButton(
             onClick = onClick,
             shape = RoundedCornerShape(28.dp),
-            border = BorderStroke(1.5.dp, Amber),
+            border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary),
             colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
             modifier = modifier.height(54.dp),
         ) { Text(text, fontWeight = FontWeight.Bold, fontSize = 16.sp) }
