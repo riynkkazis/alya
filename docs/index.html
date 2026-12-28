@@ -1197,6 +1197,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
         <button class="dl" type="button" data-pick="android">Download APK</button>
         <a id="dlAndroidCast" hidden href="https://github.com/riynkkazis/alya/releases/latest"></a>
         <a id="dlAndroidFoss" hidden href="https://github.com/riynkkazis/alya/releases/latest"></a>
+        <a id="dlAndroidIzzy" hidden href="https://github.com/riynkkazis/alya/releases/latest"></a>
       </article>
 
       <article class="card rise">
@@ -2063,6 +2064,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hove
         <a href="${href(plainId)}"><span style="flex:1"><b>Without Google</b>
           <span>For a phone with no Google services (de-Googled, LineageOS, a Huawei).
           The same app, without playing to a television.</span></span>${sizeOf(plainId)}</a>
+        <a href="${href("dlAndroidIzzy")}"><span style="flex:1"><b>IzzyOnDroid</b>
+          <span>For installing Alya through the IzzyOnDroid repository. Choose this build if you use IzzyOnDroid.</span></span>${sizeOf("dlAndroidIzzy")}</a>
       </div>
       <p class="guide-note">Not sure? Take <b>the usual one</b>. Take <b>Without Google</b> only if
       your phone has no Google services, or you would rather keep them out of it.</p>`;
@@ -2237,14 +2240,17 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hove
   const assetLike = (rel, test) => ((rel && rel.assets) || []).find(a => test(a.name));
   const isGms = n => /-gms/i.test(n) && /\.apk$/i.test(n);
   const isPlain = n => /\.apk$/i.test(n) && !/-gms|-izzy/i.test(n);
+  const isIzzy = n => /-izzy/i.test(n) && /\.apk$/i.test(n);
 
   const buildsOf = rel => {
-    const gms = assetLike(rel, isGms), plain = assetLike(rel, isPlain);
+    const gms = assetLike(rel, isGms), plain = assetLike(rel, isPlain), izzy = assetLike(rel, isIzzy);
     return {
       cast: gms && gms.browser_download_url,
       castSize: mb(gms && gms.size),
       plain: plain && plain.browser_download_url,
       plainSize: mb(plain && plain.size),
+      izzy: izzy && izzy.browser_download_url,
+      izzySize: mb(izzy && izzy.size),
     };
   };
 
@@ -2318,6 +2324,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hove
   const applyVersions = v => {
     setHref('dlAndroidCast', v.androidCast, v.androidCastSize);
     setHref('dlAndroidFoss', v.androidPlain, v.androidPlainSize);
+    setHref('dlAndroidIzzy', v.androidIzzy, v.androidIzzySize);
     applyBeta(v.beta);
     if (v.android) setText('verAndroid', 'Version ' + v.android + (v.androidSize ? ' · ' + v.androidSize : '') + ' · Android 8+');
     // The desktop version is written in the page: GitHub's release list stops at an
@@ -2345,6 +2352,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hove
       androidCastSize: android.castSize,
       androidPlain: android.plain,
       androidPlainSize: android.plainSize,
+      androidIzzy: android.izzy,
+      androidIzzySize: android.izzySize,
       beta: ahead
         ? {
             tag: ahead.tag_name,
