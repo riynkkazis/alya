@@ -126,9 +126,12 @@ fun AlbumScreen(
 
     val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
+    val currentQueueKey by playerConnection.currentQueueKey.collectAsStateWithLifecycle()
 
     val playlistId by viewModel.playlistId.collectAsStateWithLifecycle()
     val albumWithSongs by viewModel.albumWithSongs.collectAsStateWithLifecycle()
+    val albumPlaybackKey = "local-album:${albumWithSongs?.album?.id.orEmpty()}"
+    val isCurrentAlbumPlaying = albumWithSongs != null && isPlaying && currentQueueKey == albumPlaybackKey
     val otherVersions by viewModel.otherVersions.collectAsStateWithLifecycle()
     val hideExplicit by rememberPreference(key = HideExplicitKey, defaultValue = false)
     val hideVideoSongs by rememberPreference(key = HideVideoSongsKey, defaultValue = false)
@@ -326,18 +329,23 @@ fun AlbumScreen(
                         },
                         onPlay = {
                             if (!isListenTogetherGuest) {
-                                playerConnection.service.getAutomix(playlistId)
-                                playerConnection.playQueue(
+                                if (currentQueueKey != albumPlaybackKey) {
+                                    playerConnection.service.getAutomix(playlistId)
+                                }
+                                playerConnection.playOrToggleQueue(
                                     LocalAlbumRadio(albumWithSongs),
+                                    isCurrentlyPlaying = isPlaying,
                                 )
                             }
                         },
+                        isPlaying = isCurrentAlbumPlaying,
                         onShuffle = {
                             if (!isListenTogetherGuest) {
                                 playerConnection.playQueue(
                                     ListQueue(
                                         title = albumWithSongs.album.title,
                                         items = albumWithSongs.songs.shuffled().map { it.toMediaItem() },
+                                        playbackKey = albumPlaybackKey,
                                     ),
                                 )
                             }
