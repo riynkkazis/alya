@@ -115,6 +115,7 @@ import app.riynkk.alya.ui.component.DraggableScrollbar
 import app.riynkk.alya.ui.component.EmptyPlaceholder
 import app.riynkk.alya.ui.component.HideOnScrollFAB
 import app.riynkk.alya.ui.component.IconButton
+import app.riynkk.alya.ui.component.PlaylistPlayButton
 import app.riynkk.alya.ui.component.LocalMenuState
 import app.riynkk.alya.ui.component.SongListItem
 import app.riynkk.alya.ui.component.SortHeader
@@ -159,6 +160,10 @@ fun AutoPlaylistScreen(
                 "local" -> stringResource(R.string.local_music)
                 else -> stringResource(R.string.offline)
             }
+
+    val playlistPlaybackKey = remember(viewModel.playlist, viewModel.folder) {
+        "auto-playlist:${viewModel.playlist}:${viewModel.folder.orEmpty()}"
+    }
 
     val songs by viewModel.likedSongs.collectAsStateWithLifecycle(null)
 
@@ -551,6 +556,7 @@ fun AutoPlaylistScreen(
                         item(key = "playlist_header") {
                             AutoPlaylistHeader(
                                 name = playlist,
+                                playbackKey = playlistPlaybackKey,
                                 songs = songs!!,
                                 likeLength = likeLength,
                                 downloadState = downloadState,
@@ -643,6 +649,7 @@ fun AutoPlaylistScreen(
                                                         title = playlist,
                                                         items = songs!!.map { it.toMediaItem() },
                                                         startIndex = songs!!.indexOfFirst { it.id == song.id },
+                                                        playbackKey = playlistPlaybackKey,
                                                     ),
                                                 )
                                             }
@@ -897,10 +904,14 @@ private fun AutoPlaylistHeader(
     onShowRemoveDownloadDialog: () -> Unit,
     menuState: app.riynkk.alya.ui.component.MenuState,
     canDownload: Boolean,
+    playbackKey: String,
     modifier: Modifier = Modifier,
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
     val context = LocalContext.current
+    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val currentQueueKey by playerConnection.currentQueueKey.collectAsStateWithLifecycle()
+    val isCurrentPlaylistPlaying = isPlaying && currentQueueKey == playbackKey
 
     Column(
         modifier =
@@ -1011,6 +1022,7 @@ private fun AutoPlaylistHeader(
                         ListQueue(
                             title = name,
                             items = songs.shuffled().map { it.toMediaItem() },
+                            playbackKey = playbackKey,
                         ),
                     )
                 },
@@ -1030,32 +1042,19 @@ private fun AutoPlaylistHeader(
                 }
             }
 
-            // Play Button - Larger primary circular button
-            Surface(
+            PlaylistPlayButton(
+                isPlaying = isCurrentPlaylistPlaying,
                 onClick = {
-                    playerConnection.playQueue(
+                    playerConnection.playOrToggleQueue(
                         ListQueue(
                             title = name,
                             items = songs.map { it.toMediaItem() },
+                            playbackKey = playbackKey,
                         ),
+                        isCurrentlyPlaying = isPlaying,
                     )
                 },
-                color = MaterialTheme.colorScheme.primary,
-                shape = androidx.compose.foundation.shape.CircleShape,
-                modifier = Modifier.size(72.dp),
-            ) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier.fillMaxSize(),
-                ) {
-                    Icon(
-                        painter = painterResource(R.drawable.play),
-                        contentDescription = stringResource(R.string.play),
-                        tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(32.dp),
-                    )
-                }
-            }
+            )
 
             // Menu Button - Smaller secondary button
             Surface(
