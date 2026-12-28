@@ -370,7 +370,7 @@ private fun OnboardWords(page: OnboardPage) {
 @Composable
 private fun OnboardInterior(screen: OnboardScreen) {
     // Keep every onboarding phone mock aligned with the active Alya theme.
-    val accent = MaterialTheme.colorScheme.primary
+    val accent = rymThemeColor
     val pureBlack = true
     when (screen) {
         OnboardScreen.HOME ->
