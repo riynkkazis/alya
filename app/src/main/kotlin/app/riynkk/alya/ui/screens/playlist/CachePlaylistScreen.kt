@@ -89,6 +89,7 @@ import app.riynkk.alya.playback.queues.ListQueue
 import app.riynkk.alya.ui.component.DraggableScrollbar
 import app.riynkk.alya.ui.component.EmptyPlaceholder
 import app.riynkk.alya.ui.component.IconButton
+import app.riynkk.alya.ui.component.PlaylistPlayButton
 import app.riynkk.alya.ui.component.LocalMenuState
 import app.riynkk.alya.ui.component.SongListItem
 import app.riynkk.alya.ui.component.SortHeader
@@ -115,6 +116,7 @@ fun CachePlaylistScreen(
 
     val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
+    val playlistPlaybackKey = "cache-playlist"
     val cachedSongs by viewModel.cachedSongs.collectAsStateWithLifecycle()
 
     val (sortType, onSortTypeChange) = rememberEnumPreference(
@@ -220,6 +222,7 @@ fun CachePlaylistScreen(
                     item(key = "playlist_header") {
                         CachePlaylistHeader(
                             songs = filteredSongs,
+                            playbackKey = playlistPlaybackKey,
                             context = context,
                             menuState = menuState,
                             modifier = Modifier.animateItem()
@@ -305,7 +308,8 @@ fun CachePlaylistScreen(
                                             ListQueue(
                                                 title = context.getString(R.string.cached_playlist),
                                                 items = cachedSongs.map { it.toMediaItem() },
-                                                startIndex = cachedSongs.indexOfFirst { it.id == song.id }
+                                                startIndex = cachedSongs.indexOfFirst { it.id == song.id },
+                                                playbackKey = playlistPlaybackKey,
                                             )
                                         )
                                     }
@@ -469,12 +473,16 @@ fun CachePlaylistScreen(
 @Composable
 private fun CachePlaylistHeader(
     songs: List<Song>,
+    playbackKey: String,
     context: android.content.Context,
     menuState: app.riynkk.alya.ui.component.MenuState,
     modifier: Modifier = Modifier
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
-    
+    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val currentQueueKey by playerConnection.currentQueueKey.collectAsStateWithLifecycle()
+    val isCurrentPlaylistPlaying = isPlaying && currentQueueKey == playbackKey
+
     Column(
         modifier = modifier
             .fillMaxWidth()
@@ -541,6 +549,7 @@ private fun CachePlaylistHeader(
                         ListQueue(
                             title = context.getString(R.string.cached_playlist),
                             items = songs.shuffled().map { it.toMediaItem() },
+                            playbackKey = playbackKey,
                         )
                     )
                 },
@@ -560,32 +569,19 @@ private fun CachePlaylistHeader(
                 }
             }
 
-            // Play Button - Larger primary circular button
-            Surface(
+            PlaylistPlayButton(
+                isPlaying = isCurrentPlaylistPlaying,
                 onClick = {
-                    playerConnection.playQueue(
+                    playerConnection.playOrToggleQueue(
                         ListQueue(
                             title = context.getString(R.string.cached_playlist),
                             items = songs.map { it.toMediaItem() },
-                        )
+                            playbackKey = playbackKey,
+                        ),
+                        isCurrentlyPlaying = isPlaying,
                     )
                 },
-                color = MaterialTheme.colorScheme.primary,
-                shape = androidx.compose.foundation.shape.CircleShape,
-                modifier = Modifier.size(72.dp)
-            ) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier.fillMaxSize()
-                ) {
-                    Icon(
-                        painter = painterResource(R.drawable.play),
-                        contentDescription = stringResource(R.string.play),
-                        tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(32.dp)
-                    )
-                }
-            }
+            )
 
             // Menu Button - Smaller secondary button
             Surface(
