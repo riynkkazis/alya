@@ -324,7 +324,7 @@ fun ModeCircle(
         if (effectiveDark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
     } else {
         rememberDynamicColorScheme(
-            seedColor = AlyaThemeColor,
+            seedColor = DefaultThemeColor,
             isDark = effectiveDark,
             style = PaletteStyle.TonalSpot
         )
