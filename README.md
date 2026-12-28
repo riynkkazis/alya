@@ -77,20 +77,21 @@ familiar, and if you used InnerTune or Metrolist, Alya grew from them (see
 The same player, built natively for each platform. The buttons at the top of
 this page download any of them. These are the repos:
 
-**Android:** <!-- [riynkkazis/alya](https://github.com/riynkkazis/alya) *(you are here)*<br>
+**Android:** [riynkkazis/alya](https://github.com/riynkkazis/alya) *(you are here)*<br>
 **Windows & Linux:** [riynkkazis/alya-desktop](https://github.com/riynkkazis/alya-desktop)<br>
-**iPhone:** [riynkkazis/alya-ios](https://github.com/riynkkazis/alya-ios) · ▶ <!-- [How to install it (video)](https://youtu.be/H0TF7mbJVbM) -->
+**iPhone:** [riynkkazis/alya-ios](https://github.com/riynkkazis/alya-ios)
 
+<!--
 ### 📺 Videos
 
 <table><tr>
-<td align="center" width="250"><!-- <a href="https://youtu.be/gyaYUlZgpWo"><img src="https://img.youtube.com/vi/gyaYUlZgpWo/maxresdefault.jpg" width="230" alt="Alya, Happy New Year 2027" /></a> --><br /><sub><b>Happy New Year 2027</b></sub></td>
-<td align="center" width="250"><!-- <a href="https://youtu.be/Q7ooU5S2Wck"><img src="docs/assets/videos/app-tour.jpg" width="230" alt="Alya, a tour of the app" /></a> --><br /><sub><b>A tour of the app</b></sub></td>
-<td align="center" width="250"><!-- <a href="https://youtu.be/H0TF7mbJVbM"><img src="https://img.youtube.com/vi/H0TF7mbJVbM/maxresdefault.jpg" width="230" alt="How to install on iPhone" /></a> --><br /><sub><b>How to install on iPhone</b></sub></td>
+<td align="center" width="250"><a href="https://youtu.be/gyaYUlZgpWo"><img src="https://img.youtube.com/vi/gyaYUlZgpWo/maxresdefault.jpg" width="230" alt="Alya, Happy New Year 2027" /></a><br /><sub><b>Happy New Year 2027</b></sub></td>
+<td align="center" width="250"><a href="https://youtu.be/Q7ooU5S2Wck"><img src="docs/assets/videos/app-tour.jpg" width="230" alt="Alya, a tour of the app" /></a><br /><sub><b>A tour of the app</b></sub></td>
+<td align="center" width="250"><a href="https://youtu.be/H0TF7mbJVbM"><img src="https://img.youtube.com/vi/H0TF7mbJVbM/maxresdefault.jpg" width="230" alt="How to install on iPhone" /></a><br /><sub><b>How to install on iPhone</b></sub></td>
 </tr></table>
+-->
 
 Screenshots, install guides and everything else: **[alya website](https://riynkkazis.github.io/alya/)**
--->
 ---
 
 ## Features
