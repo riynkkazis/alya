@@ -35,7 +35,7 @@ val debugKeystorePassword = System.getenv("ALYA_DEBUG_KEYSTORE_PASSWORD")?.takeI
 fun releaseSecret(name: String): String? =
     (System.getenv(name) ?: localProperties.getProperty(name))?.takeIf { it.isNotBlank() }
 
-val releaseStorePassword = releaseSecret("STORE_PASSWORD")
+val releaseStorePassword = releaseSecret("KEYSTORE_PASSWORD")
 val releaseKeyAlias = releaseSecret("KEY_ALIAS")
 val releaseKeyPassword = releaseSecret("KEY_PASSWORD")
 val debugKeyAlias = System.getenv("ALYA_DEBUG_KEY_ALIAS")?.takeIf { it.isNotBlank() } ?: "androiddebugkey"
