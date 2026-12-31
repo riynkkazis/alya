@@ -86,3 +86,17 @@ footer a{color:var(--amber)}
   .hero{padding:44px 0 20px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Temporarily hide distribution channels and platforms that are not released.
+   Keep their markup, URLs and assets intact so they can be restored later. */
+a[href*="riynkkazis/alya-desktop"],
+a[href*="riynkkazis/alya-ios"],
+a[href*="f-droid.org/packages/app.riynkk.alya"],
+a[href*="apps.obtainium.imranr.dev"],
+a[href*="github.com/ImranR98/Obtainium"],
+a[href*="apkpure.com/alya/"],
+a[href*="appteka.store/app/"],
+a:has(img[src*="watch-youtube"]) {
+  display: none !important;
+}
