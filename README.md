@@ -21,10 +21,9 @@
 On a phone without Google services (de-Googled, LineageOS, a Huawei), take the
 [latest release](https://github.com/riynkkazis/alya/releases/latest) and take
 `Alya.apk` instead of `Alya-gms.apk`. It is the same app without casting
-to a television. Or get it from
-<!-- [F-Droid](https://f-droid.org/packages/app.riynkk.alya/) -->.
+to a television.
 
-**Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and downloads for every platform · [Instagram](https://www.instagram.com/riynkk_/) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
+**Official website: [riynkkazis.github.io/alya](https://riynkkazis.github.io/alya/)** · screenshots, features and Android downloads · [Instagram](https://www.instagram.com/riynkk_/) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEB9b62kNFlIn9cpn2x)
 
 [![Release](https://img.shields.io/github/v/release/riynkkazis/alya?color=800020&label=release)](https://github.com/riynkkazis/alya/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/riynkkazis/alya/total?color=800020&label=downloads)](https://github.com/riynkkazis/alya/releases)
@@ -48,7 +47,9 @@ to a television. Or get it from
 
 <sub>Six player designs, each taking its colours from the song that is playing.<br />Tap any screen to see it full size.</sub>
 
-<!-- <a href="<!-- Temporarily hidden YouTube link: https://www.youtube.com/watch?v=gyaYUlZgpWo"><img --> src="docs/assets/buttons/watch-youtube.png" width="130" alt="Watch the Alya video on YouTube" /></a> -->
+<!-- Temporarily hidden: YouTube video button. Restore when the video is ready.
+<a href="https://www.youtube.com/watch?v=gyaYUlZgpWo"><img src="docs/assets/buttons/watch-youtube.png" width="130" alt="Watch the Alya video on YouTube" /></a>
+-->
 
 </div>
 
@@ -56,19 +57,19 @@ to a television. Or get it from
 
 ## Overview
 
-**Alya is a free, open-source YouTube Music client and music player for Android**,
-with versions for iPhone, Windows and Linux. It has no ads of its own, no tracking,
-and needs no account. It is an alternative to Spotify and the official YouTube Music
-app that plays any song you choose rather than shuffling, saves songs for offline
-listening, and keeps playing with the screen off.
+**Alya is a free, open-source YouTube Music client and music player for Android**.
+It has no ads of its own, no tracking, and needs no account. It is an alternative
+to Spotify and the official YouTube Music app that plays any song you choose rather
+than shuffling, saves songs for offline listening, and keeps playing with the screen
+off. <!-- Future platform releases: iPhone, Windows and Linux. -->
 
 It streams from a vast online catalogue, shows word-by-word synced lyrics, has a
 ten-band equalizer, and lets you restyle almost every surface of the app with a
 live preview while you do it. Signing in with Google is optional and brings your
 own YouTube Music library and playlists.
 
-Available for **Android, Windows, Linux and iPhone**. Built with Kotlin and
-Jetpack Compose, gapless through Media3/ExoPlayer.
+Available for **Android**. <!-- Future platform releases: Windows, Linux and iPhone. -->
+Built with Kotlin and Jetpack Compose, gapless through Media3/ExoPlayer.
 
 **Looking for something like it?** Alya fits if you want a Spotify alternative,
 a YouTube Music alternative for Android, an open-source music streaming app, or a free
@@ -78,6 +79,7 @@ familiar, and if you used InnerTune or Metrolist, Alya grew from them (see
 
 ---
 
+<!-- Temporarily hidden: other platform releases are not available. Restore this section when ready.
 ## Alya everywhere else
 
 The same player, built natively for each platform. The buttons at the top of
@@ -86,6 +88,7 @@ this page download any of them. These are the repos:
 **Android:** [riynkkazis/alya](https://github.com/riynkkazis/alya) *(you are here)*<br>
 **Windows & Linux:** [riynkkazis/alya-desktop](https://github.com/riynkkazis/alya-desktop)<br>
 **iPhone:** [riynkkazis/alya-ios](https://github.com/riynkkazis/alya-ios)
+-->
 
 <!--
 ### 📺 Videos
@@ -181,36 +184,35 @@ Every build lives on the **[Releases](https://github.com/riynkkazis/alya/release
 Requires **Android 8.0 (API 26)** or newer. New install? Just open the APK, nothing else to do.
 It runs on ARM phones and tablets, and on Intel and AMD devices too, such as Waydroid and Android emulators.
 
-<!-- Temporarily hidden: Obtainium is not available yet.
+<!-- Temporarily hidden: Obtainium, F-Droid and third-party stores are not currently available. Restore when ready.
 ### Automatic updates with Obtainium
 
 [Obtainium](https://github.com/ImranR98/Obtainium) watches this repository and
 installs each new release for you.
 
-<!-- <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.riynkk.alya%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Friynkkazis%2Falya%22%2C%22author%22%3A%22riynkkazis%22%2C%22name%22%3A%22Alya%22%7D"><img src="docs/assets/buttons/store-obtainium.png" width="130" alt="Get it on Obtainium" /></a> -->
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.riynkk.alya%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Friynkkazis%2Falya%22%2C%22author%22%3A%22riynkkazis%22%2C%22name%22%3A%22Alya%22%7D"><img src="docs/assets/buttons/store-obtainium.png" width="130" alt="Get it on Obtainium" /></a>
 
 Tap that on your phone, or add `https://github.com/riynkkazis/alya` in
 Obtainium by hand. Alya updates itself too; this is for people who prefer
 one app managing everything they sideload.
 
--->
 ### F-Droid
 
-Alya is on <!-- [F-Droid](https://f-droid.org/packages/app.riynkk.alya/) -->, built
+Alya is on [F-Droid](https://f-droid.org/packages/app.riynkk.alya/), built
 from this source code and checked against the published release. New versions
 reach it a few days after they appear here. The F-Droid build has no casting to
 a television, and F-Droid updates it for you.
 
-<!-- <a href="https://f-droid.org/packages/app.riynkk.alya/"><img src="docs/assets/buttons/store-fdroid.png" width="130" alt="Get it on F-Droid" /></a> -->
+<a href="https://f-droid.org/packages/app.riynkk.alya/"><img src="docs/assets/buttons/store-fdroid.png" width="130" alt="Get it on F-Droid" /></a>
 
-<!-- Temporarily hidden: third-party stores are not available yet.
 ### Also on app stores
 
 GitHub Releases above is the official source and always has the newest
 version first. The same app is also listed here:
 
-<!-- <a href="https://apkpure.com/alya/app.riynkk.alya"><img src="docs/assets/buttons/store-apkpure.png" width="130" alt="Get it on APKPure" /></a> --> <!-- <a href="https://appteka.store/app/b16r31720"><img src="docs/assets/buttons/store-appteka.png" width="130" alt="Get it on Appteka" /></a> --> <!-- <a href="https://alya.apk.com/"><img src="docs/assets/buttons/store-apkcom.png" width="130" alt="Also at alya.apk.com" /></a> -->
-
+<a href="https://apkpure.com/alya/app.riynkk.alya"><img src="docs/assets/buttons/store-apkpure.png" width="130" alt="Get it on APKPure" /></a>
+<a href="https://appteka.store/app/b16r31720"><img src="docs/assets/buttons/store-appteka.png" width="130" alt="Get it on Appteka" /></a>
+<a href="https://alya.apk.com/"><img src="docs/assets/buttons/store-apkcom.png" width="130" alt="Also at alya.apk.com" /></a>
 -->
 ---
 
