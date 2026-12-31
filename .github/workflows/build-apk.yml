@@ -98,14 +98,14 @@ jobs:
         if: ${{ env.BUILD_TYPE != 'debug' }}
         shell: bash
         env:
-          RELEASE_KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RYM_KEYSTORE }}
+          KEYSTORE_PASSWORD: ${{ secrets.RYM_STORE_PASS }}
+          KEY_ALIAS: ${{ secrets.RYM_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.RYM_KEY_PASS }}
         run: |
           set -euo pipefail
-          if [[ -z "$RELEASE_KEYSTORE_BASE64" || -z "$STORE_PASSWORD" || -z "$KEY_ALIAS" || -z "$KEY_PASSWORD" ]]; then
-            echo "::error::Release signing secrets are incomplete. Configure KEYSTORE_BASE64, STORE_PASSWORD, KEY_ALIAS, and KEY_PASSWORD in GitHub Actions secrets."
+          if [[ -z "$RELEASE_KEYSTORE_BASE64" || -z "$KEYSTORE_PASSWORD" || -z "$KEY_ALIAS" || -z "$KEY_PASSWORD" ]]; then
+            echo "::error::Release signing secrets are incomplete. Configure RYM_KEYSTORE, RYM_STORE_PASS, RYM_KEY_ALIAS, and RYM_KEY_PASS in GitHub Actions secrets."
             exit 1
           fi
           mkdir -p app/keystore
@@ -115,9 +115,9 @@ jobs:
       - name: Build selected variants
         shell: bash
         env:
-          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEYSTORE_PASSWORD: ${{ secrets.RYM_STORE_PASS }}
+          KEY_ALIAS: ${{ secrets.RYM_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.RYM_KEY_PASS }}
         run: |
           set -euo pipefail
 
