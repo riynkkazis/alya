@@ -10,7 +10,13 @@
 
 **Download it now:** one click, straight from the newest release.
 
-<a href="https://github.com/riynkkazis/alya/releases/latest"><img src="docs/assets/buttons/get-android.png" width="130" alt="Download for Android" /></a> <a href="https://github.com/riynkkazis/alya-ios/releases/latest"><img src="docs/assets/buttons/get-iphone.png" width="130" alt="Download for iPhone" /></a> <a href="https://github.com/riynkkazis/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-windows.png" width="130" alt="Download for Windows" /></a> <a href="https://github.com/riynkkazis/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-linux.png" width="130" alt="Download for Linux" /></a>
+<a href="https://github.com/riynkkazis/alya/releases/latest"><img src="docs/assets/buttons/get-android.png" width="130" alt="Download for Android" /></a> <!-- Temporarily hidden: iPhone release link. Restore when available.
+<a href="https://github.com/riynkkazis/alya-ios/releases/latest"><img src="docs/assets/buttons/get-iphone.png" width="130" alt="Download for iPhone" /></a>
+--> <!-- Temporarily hidden: Windows/Linux release links. Restore when available.
+<a href="https://github.com/riynkkazis/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-windows.png" width="130" alt="Download for Windows" /></a>
+--> <!-- Temporarily hidden: Windows/Linux release links. Restore when available.
+<a href="https://github.com/riynkkazis/alya-desktop/releases/latest"><img src="docs/assets/buttons/get-linux.png" width="130" alt="Download for Linux" /></a>
+-->
 
 On a phone without Google services (de-Googled, LineageOS, a Huawei), take the
 [latest release](https://github.com/riynkkazis/alya/releases/latest) and take
@@ -42,7 +48,7 @@ to a television. Or get it from
 
 <sub>Six player designs, each taking its colours from the song that is playing.<br />Tap any screen to see it full size.</sub>
 
-<!-- <a href="https://www.youtube.com/watch?v=gyaYUlZgpWo"><img src="docs/assets/buttons/watch-youtube.png" width="130" alt="Watch the Alya video on YouTube" /></a> -->
+<!-- <a href="<!-- Temporarily hidden YouTube link: https://www.youtube.com/watch?v=gyaYUlZgpWo"><img --> src="docs/assets/buttons/watch-youtube.png" width="130" alt="Watch the Alya video on YouTube" /></a> -->
 
 </div>
 
@@ -175,6 +181,7 @@ Every build lives on the **[Releases](https://github.com/riynkkazis/alya/release
 Requires **Android 8.0 (API 26)** or newer. New install? Just open the APK, nothing else to do.
 It runs on ARM phones and tablets, and on Intel and AMD devices too, such as Waydroid and Android emulators.
 
+<!-- Temporarily hidden: Obtainium is not available yet.
 ### Automatic updates with Obtainium
 
 [Obtainium](https://github.com/ImranR98/Obtainium) watches this repository and
@@ -186,6 +193,7 @@ Tap that on your phone, or add `https://github.com/riynkkazis/alya` in
 Obtainium by hand. Alya updates itself too; this is for people who prefer
 one app managing everything they sideload.
 
+-->
 ### F-Droid
 
 Alya is on <!-- [F-Droid](https://f-droid.org/packages/app.riynkk.alya/) -->, built
@@ -195,6 +203,7 @@ a television, and F-Droid updates it for you.
 
 <!-- <a href="https://f-droid.org/packages/app.riynkk.alya/"><img src="docs/assets/buttons/store-fdroid.png" width="130" alt="Get it on F-Droid" /></a> -->
 
+<!-- Temporarily hidden: third-party stores are not available yet.
 ### Also on app stores
 
 GitHub Releases above is the official source and always has the newest
@@ -202,6 +211,7 @@ version first. The same app is also listed here:
 
 <!-- <a href="https://apkpure.com/alya/app.riynkk.alya"><img src="docs/assets/buttons/store-apkpure.png" width="130" alt="Get it on APKPure" /></a> --> <!-- <a href="https://appteka.store/app/b16r31720"><img src="docs/assets/buttons/store-appteka.png" width="130" alt="Get it on Appteka" /></a> --> <!-- <a href="https://alya.apk.com/"><img src="docs/assets/buttons/store-apkcom.png" width="130" alt="Also at alya.apk.com" /></a> -->
 
+-->
 ---
 
 ### Coming from 9.12.3 or earlier
