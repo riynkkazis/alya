@@ -92,6 +92,10 @@ footer a{color:var(--amber)}
    Keep their markup, URLs and assets intact so they can be restored later. */
 a[href*="riynkkazis/alya-desktop"],
 a[href*="riynkkazis/alya-ios"],
+a[href$="/iphone/"], a[href$="/windows/"], a[href$="/linux/"],
+a[href="iphone/"], a[href="windows/"], a[href="linux/"],
+a[href="../iphone/"], a[href="../windows/"], a[href="../linux/"],
+a[href*="youtube.com/"], a[href*="youtu.be/"],
 a[href*="f-droid.org/packages/app.riynkk.alya"],
 a[href*="apps.obtainium.imranr.dev"],
 a[href*="github.com/ImranR98/Obtainium"],
